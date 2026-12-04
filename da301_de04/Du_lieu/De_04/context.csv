@@ -1,0 +1,49 @@
+﻿year_month,region,promo_campaign,avg_shipping_subsidy_vnd,carrier_capacity_index,holiday_flag
+2025-01,Miền Bắc,Standard Promo,20000,0.93,1
+2025-01,Miền Trung,Standard Promo,20000,0.86,1
+2025-01,Miền Nam,Standard Promo,20000,0.91,1
+2025-01,Miền Tây,Standard Promo,20000,0.92,1
+2025-02,Miền Bắc,Standard Promo,20000,0.97,0
+2025-02,Miền Trung,Standard Promo,15000,0.92,0
+2025-02,Miền Nam,Standard Promo,20000,0.91,0
+2025-02,Miền Tây,Standard Promo,20000,0.93,0
+2025-03,Miền Bắc,Standard Promo,15000,0.91,0
+2025-03,Miền Trung,Standard Promo,20000,0.88,0
+2025-03,Miền Nam,Standard Promo,20000,0.96,0
+2025-03,Miền Tây,Standard Promo,20000,0.97,0
+2025-04,Miền Bắc,Standard Promo,20000,0.87,1
+2025-04,Miền Trung,Standard Promo,15000,0.89,1
+2025-04,Miền Nam,Standard Promo,20000,0.88,1
+2025-04,Miền Tây,Standard Promo,20000,0.87,1
+2025-05,Miền Bắc,Standard Promo,20000,0.95,0
+2025-05,Miền Trung,Standard Promo,20000,0.93,0
+2025-05,Miền Nam,Standard Promo,20000,0.98,0
+2025-05,Miền Tây,Standard Promo,20000,0.9,0
+2025-06,Miền Bắc,Standard Promo,20000,0.89,0
+2025-06,Miền Trung,Standard Promo,15000,0.92,0
+2025-06,Miền Nam,Standard Promo,20000,0.88,0
+2025-06,Miền Tây,Standard Promo,15000,0.9,0
+2025-07,Miền Bắc,Back-to-School Q3,20000,0.93,0
+2025-07,Miền Trung,Back-to-School Q3,20000,0.97,0
+2025-07,Miền Nam,Back-to-School Q3,20000,0.91,0
+2025-07,Miền Tây,Back-to-School Q3,20000,0.94,0
+2025-08,Miền Bắc,Back-to-School Q3,20000,0.91,0
+2025-08,Miền Trung,Back-to-School Q3,15000,0.93,0
+2025-08,Miền Nam,Back-to-School Q3,20000,0.88,0
+2025-08,Miền Tây,Back-to-School Q3,15000,0.91,0
+2025-09,Miền Bắc,Back-to-School Q3,20000,0.96,1
+2025-09,Miền Trung,Back-to-School Q3,15000,0.98,1
+2025-09,Miền Nam,Back-to-School Q3,15000,0.91,1
+2025-09,Miền Tây,Back-to-School Q3,15000,0.89,1
+2025-10,Miền Bắc,Mega Sale Q4 (10.10-12.12),35000,0.98,0
+2025-10,Miền Trung,Mega Sale Q4 (10.10-12.12),25000,0.8,0
+2025-10,Miền Nam,Mega Sale Q4 (10.10-12.12),25000,0.72,0
+2025-10,Miền Tây,Mega Sale Q4 (10.10-12.12),35000,0.94,0
+2025-11,Miền Bắc,Mega Sale Q4 (10.10-12.12),25000,0.87,1
+2025-11,Miền Trung,Mega Sale Q4 (10.10-12.12),30000,0.69,1
+2025-11,Miền Nam,Mega Sale Q4 (10.10-12.12),30000,0.69,1
+2025-11,Miền Tây,Mega Sale Q4 (10.10-12.12),35000,0.87,1
+2025-12,Miền Bắc,Mega Sale Q4 (10.10-12.12),25000,0.96,1
+2025-12,Miền Trung,Mega Sale Q4 (10.10-12.12),30000,0.78,1
+2025-12,Miền Nam,Mega Sale Q4 (10.10-12.12),35000,0.79,1
+2025-12,Miền Tây,Mega Sale Q4 (10.10-12.12),35000,0.98,1

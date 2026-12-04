@@ -1,0 +1,9 @@
+﻿unit_id,unit_name,region,warehouse_tier,manager_name
+U01,Kho Hà Nội 1,Miền Bắc,Tier 1,Nguyễn Minh Quân
+U02,Kho Hải Phòng,Miền Bắc,Tier 2,Trần Thu Hà
+U03,Kho Đà Nẵng,Miền Trung,Tier 1,Lê Văn Hùng
+U04,Kho Nha Trang,Miền Trung,Tier 2,Phạm Thị Lan
+U05,Kho TP.HCM 1,Miền Nam,Tier 1,Võ Hoàng Nam
+U06,Kho Bình Dương,Miền Nam,Tier 1,Đặng Ngọc Ánh
+U07,Kho Cần Thơ,Miền Tây,Tier 2,Huỳnh Tấn Phát
+U08,Kho An Giang,Miền Tây,Tier 2,Bùi Thị Mai

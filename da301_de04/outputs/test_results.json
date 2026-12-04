@@ -1,0 +1,94 @@
+{
+  "total_tests": 8,
+  "passed_tests": 8,
+  "all_passed": true,
+  "tests": [
+    {
+      "id": "T01",
+      "name": "Chuẩn hóa dữ liệu (Schema & Format)",
+      "input": "source_A.csv + source_B.csv (48,480 dòng)",
+      "expected": "channel ∈ {App, Web, Social}, status ∈ {COMPLETED, CANCELLED}, order_date YYYY-MM-DD",
+      "actual": "channel=['App', 'Social', 'Web'], status=['CANCELLED', 'COMPLETED'], date_iso=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T02",
+      "name": "Phát hiện & tách bản lặp (Deduplication)",
+      "input": "48,480 dòng thô từ 2 nguồn",
+      "expected": "record_id duy nhất trong clean.csv; duplicates.csv có đủ dấu vết nguồn",
+      "actual": "unique_pk=True, duplicates=480, audit_cols=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T03",
+      "name": "Cách ly lỗi & Đối soát tổng dòng (Quarantine)",
+      "input": "Dữ liệu lỗi Q01–Q09 trong source_A/source_B",
+      "expected": "quarantine.csv có dấu vết; raw == clean + quarantine + duplicates",
+      "actual": "quarantine=600, audit_cols=True, reconcile=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T04",
+      "name": "Giữ lại ngoại lai hợp lệ (Valid Outliers)",
+      "input": "Đơn hàng B2B số lượng lớn (quantity >= 12)",
+      "expected": "Giữ lại trong clean.csv và gắn cờ is_outlier=True",
+      "actual": "is_outlier_count=4292, max_quantity=34",
+      "status": "PASS"
+    },
+    {
+      "id": "T05",
+      "name": "Nối bảng không gây phình dữ liệu (Anti-fanout)",
+      "input": "clean.csv nối units, items, parties, events (đã tổng hợp), context",
+      "expected": "Số dòng và tổng doanh thu COMPLETED trước/sau nối bằng nhau",
+      "actual": "rows: 47400->47400, rev_diff=0.0",
+      "status": "PASS"
+    },
+    {
+      "id": "T06",
+      "name": "Tính KPI & Kiểm tra độc lập 4 KPI (Independent Check)",
+      "input": "outputs/clean.csv",
+      "expected": "Sai lệch giữa pipeline chính (pandas) và script độc lập (csv thuần) = 0",
+      "actual": "diff_rev=0.00, diff_gm=0.0000%, diff_aov=0.00, diff_cancel=0.0000%",
+      "status": "PASS"
+    },
+    {
+      "id": "T07",
+      "name": "Nạp lại replay_batch.csv 2 lần (Idempotency)",
+      "input": "replay_batch.csv (500 dòng: 300 trùng + 200 mới) nạp 2 lần trên bản sao",
+      "expected": "Số dòng clean tăng đúng 200 ở lần 1 và không đổi ở lần 2; không trùng khóa",
+      "actual": "base=47400, replay_1=47600, replay_2=47600, unique_pk=True",
+      "status": "PASS"
+    },
+    {
+      "id": "T08",
+      "name": "Thiếu cột bắt buộc (Missing Required Column)",
+      "input": "bad_missing_col.csv (chỉ có 2 cột, thiếu 9 cột bắt buộc)",
+      "expected": "Chốt kiểm tra 1 dừng và báo lỗi; giữ nguyên outputs/clean.csv hợp lệ trước đó",
+      "actual": "error_raised=True (CHECKPOINT_1_STOP: Missing required columns in bad_missing_c...), clean_preserved=True",
+      "status": "PASS"
+    }
+  ],
+  "independent_kpi_check": {
+    "independent_python": {
+      "net_revenue_vnd": 108174930000.0,
+      "gross_margin_pct": 18.1383,
+      "aov_vnd": 2633916.0,
+      "cancel_rate_pct": 13.3544
+    },
+    "pipeline_main": {
+      "net_revenue_vnd": 108174930000.0,
+      "gross_margin_pct": 18.1383,
+      "aov_vnd": 2633916.0,
+      "cancel_rate_pct": 13.3544
+    }
+  },
+  "benchmark_2_runs_sec": {
+    "run_1": 0.903,
+    "run_2": 0.6632
+  },
+  "bug_fix_log": {
+    "bug_description": "Lỗi KeyError khi nối bảng context.csv do giả định sai tên cột shipping_subsidy_vnd và is_peak_season; đồng thời pandas.Series.corr(method='spearman') yêu cầu thư viện scipy chưa cài đặt.",
+    "before_fix": "skill_data_prep.py thoát với mã lỗi 1 (KeyError); skill_eda.py thoát với ModuleNotFoundError: No module named 'scipy'.",
+    "after_fix": "Cập nhật đúng tên cột avg_shipping_subsidy_vnd, holiday_flag theo header thực tế của context.csv và tính Spearman thuần bằng rank().corr(method='pearson'). Cả hai script chạy PASS 100%."
+  }
+}

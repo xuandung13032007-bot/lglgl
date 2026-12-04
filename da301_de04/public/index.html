@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chợ Việt Số – Data Analytics Agent (DA301 Đề 04)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+  <header class="bg-blue-900 text-white py-5 px-6 shadow">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <h1 class="text-2xl font-bold">Chợ Việt Số – Data Analytics Agent</h1>
+        <p class="text-blue-200 text-sm">DA301 Đề 04: Phân tích đơn hủy & hiệu quả bán hàng trực tuyến (Q3 vs Q4 2025)</p>
+      </div>
+      <span class="bg-blue-700 px-3 py-1 rounded-full text-xs font-semibold">4 Skills • 3 Checkpoints • 48.480 dòng</span>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-6 space-y-6">
+    <!-- Control Panel -->
+    <section class="bg-white rounded-xl shadow p-5 border border-slate-200">
+      <h2 class="text-lg font-bold mb-3">1. Chọn dữ liệu & Kích hoạt AI Agent</h2>
+      <div class="grid md:grid-cols-3 gap-4 items-end">
+        <div>
+          <label class="block text-sm font-medium mb-1">Chế độ chạy dữ liệu</label>
+          <select id="modeSelect" class="w-full border rounded-lg px-3 py-2 text-sm">
+            <option value="default">Bộ dữ liệu gốc De_04 (48.480 dòng)</option>
+            <option value="replay">Nạp thêm replay_batch.csv (+500 dòng kiểm thử)</option>
+            <option value="upload">Tải lên file CSV tùy chỉnh (hoặc test thiếu cột)</option>
+          </select>
+        </div>
+        <div id="uploadBox" class="hidden">
+          <label class="block text-sm font-medium mb-1">Chọn file CSV</label>
+          <input id="csvFile" type="file" accept=".csv" class="w-full text-sm border rounded-lg p-1.5" />
+        </div>
+        <div>
+          <button id="runBtn" onclick="runAgent()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 px-4 rounded-lg transition">
+            Chạy Data Analytics Agent
+          </button>
+        </div>
+      </div>
+      <div id="statusMsg" class="mt-3 text-sm font-medium hidden"></div>
+    </section>
+
+    <!-- Checkpoints -->
+    <section id="cpSection" class="hidden grid md:grid-cols-3 gap-4">
+      <div class="bg-white rounded-xl shadow p-4 border-l-4 border-green-500">
+        <div class="text-xs text-slate-500">CHỐT KIỂM TRA 1</div>
+        <div class="font-bold">Schema & Tỷ lệ lỗi</div>
+        <div id="cp1" class="text-sm mt-1"></div>
+      </div>
+      <div class="bg-white rounded-xl shadow p-4 border-l-4 border-green-500">
+        <div class="text-xs text-slate-500">CHỐT KIỂM TRA 2</div>
+        <div class="font-bold">Đối soát dòng & Chống phình</div>
+        <div id="cp2" class="text-sm mt-1"></div>
+      </div>
+      <div class="bg-white rounded-xl shadow p-4 border-l-4 border-green-500">
+        <div class="text-xs text-slate-500">CHỐT KIỂM TRA 3</div>
+        <div class="font-bold">Xác thực KPI & Phân rã Q3/Q4</div>
+        <div id="cp3" class="text-sm mt-1"></div>
+      </div>
+    </section>
+
+    <!-- KPI Cards -->
+    <section id="kpiSection" class="hidden space-y-4">
+      <h2 class="text-lg font-bold">2. Kết quả KPI trọng tâm (Q3 vs Q4 2025)</h2>
+      <div id="kpiGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </section>
+
+    <!-- Decomposition Table -->
+    <section id="decompSection" class="hidden bg-white rounded-xl shadow p-5 border border-slate-200">
+      <h2 class="text-lg font-bold mb-3">3. Phân rã biến động doanh thu Q4 vs Q3 (Vùng • Kênh • Nhóm SP)</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left border-collapse">
+          <thead class="bg-slate-100 text-slate-700">
+            <tr>
+              <th class="p-2 border">Chiều</th>
+              <th class="p-2 border">Nhóm</th>
+              <th class="p-2 border text-right">Q3 (VNĐ)</th>
+              <th class="p-2 border text-right">Q4 (VNĐ)</th>
+              <th class="p-2 border text-right">Chênh lệch (VNĐ)</th>
+              <th class="p-2 border text-right">Đóng góp (%)</th>
+              <th class="p-2 border text-right">Hủy Q3 (%)</th>
+              <th class="p-2 border text-right">Hủy Q4 (%)</th>
+            </tr>
+          </thead>
+          <tbody id="decompBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- QA Tests & Downloads -->
+    <section id="qaSection" class="hidden bg-white rounded-xl shadow p-5 border border-slate-200">
+      <h2 class="text-lg font-bold mb-3">4. Kiểm thử tự động (8/8 Tests) & Tải kết quả</h2>
+      <div id="qaList" class="grid md:grid-cols-2 gap-2 text-sm mb-4"></div>
+      <div class="flex flex-wrap gap-2 pt-3 border-t">
+        <a href="/outputs/clean.csv" download class="bg-slate-800 text-white px-3 py-1.5 rounded text-xs">Tải clean.csv</a>
+        <a href="/outputs/quarantine.csv" download class="bg-amber-600 text-white px-3 py-1.5 rounded text-xs">Tải quarantine.csv</a>
+        <a href="/outputs/duplicates.csv" download class="bg-slate-600 text-white px-3 py-1.5 rounded text-xs">Tải duplicates.csv</a>
+        <a href="/outputs/data_quality_report.md" download class="bg-blue-700 text-white px-3 py-1.5 rounded text-xs">Báo cáo chất lượng</a>
+        <a href="/outputs/kpi_report.md" download class="bg-blue-700 text-white px-3 py-1.5 rounded text-xs">Báo cáo KPI</a>
+        <a href="/outputs/test_report.md" download class="bg-emerald-700 text-white px-3 py-1.5 rounded text-xs">Hồ sơ kiểm thử</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const fmt = (n) => new Intl.NumberFormat('vi-VN').format(Math.round(n));
+    document.getElementById('modeSelect').addEventListener('change', (e) => {
+      document.getElementById('uploadBox').classList.toggle('hidden', e.target.value !== 'upload');
+    });
+
+    async function runAgent() {
+      const btn = document.getElementById('runBtn');
+      const status = document.getElementById('statusMsg');
+      const mode = document.getElementById('modeSelect').value;
+      let csv_content = null;
+
+      if (mode === 'upload') {
+        const file = document.getElementById('csvFile').files[0];
+        if (!file) { alert('Vui lòng chọn file CSV!'); return; }
+        csv_content = await file.text();
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Đang xử lý 48.480+ dòng...';
+      status.className = 'mt-3 text-sm font-medium text-blue-700';
+      status.textContent = 'Agent đang chạy tuần tự 4 Skills và kiểm tra 3 Chốt kiểm tra...';
+      status.classList.remove('hidden');
+
+      try {
+        const resp = await fetch('/api/run', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ mode, csv_content, run_tests: true })
+        });
+        const data = await resp.json();
+        if (!resp.ok) {
+          status.className = 'mt-3 text-sm font-semibold text-red-600 bg-red-50 p-3 rounded border border-red-200';
+          status.textContent = `DỪNG TẠI CHỐT KIỂM TRA: ${data.error} (Kết quả hợp lệ trước đó được giữ nguyên).`;
+          return;
+        }
+        status.className = 'mt-3 text-sm font-semibold text-green-700 bg-green-50 p-3 rounded border border-green-200';
+        status.textContent = `Hoàn tất trong ${data.elapsed_seconds}s! Tổng đầu vào: ${fmt(data.data_quality.raw_total)} dòng → Sạch: ${fmt(data.data_quality.clean_count)} | Cách ly: ${fmt(data.data_quality.quarantine_count)} | Trùng lặp: ${fmt(data.data_quality.duplicate_count)}.`;
+
+        // Render Checkpoints
+        document.getElementById('cpSection').classList.remove('hidden');
+        document.getElementById('cp1').textContent = data.checkpoints.checkpoint_1_schema_and_quality ? 'ĐẠT (GO)' : 'DỪNG (STOP)';
+        document.getElementById('cp2').textContent = data.checkpoints.checkpoint_2_reconcile_and_antifanout ? 'ĐẠT (GO) – Không phình dữ liệu' : 'DỪNG (STOP)';
+        document.getElementById('cp3').textContent = data.checkpoints.checkpoint_3_kpi_reconciliation ? 'ĐẠT (GO) – Khớp tổng 100%' : 'DỪNG (STOP)';
+
+        // Render KPIs
+        const q3 = data.kpi.q3_kpi, q4 = data.kpi.q4_kpi;
+        const cards = [
+          { title: 'Doanh thu Q4 vs Q3', val: `${(q4.net_revenue_vnd/1e9).toFixed(2)} tỷ`, sub: `Chênh lệch: ${(data.kpi.q4_vs_q3_delta_revenue_vnd/1e9).toFixed(2)} tỷ VNĐ` },
+          { title: 'Tỷ lệ hủy đơn Q4', val: `${q4.cancel_rate_pct.toFixed(2)}%`, sub: `Q3: ${q3.cancel_rate_pct.toFixed(2)}% (+${data.kpi.q4_vs_q3_delta_cancel_pp} đpt)` },
+          { title: 'Biên lợi nhuận gộp Q4', val: `${q4.gross_margin_pct.toFixed(2)}%`, sub: `Q3: ${q3.gross_margin_pct.toFixed(2)}%` },
+          { title: 'Doanh thu mất do hủy Q4', val: `${(q4.cancelled_gmv_vnd/1e9).toFixed(2)} tỷ`, sub: `Q3: ${(q3.cancelled_gmv_vnd/1e9).toFixed(2)} tỷ VNĐ` }
+        ];
+        document.getElementById('kpiGrid').innerHTML = cards.map(c => `
+          <div class="bg-white rounded-xl shadow p-4 border border-slate-200">
+            <div class="text-xs text-slate-500">${c.title}</div>
+            <div class="text-2xl font-bold text-slate-900 mt-1">${c.val}</div>
+            <div class="text-xs text-slate-600 mt-1">${c.sub}</div>
+          </div>
+        `).join('');
+        document.getElementById('kpiSection').classList.remove('hidden');
+
+        // Render Decomposition
+        document.getElementById('decompBody').innerHTML = data.kpi.decomposition.map(r => `
+          <tr class="hover:bg-slate-50">
+            <td class="p-2 border font-medium">${r.dimension}</td>
+            <td class="p-2 border">${r.value}</td>
+            <td class="p-2 border text-right">${fmt(r.q3_revenue_vnd)}</td>
+            <td class="p-2 border text-right">${fmt(r.q4_revenue_vnd)}</td>
+            <td class="p-2 border text-right font-semibold ${r.delta_revenue_vnd < 0 ? 'text-red-600' : 'text-green-600'}">${fmt(r.delta_revenue_vnd)}</td>
+            <td class="p-2 border text-right">${r.contribution_pct_of_delta}%</td>
+            <td class="p-2 border text-right">${r.q3_cancel_rate_pct}%</td>
+            <td class="p-2 border text-right font-semibold">${r.q4_cancel_rate_pct}%</td>
+          </tr>
+        `).join('');
+        document.getElementById('decompSection').classList.remove('hidden');
+
+        // Render QA Tests
+        if (data.qa) {
+          document.getElementById('qaList').innerHTML = data.qa.tests.map(t => `
+            <div class="p-2.5 rounded border ${t.status === 'PASS' ? 'bg-green-50 border-green-200' : 'bg-red-50 border-red-200'}">
+              <span class="font-bold">${t.id} [${t.status}]</span> ${t.name}
+              <div class="text-xs text-slate-600 mt-0.5">${t.actual}</div>
+            </div>
+          `).join('');
+          document.getElementById('qaSection').classList.remove('hidden');
+        }
+      } catch (err) {
+        status.className = 'mt-3 text-sm font-semibold text-red-600';
+        status.textContent = 'Lỗi kết nối API: ' + err.message;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Chạy Data Analytics Agent';
+      }
+    }
+  </script>
+</body>
+</html>

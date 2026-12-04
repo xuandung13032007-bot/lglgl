@@ -1,0 +1,92 @@
+{
+  "dataset_id": "DA301_MIDTERM_DE_04",
+  "enterprise": "Chợ Việt Số (E-Commerce)",
+  "canonical_schema": {
+    "record_id": {"type": "string", "required": true, "primary_key": true},
+    "order_date": {"type": "date", "format": "%Y-%m-%d", "required": true},
+    "unit_id": {"type": "string", "required": true, "foreign_key": "units.csv:unit_id"},
+    "item_id": {"type": "string", "required": true, "foreign_key": "items.csv:item_id"},
+    "party_id": {"type": "string", "required": true, "foreign_key": "parties.csv:party_id"},
+    "channel": {"type": "string", "required": true, "allowed_values": ["App", "Web", "Social"]},
+    "quantity": {"type": "integer", "required": true, "min_exclusive": 0},
+    "unit_price_vnd": {"type": "number", "required": true, "min_exclusive": 0},
+    "discount_rate": {"type": "number", "required": true, "min_inclusive": 0.0, "max_inclusive": 1.0},
+    "delivery_days": {"type": "integer", "required": true, "min_inclusive": 1, "max_inclusive": 30},
+    "status": {"type": "string", "required": true, "allowed_values": ["COMPLETED", "CANCELLED"]}
+  },
+  "sources": {
+    "source_A.csv": {
+      "encoding": "utf-8-sig",
+      "date_format": "%Y-%m-%d",
+      "column_mapping": {
+        "record_id": "record_id",
+        "order_date": "order_date",
+        "unit_id": "unit_id",
+        "item_id": "item_id",
+        "party_id": "party_id",
+        "channel": "channel",
+        "quantity": "quantity",
+        "unit_price_vnd": "unit_price_vnd",
+        "discount_rate": "discount_rate",
+        "delivery_days": "delivery_days",
+        "status": "status"
+      },
+      "numeric_cleaning": []
+    },
+    "source_B.csv": {
+      "encoding": "utf-8-sig",
+      "date_format": "%d/%m/%Y",
+      "column_mapping": {
+        "order_code": "record_id",
+        "txn_date": "order_date",
+        "warehouse_code": "unit_id",
+        "sku_code": "item_id",
+        "customer_code": "party_id",
+        "order_channel": "channel",
+        "qty": "quantity",
+        "price_str": "unit_price_vnd",
+        "disc_pct": "discount_rate",
+        "est_delivery_days": "delivery_days",
+        "order_status": "status"
+      },
+      "numeric_cleaning": ["unit_price_vnd:strip_commas_and_spaces"]
+    }
+  },
+  "value_normalization": {
+    "channel": {
+      "app": "App",
+      "mobile app": "App",
+      "web": "Web",
+      "website": "Web",
+      "social": "Social",
+      "social commerce": "Social"
+    },
+    "status": {
+      "completed": "COMPLETED",
+      "done": "COMPLETED",
+      "cancelled": "CANCELLED",
+      "canceled": "CANCELLED"
+    }
+  },
+  "deduplication_rule": {
+    "key": "record_id",
+    "keep": "first",
+    "source_priority": ["source_A.csv", "source_B.csv"],
+    "audit_columns": ["source_file", "source_row_number", "duplicate_reason"]
+  },
+  "quarantine_rules": [
+    {"rule_id": "Q01", "field": "record_id", "condition": "is_null_or_empty", "reason": "MISSING_RECORD_ID"},
+    {"rule_id": "Q02", "field": "order_date", "condition": "is_null_or_unparseable_date", "reason": "INVALID_OR_MISSING_DATE"},
+    {"rule_id": "Q03", "field": "unit_price_vnd", "condition": "is_null_or_lte_zero", "reason": "INVALID_UNIT_PRICE"},
+    {"rule_id": "Q04", "field": "quantity", "condition": "is_null_or_lte_zero", "reason": "INVALID_QUANTITY"},
+    {"rule_id": "Q05", "field": "unit_id", "condition": "not_in_units_master", "reason": "INVALID_UNIT_ID_FK"},
+    {"rule_id": "Q06", "field": "item_id", "condition": "not_in_items_master", "reason": "INVALID_ITEM_ID_FK"},
+    {"rule_id": "Q07", "field": "party_id", "condition": "not_in_parties_master", "reason": "INVALID_PARTY_ID_FK"},
+    {"rule_id": "Q08", "field": "discount_rate", "condition": "lt_0_or_gt_1", "reason": "INVALID_DISCOUNT_RATE"},
+    {"rule_id": "Q09", "field": "status", "condition": "not_in_allowed_values", "reason": "INVALID_STATUS"}
+  ],
+  "outlier_policy": {
+    "action": "RETAIN_AND_FLAG",
+    "note": "High-value legitimate B2B/bulk COMPLETED orders (e.g., quantity >= 12) must be kept in clean.csv and explained in EDA; do NOT quarantine solely due to magnitude."
+  }
+}

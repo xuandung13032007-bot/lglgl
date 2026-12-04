@@ -1,0 +1,31 @@
+{
+  "raw_total": 48480,
+  "source_counts": {
+    "source_A.csv": 28480,
+    "source_B.csv": 20000
+  },
+  "clean_count": 47400,
+  "quarantine_count": 600,
+  "duplicate_count": 480,
+  "reconciliation_check": true,
+  "quarantine_rate_pct": 1.24,
+  "outlier_count": 4292,
+  "events_raw_rows": 25742,
+  "events_agg_rows": 15495,
+  "rows_before_join": 47400,
+  "rows_after_join": 47400,
+  "completed_rev_before_join": 108174930000.0,
+  "completed_rev_after_join": 108174930000.0,
+  "anti_fanout_check": true,
+  "checkpoint_1_pass": true,
+  "checkpoint_2_pass": true,
+  "quarantine_breakdown": {
+    "Q08:INVALID_DISCOUNT_RATE": 100,
+    "Q02:INVALID_OR_MISSING_DATE": 100,
+    "Q04:INVALID_QUANTITY": 100,
+    "Q03:INVALID_UNIT_PRICE": 100,
+    "Q01:MISSING_RECORD_ID": 100,
+    "Q05:INVALID_UNIT_ID_FK": 100
+  },
+  "elapsed_seconds": 1.4087
+}
