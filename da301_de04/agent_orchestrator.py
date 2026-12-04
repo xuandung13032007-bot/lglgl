@@ -1,6 +1,7 @@
 import argparse
 import json
 import logging
+import os
 import sys
 import time
 from pathlib import Path
@@ -13,8 +14,8 @@ from skill_qa_testing import run_qa_tests
 
 
 def run_full_agent(data_dir: str = "Du_lieu/De_04", out_dir: str = "outputs", extra_batch: str = None, run_tests: bool = True) -> dict:
-    log_dir = Path("logs")
-    log_dir.mkdir(exist_ok=True)
+    log_dir = Path("/tmp/logs") if os.environ.get("VERCEL") else Path("logs")
+    log_dir.mkdir(parents=True, exist_ok=True)
     logging.basicConfig(
         filename=str(log_dir / "agent_run.log"),
         level=logging.INFO,

@@ -2,10 +2,12 @@
   "version": 2,
   "builds": [
     { "src": "api/run.py", "use": "@vercel/python" },
-    { "src": "public/**", "use": "@vercel/static" }
+    { "src": "public/**", "use": "@vercel/static" },
+    { "src": "outputs/**", "use": "@vercel/static" }
   ],
   "routes": [
     { "src": "/api/run", "dest": "api/run.py" },
+    { "src": "/outputs/(.*)", "dest": "outputs/$1" },
     { "src": "/(.*)", "dest": "public/$1" }
   ]
 }

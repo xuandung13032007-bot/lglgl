@@ -5,9 +5,13 @@ import tempfile
 from pathlib import Path
 
 os.environ.setdefault("MPLCONFIGDIR", tempfile.mkdtemp(prefix="mpl_"))
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
+try:
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    HAS_MPL = True
+except ImportError:
+    HAS_MPL = False
 import numpy as np
 import pandas as pd
 
@@ -46,80 +50,82 @@ def run_eda(clean_csv: str, out_dir: str) -> dict:
         ["record_id", "order_date", "region", "channel", "segment", "category", "quantity", "unit_price_vnd", "discount_rate", "net_revenue_vnd"]
     ].to_dict(orient="records")
 
-    # ---- CHART 1: Distribution of COMPLETED Revenue ----
-    plt.figure(figsize=(9, 5))
-    cap = rev.quantile(0.99)
-    plt.hist(rev[rev <= cap] / 1e6, bins=40, color="#2563eb", alpha=0.75, edgecolor="white")
-    plt.axvline(stats["mean"] / 1e6, color="#dc2626", linestyle="--", linewidth=2, label=f"Mean: {stats['mean']/1e6:.2f}M VNĐ")
-    plt.axvline(stats["median"] / 1e6, color="#16a34a", linestyle="-", linewidth=2, label=f"Median: {stats['median']/1e6:.2f}M VNĐ")
-    plt.title("Phân phối doanh thu mỗi giao dịch COMPLETED (cắt hiển thị P99)", fontsize=12, fontweight="bold")
-    plt.xlabel("Doanh thu thuần mỗi giao dịch (Triệu VNĐ)")
-    plt.ylabel("Số đơn hàng")
-    plt.legend()
-    plt.grid(axis="y", alpha=0.3)
-    plt.tight_layout()
-    plt.savefig(charts_dir / "01_revenue_distribution.png", dpi=150)
-    plt.close()
+    # ---- CHARTS (skip on Vercel serverless if matplotlib not installed) ----
+    if HAS_MPL and not os.environ.get("VERCEL"):
+        # ---- CHART 1: Distribution of COMPLETED Revenue ----
+        plt.figure(figsize=(9, 5))
+        cap = rev.quantile(0.99)
+        plt.hist(rev[rev <= cap] / 1e6, bins=40, color="#2563eb", alpha=0.75, edgecolor="white")
+        plt.axvline(stats["mean"] / 1e6, color="#dc2626", linestyle="--", linewidth=2, label=f"Mean: {stats['mean']/1e6:.2f}M VNĐ")
+        plt.axvline(stats["median"] / 1e6, color="#16a34a", linestyle="-", linewidth=2, label=f"Median: {stats['median']/1e6:.2f}M VNĐ")
+        plt.title("Phân phối doanh thu mỗi giao dịch COMPLETED (cắt hiển thị P99)", fontsize=12, fontweight="bold")
+        plt.xlabel("Doanh thu thuần mỗi giao dịch (Triệu VNĐ)")
+        plt.ylabel("Số đơn hàng")
+        plt.legend()
+        plt.grid(axis="y", alpha=0.3)
+        plt.tight_layout()
+        plt.savefig(charts_dir / "01_revenue_distribution.png", dpi=150)
+        plt.close()
 
-    # ---- CHART 2: Monthly Trend (Revenue & Cancel Rate) ----
-    monthly = df.groupby("year_month").agg(
-        total_orders=("record_id", "count"),
-        cancelled_orders=("status", lambda s: (s == "CANCELLED").sum()),
-        completed_rev=("net_revenue_vnd", lambda s: s[df.loc[s.index, "status"] == "COMPLETED"].sum())
-    ).reset_index().sort_values("year_month")
-    monthly["cancel_rate_pct"] = monthly["cancelled_orders"] / monthly["total_orders"] * 100
+        # ---- CHART 2: Monthly Trend (Revenue & Cancel Rate) ----
+        monthly = df.groupby("year_month").agg(
+            total_orders=("record_id", "count"),
+            cancelled_orders=("status", lambda s: (s == "CANCELLED").sum()),
+            completed_rev=("net_revenue_vnd", lambda s: s[df.loc[s.index, "status"] == "COMPLETED"].sum())
+        ).reset_index().sort_values("year_month")
+        monthly["cancel_rate_pct"] = monthly["cancelled_orders"] / monthly["total_orders"] * 100
 
-    fig, ax1 = plt.subplots(figsize=(10, 5))
-    ax1.bar(monthly["year_month"], monthly["completed_rev"] / 1e9, color="#3b82f6", alpha=0.75, label="Doanh thu thuần (Tỷ VNĐ)")
-    ax1.set_ylabel("Doanh thu thuần (Tỷ VNĐ)", color="#1d4ed8")
-    ax1.tick_params(axis="x", rotation=45)
-    ax2 = ax1.twinx()
-    ax2.plot(monthly["year_month"], monthly["cancel_rate_pct"], color="#dc2626", marker="o", linewidth=2.2, label="Tỷ lệ hủy đơn (%)")
-    ax2.set_ylabel("Tỷ lệ hủy đơn (%)", color="#dc2626")
-    plt.title("Xu hướng Doanh thu thuần và Tỷ lệ hủy đơn theo tháng năm 2025", fontsize=12, fontweight="bold")
-    fig.legend(loc="upper left", bbox_to_anchor=(0.1, 0.92))
-    ax1.grid(axis="y", alpha=0.3)
-    plt.tight_layout()
-    plt.savefig(charts_dir / "02_monthly_trend.png", dpi=150)
-    plt.close()
+        fig, ax1 = plt.subplots(figsize=(10, 5))
+        ax1.bar(monthly["year_month"], monthly["completed_rev"] / 1e9, color="#3b82f6", alpha=0.75, label="Doanh thu thuần (Tỷ VNĐ)")
+        ax1.set_ylabel("Doanh thu thuần (Tỷ VNĐ)", color="#1d4ed8")
+        ax1.tick_params(axis="x", rotation=45)
+        ax2 = ax1.twinx()
+        ax2.plot(monthly["year_month"], monthly["cancel_rate_pct"], color="#dc2626", marker="o", linewidth=2.2, label="Tỷ lệ hủy đơn (%)")
+        ax2.set_ylabel("Tỷ lệ hủy đơn (%)", color="#dc2626")
+        plt.title("Xu hướng Doanh thu thuần và Tỷ lệ hủy đơn theo tháng năm 2025", fontsize=12, fontweight="bold")
+        fig.legend(loc="upper left", bbox_to_anchor=(0.1, 0.92))
+        ax1.grid(axis="y", alpha=0.3)
+        plt.tight_layout()
+        plt.savefig(charts_dir / "02_monthly_trend.png", dpi=150)
+        plt.close()
 
-    # ---- CHART 3: Group Comparison (Region & Channel) ----
-    fig, axes = plt.subplots(1, 2, figsize=(12, 5))
-    reg_grp = df.groupby("region").agg(
-        completed_rev=("net_revenue_vnd", lambda s: s[df.loc[s.index, "status"] == "COMPLETED"].sum() / 1e9),
-        cancel_rate=("status", lambda s: (s == "CANCELLED").mean() * 100)
-    ).sort_values("completed_rev", ascending=False)
-    axes[0].bar(reg_grp.index, reg_grp["completed_rev"], color="#0ea5e9")
-    axes[0].set_title("Doanh thu thuần theo Vùng (Tỷ VNĐ)", fontweight="bold")
-    axes[0].set_ylabel("Tỷ VNĐ")
-    axes[0].grid(axis="y", alpha=0.3)
+        # ---- CHART 3: Group Comparison (Region & Channel) ----
+        fig, axes = plt.subplots(1, 2, figsize=(12, 5))
+        reg_grp = df.groupby("region").agg(
+            completed_rev=("net_revenue_vnd", lambda s: s[df.loc[s.index, "status"] == "COMPLETED"].sum() / 1e9),
+            cancel_rate=("status", lambda s: (s == "CANCELLED").mean() * 100)
+        ).sort_values("completed_rev", ascending=False)
+        axes[0].bar(reg_grp.index, reg_grp["completed_rev"], color="#0ea5e9")
+        axes[0].set_title("Doanh thu thuần theo Vùng (Tỷ VNĐ)", fontweight="bold")
+        axes[0].set_ylabel("Tỷ VNĐ")
+        axes[0].grid(axis="y", alpha=0.3)
 
-    ch_grp = df.groupby("channel").agg(
-        completed_rev=("net_revenue_vnd", lambda s: s[df.loc[s.index, "status"] == "COMPLETED"].sum() / 1e9),
-        cancel_rate=("status", lambda s: (s == "CANCELLED").mean() * 100)
-    ).sort_values("cancel_rate", ascending=False)
-    axes[1].bar(ch_grp.index, ch_grp["cancel_rate"], color="#f97316")
-    axes[1].set_title("Tỷ lệ hủy đơn theo Kênh đặt hàng (%)", fontweight="bold")
-    axes[1].set_ylabel("Tỷ lệ hủy (%)")
-    axes[1].grid(axis="y", alpha=0.3)
-    plt.tight_layout()
-    plt.savefig(charts_dir / "03_group_comparison.png", dpi=150)
-    plt.close()
+        ch_grp = df.groupby("channel").agg(
+            completed_rev=("net_revenue_vnd", lambda s: s[df.loc[s.index, "status"] == "COMPLETED"].sum() / 1e9),
+            cancel_rate=("status", lambda s: (s == "CANCELLED").mean() * 100)
+        ).sort_values("cancel_rate", ascending=False)
+        axes[1].bar(ch_grp.index, ch_grp["cancel_rate"], color="#f97316")
+        axes[1].set_title("Tỷ lệ hủy đơn theo Kênh đặt hàng (%)", fontweight="bold")
+        axes[1].set_ylabel("Tỷ lệ hủy (%)")
+        axes[1].grid(axis="y", alpha=0.3)
+        plt.tight_layout()
+        plt.savefig(charts_dir / "03_group_comparison.png", dpi=150)
+        plt.close()
 
-    # ---- CHART 4: delivery_days vs event_score_mean ----
-    binned = valid_pairs.groupby("delivery_days")["event_score_mean"].agg(["mean", "count"]).reset_index()
-    plt.figure(figsize=(9, 5))
-    sample_pts = valid_pairs.sample(min(2000, len(valid_pairs)), random_state=42)
-    plt.scatter(sample_pts["delivery_days"], sample_pts["event_score_mean"], alpha=0.18, color="#64748b", s=14, label="Mẫu giao dịch")
-    plt.plot(binned["delivery_days"], binned["mean"], color="#dc2626", marker="o", linewidth=2.2, label="Điểm hài lòng TB theo ngày giao")
-    plt.title(f"Quan hệ giữa Số ngày giao dự kiến và Điểm hài lòng CSKH (Spearman ρ = {spearman_rho:.3f}, n = {n_pairs:,})", fontsize=11, fontweight="bold")
-    plt.xlabel("Số ngày giao dự kiến (delivery_days)")
-    plt.ylabel("Điểm hài lòng hỗ trợ bình quân (event_score_mean, 1–5)")
-    plt.legend()
-    plt.grid(alpha=0.3)
-    plt.tight_layout()
-    plt.savefig(charts_dir / "04_delivery_vs_event_score.png", dpi=150)
-    plt.close()
+        # ---- CHART 4: delivery_days vs event_score_mean ----
+        binned = valid_pairs.groupby("delivery_days")["event_score_mean"].agg(["mean", "count"]).reset_index()
+        plt.figure(figsize=(9, 5))
+        sample_pts = valid_pairs.sample(min(2000, len(valid_pairs)), random_state=42)
+        plt.scatter(sample_pts["delivery_days"], sample_pts["event_score_mean"], alpha=0.18, color="#64748b", s=14, label="Mẫu giao dịch")
+        plt.plot(binned["delivery_days"], binned["mean"], color="#dc2626", marker="o", linewidth=2.2, label="Điểm hài lòng TB theo ngày giao")
+        plt.title(f"Quan hệ giữa Số ngày giao dự kiến và Điểm hài lòng CSKH (Spearman ρ = {spearman_rho:.3f}, n = {n_pairs:,})", fontsize=11, fontweight="bold")
+        plt.xlabel("Số ngày giao dự kiến (delivery_days)")
+        plt.ylabel("Điểm hài lòng hỗ trợ bình quân (event_score_mean, 1–5)")
+        plt.legend()
+        plt.grid(alpha=0.3)
+        plt.tight_layout()
+        plt.savefig(charts_dir / "04_delivery_vs_event_score.png", dpi=150)
+        plt.close()
 
     eda_summary = {
         "completed_revenue_stats": stats,
