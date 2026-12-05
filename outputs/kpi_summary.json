@@ -1,0 +1,335 @@
+{
+  "overall_kpi": {
+    "total_orders": 47400,
+    "completed_orders": 41070,
+    "cancelled_orders": 6330,
+    "net_revenue_vnd": 108174930000.0,
+    "gross_profit_vnd": 19621110000.0,
+    "gross_margin_pct": 18.1383,
+    "aov_vnd": 2633916.0,
+    "target_revenue_vnd": 111071000000.0,
+    "target_achievement_pct": 97.3926,
+    "cancel_rate_pct": 13.3544,
+    "completion_rate_pct": 86.6456,
+    "cancelled_gmv_vnd": 17185042000.0,
+    "avg_support_contacts": 0.5431,
+    "avg_event_score": 3.0111
+  },
+  "q3_kpi": {
+    "total_orders": 13297,
+    "completed_orders": 11926,
+    "cancelled_orders": 1371,
+    "net_revenue_vnd": 31899503500.0,
+    "gross_profit_vnd": 6022683500.0,
+    "gross_margin_pct": 18.8802,
+    "aov_vnd": 2674786.47,
+    "target_revenue_vnd": 31778000000.0,
+    "target_achievement_pct": 100.3824,
+    "cancel_rate_pct": 10.3106,
+    "completion_rate_pct": 89.6894,
+    "cancelled_gmv_vnd": 3761075000.0,
+    "avg_support_contacts": 0.4179,
+    "avg_event_score": 3.4969
+  },
+  "q4_kpi": {
+    "total_orders": 14369,
+    "completed_orders": 11383,
+    "cancelled_orders": 2986,
+    "net_revenue_vnd": 29239563500.0,
+    "gross_profit_vnd": 4628047500.0,
+    "gross_margin_pct": 15.828,
+    "aov_vnd": 2568704.52,
+    "target_revenue_vnd": 32717000000.0,
+    "target_achievement_pct": 89.3712,
+    "cancel_rate_pct": 20.7808,
+    "completion_rate_pct": 79.2192,
+    "cancelled_gmv_vnd": 7970585000.0,
+    "avg_support_contacts": 0.8475,
+    "avg_event_score": 2.3489
+  },
+  "q4_vs_q3_delta_revenue_vnd": -2659940000.0,
+  "q4_vs_q3_delta_cancel_pp": 10.47,
+  "reconcile_checks": {
+    "region": {
+      "sum_delta_vnd": -2659940000.0,
+      "total_delta_vnd": -2659940000.0,
+      "diff_vnd": 0.0,
+      "reconciled": true
+    },
+    "channel": {
+      "sum_delta_vnd": -2659940000.0,
+      "total_delta_vnd": -2659940000.0,
+      "diff_vnd": 0.0,
+      "reconciled": true
+    },
+    "category": {
+      "sum_delta_vnd": -2659940000.0,
+      "total_delta_vnd": -2659940000.0,
+      "diff_vnd": 0.0,
+      "reconciled": true
+    }
+  },
+  "checkpoint_3_pass": true,
+  "decomposition": [
+    {
+      "dimension": "region",
+      "value": "Miền Trung",
+      "q3_revenue_vnd": 6408735500.0,
+      "q4_revenue_vnd": 4927573500.0,
+      "delta_revenue_vnd": -1481162000.0,
+      "q3_cancel_rate_pct": 9.16,
+      "q4_cancel_rate_pct": 26.61,
+      "delta_cancel_pp": 17.45,
+      "q3_orders": 2489,
+      "q4_orders": 2747,
+      "contribution_pct_of_delta": 55.68
+    },
+    {
+      "dimension": "region",
+      "value": "Miền Nam",
+      "q3_revenue_vnd": 12256660500.0,
+      "q4_revenue_vnd": 10907574000.0,
+      "delta_revenue_vnd": -1349086500.0,
+      "q3_cancel_rate_pct": 10.12,
+      "q4_cancel_rate_pct": 25.4,
+      "delta_cancel_pp": 15.28,
+      "q3_orders": 5139,
+      "q4_orders": 5618,
+      "contribution_pct_of_delta": 50.72
+    },
+    {
+      "dimension": "region",
+      "value": "Miền Tây",
+      "q3_revenue_vnd": 5180042000.0,
+      "q4_revenue_vnd": 5009378000.0,
+      "delta_revenue_vnd": -170664000.0,
+      "q3_cancel_rate_pct": 10.4,
+      "q4_cancel_rate_pct": 14.61,
+      "delta_cancel_pp": 4.21,
+      "q3_orders": 2164,
+      "q4_orders": 2286,
+      "contribution_pct_of_delta": 6.42
+    },
+    {
+      "dimension": "region",
+      "value": "Miền Bắc",
+      "q3_revenue_vnd": 8054065500.0,
+      "q4_revenue_vnd": 8395038000.0,
+      "delta_revenue_vnd": 340972500.0,
+      "q3_cancel_rate_pct": 11.36,
+      "q4_cancel_rate_pct": 13.29,
+      "delta_cancel_pp": 1.93,
+      "q3_orders": 3505,
+      "q4_orders": 3718,
+      "contribution_pct_of_delta": -12.82
+    },
+    {
+      "dimension": "channel",
+      "value": "Web",
+      "q3_revenue_vnd": 10744299000.0,
+      "q4_revenue_vnd": 7599188500.0,
+      "delta_revenue_vnd": -3145110500.0,
+      "q3_cancel_rate_pct": 8.12,
+      "q4_cancel_rate_pct": 18.29,
+      "delta_cancel_pp": 10.17,
+      "q3_orders": 4530,
+      "q4_orders": 3564,
+      "contribution_pct_of_delta": 118.24
+    },
+    {
+      "dimension": "channel",
+      "value": "Social",
+      "q3_revenue_vnd": 4875815500.0,
+      "q4_revenue_vnd": 3446881000.0,
+      "delta_revenue_vnd": -1428934500.0,
+      "q3_cancel_rate_pct": 8.3,
+      "q4_cancel_rate_pct": 17.98,
+      "delta_cancel_pp": 9.68,
+      "q3_orders": 1856,
+      "q4_orders": 1485,
+      "contribution_pct_of_delta": 53.72
+    },
+    {
+      "dimension": "channel",
+      "value": "App",
+      "q3_revenue_vnd": 16279389000.0,
+      "q4_revenue_vnd": 18193494000.0,
+      "delta_revenue_vnd": 1914105000.0,
+      "q3_cancel_rate_pct": 12.28,
+      "q4_cancel_rate_pct": 22.18,
+      "delta_cancel_pp": 9.89,
+      "q3_orders": 6911,
+      "q4_orders": 9320,
+      "contribution_pct_of_delta": -71.96
+    },
+    {
+      "dimension": "category",
+      "value": "Điện tử",
+      "q3_revenue_vnd": 18306589500.0,
+      "q4_revenue_vnd": 16897529500.0,
+      "delta_revenue_vnd": -1409060000.0,
+      "q3_cancel_rate_pct": 10.86,
+      "q4_cancel_rate_pct": 24.01,
+      "delta_cancel_pp": 13.16,
+      "q3_orders": 2745,
+      "q4_orders": 2890,
+      "contribution_pct_of_delta": 52.97
+    },
+    {
+      "dimension": "category",
+      "value": "Gia dụng",
+      "q3_revenue_vnd": 7284885500.0,
+      "q4_revenue_vnd": 6445284500.0,
+      "delta_revenue_vnd": -839601000.0,
+      "q3_cancel_rate_pct": 9.64,
+      "q4_cancel_rate_pct": 21.36,
+      "delta_cancel_pp": 11.73,
+      "q3_orders": 2719,
+      "q4_orders": 2893,
+      "contribution_pct_of_delta": 31.56
+    },
+    {
+      "dimension": "category",
+      "value": "Mỹ phẩm",
+      "q3_revenue_vnd": 3169776500.0,
+      "q4_revenue_vnd": 2862872000.0,
+      "delta_revenue_vnd": -306904500.0,
+      "q3_cancel_rate_pct": 9.81,
+      "q4_cancel_rate_pct": 19.31,
+      "delta_cancel_pp": 9.5,
+      "q3_orders": 2619,
+      "q4_orders": 2801,
+      "contribution_pct_of_delta": 11.54
+    },
+    {
+      "dimension": "category",
+      "value": "Thời trang",
+      "q3_revenue_vnd": 2320266500.0,
+      "q4_revenue_vnd": 2249421000.0,
+      "delta_revenue_vnd": -70845500.0,
+      "q3_cancel_rate_pct": 12.5,
+      "q4_cancel_rate_pct": 21.09,
+      "delta_cancel_pp": 8.58,
+      "q3_orders": 2567,
+      "q4_orders": 2874,
+      "contribution_pct_of_delta": 2.66
+    },
+    {
+      "dimension": "category",
+      "value": "Bách hóa",
+      "q3_revenue_vnd": 817985500.0,
+      "q4_revenue_vnd": 784456500.0,
+      "delta_revenue_vnd": -33529000.0,
+      "q3_cancel_rate_pct": 8.8,
+      "q4_cancel_rate_pct": 18.1,
+      "delta_cancel_pp": 9.3,
+      "q3_orders": 2647,
+      "q4_orders": 2911,
+      "contribution_pct_of_delta": 1.26
+    }
+  ],
+  "cancel_by_delivery": [
+    {
+      "delivery_bucket": "1-3 ngày (Nhanh)",
+      "total_orders": 24527,
+      "cancelled_orders": 2274,
+      "cancel_rate_pct": 9.27,
+      "avg_support_contacts": 0.396
+    },
+    {
+      "delivery_bucket": "4-5 ngày (Trung bình)",
+      "total_orders": 16108,
+      "cancelled_orders": 2213,
+      "cancel_rate_pct": 13.74,
+      "avg_support_contacts": 0.536
+    },
+    {
+      "delivery_bucket": "6-8 ngày (Chậm)",
+      "total_orders": 6231,
+      "cancelled_orders": 1665,
+      "cancel_rate_pct": 26.72,
+      "avg_support_contacts": 1.085
+    },
+    {
+      "delivery_bucket": "9+ ngày (Rất chậm)",
+      "total_orders": 534,
+      "cancelled_orders": 178,
+      "cancel_rate_pct": 33.33,
+      "avg_support_contacts": 1.172
+    }
+  ],
+  "cancel_by_support": [
+    {
+      "support_bucket": "0 lần (Không liên hệ)",
+      "total_orders": 31905,
+      "cancelled_orders": 2038,
+      "cancel_rate_pct": 6.39,
+      "avg_event_score": NaN
+    },
+    {
+      "support_bucket": "1 lần",
+      "total_orders": 8433,
+      "cancelled_orders": 893,
+      "cancel_rate_pct": 10.59,
+      "avg_event_score": 3.254
+    },
+    {
+      "support_bucket": "2 lần",
+      "total_orders": 4520,
+      "cancelled_orders": 1491,
+      "cancel_rate_pct": 32.99,
+      "avg_event_score": 2.865
+    },
+    {
+      "support_bucket": "3+ lần",
+      "total_orders": 2542,
+      "cancelled_orders": 1908,
+      "cancel_rate_pct": 75.06,
+      "avg_event_score": 2.488
+    }
+  ],
+  "h2_discount_q3_q4": [
+    {
+      "quarter": "Q3",
+      "discount_bucket": "0-5% (Thấp)",
+      "total_orders": 7887,
+      "cancel_rate_pct": 10.11,
+      "gross_margin_pct": 22.24
+    },
+    {
+      "quarter": "Q3",
+      "discount_bucket": "5-15% (Trung bình)",
+      "total_orders": 4625,
+      "cancel_rate_pct": 10.16,
+      "gross_margin_pct": 14.32
+    },
+    {
+      "quarter": "Q3",
+      "discount_bucket": ">15% (Cao)",
+      "total_orders": 785,
+      "cancel_rate_pct": 13.25,
+      "gross_margin_pct": 5.37
+    },
+    {
+      "quarter": "Q4",
+      "discount_bucket": "0-5% (Thấp)",
+      "total_orders": 5270,
+      "cancel_rate_pct": 19.62,
+      "gross_margin_pct": 21.92
+    },
+    {
+      "quarter": "Q4",
+      "discount_bucket": "5-15% (Trung bình)",
+      "total_orders": 6421,
+      "cancel_rate_pct": 20.43,
+      "gross_margin_pct": 14.16
+    },
+    {
+      "quarter": "Q4",
+      "discount_bucket": ">15% (Cao)",
+      "total_orders": 2678,
+      "cancel_rate_pct": 23.9,
+      "gross_margin_pct": 3.56
+    }
+  ]
+}

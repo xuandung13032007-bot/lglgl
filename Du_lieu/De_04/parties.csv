@@ -1,0 +1,3501 @@
+﻿party_id,customer_name,segment,city,registered_date
+CUS_00001,Khách hàng 00001,Thường xuyên,Nha Trang,2022-12-24
+CUS_00002,Khách hàng 00002,Thường xuyên,Hà Nội,2022-01-08
+CUS_00003,Khách hàng 00003,Thường xuyên,Hà Nội,2024-02-19
+CUS_00004,Khách hàng 00004,Mới,An Giang,2022-03-31
+CUS_00005,Khách hàng 00005,Thường xuyên,Đà Nẵng,2022-06-01
+CUS_00006,Khách hàng 00006,Thường xuyên,TP.HCM,2022-11-01
+CUS_00007,Khách hàng 00007,VIP,Hải Phòng,2024-08-12
+CUS_00008,Khách hàng 00008,Mới,TP.HCM,2023-11-08
+CUS_00009,Khách hàng 00009,Mới,Bình Dương,2023-09-11
+CUS_00010,Khách hàng 00010,Mới,Hà Nội,2023-07-27
+CUS_00011,Khách hàng 00011,Thường xuyên,Nha Trang,2022-12-01
+CUS_00012,Khách hàng 00012,VIP,TP.HCM,2022-02-06
+CUS_00013,Khách hàng 00013,Thường xuyên,Bình Dương,2022-06-24
+CUS_00014,Khách hàng 00014,Mới,Nha Trang,2023-12-16
+CUS_00015,Khách hàng 00015,Thường xuyên,Hải Phòng,2024-01-10
+CUS_00016,Khách hàng 00016,Mới,Cần Thơ,2022-02-03
+CUS_00017,Khách hàng 00017,Thường xuyên,Đà Nẵng,2024-02-05
+CUS_00018,Khách hàng 00018,Thường xuyên,Cần Thơ,2023-06-26
+CUS_00019,Khách hàng 00019,Mới,TP.HCM,2024-05-23
+CUS_00020,Khách hàng 00020,Thường xuyên,TP.HCM,2022-08-26
+CUS_00021,Khách hàng 00021,Mới,An Giang,2024-02-03
+CUS_00022,Khách hàng 00022,Thường xuyên,Đà Nẵng,2022-12-20
+CUS_00023,Khách hàng 00023,Thường xuyên,An Giang,2022-03-02
+CUS_00024,Khách hàng 00024,Thường xuyên,An Giang,2023-11-26
+CUS_00025,Khách hàng 00025,Mới,Đà Nẵng,2023-02-08
+CUS_00026,Khách hàng 00026,Mới,An Giang,2022-08-19
+CUS_00027,Khách hàng 00027,Thường xuyên,Bình Dương,2024-02-15
+CUS_00028,Khách hàng 00028,Thường xuyên,Cần Thơ,2022-09-23
+CUS_00029,Khách hàng 00029,Mới,Đà Nẵng,2023-09-18
+CUS_00030,Khách hàng 00030,Thường xuyên,Hải Phòng,2023-01-07
+CUS_00031,Khách hàng 00031,VIP,Cần Thơ,2022-11-06
+CUS_00032,Khách hàng 00032,Mới,Hải Phòng,2022-09-21
+CUS_00033,Khách hàng 00033,Thường xuyên,Hà Nội,2024-09-16
+CUS_00034,Khách hàng 00034,Mới,Hải Phòng,2022-08-25
+CUS_00035,Khách hàng 00035,VIP,Bình Dương,2024-03-05
+CUS_00036,Khách hàng 00036,Thường xuyên,An Giang,2024-07-26
+CUS_00037,Khách hàng 00037,Mới,Bình Dương,2024-11-20
+CUS_00038,Khách hàng 00038,VIP,An Giang,2022-07-17
+CUS_00039,Khách hàng 00039,Thường xuyên,Cần Thơ,2024-08-22
+CUS_00040,Khách hàng 00040,VIP,Đà Nẵng,2024-12-31
+CUS_00041,Khách hàng 00041,Doanh nghiệp,Cần Thơ,2022-09-04
+CUS_00042,Khách hàng 00042,Doanh nghiệp,Cần Thơ,2023-11-26
+CUS_00043,Khách hàng 00043,Thường xuyên,Bình Dương,2023-12-16
+CUS_00044,Khách hàng 00044,Thường xuyên,Nha Trang,2022-08-09
+CUS_00045,Khách hàng 00045,VIP,Hải Phòng,2023-05-17
+CUS_00046,Khách hàng 00046,Thường xuyên,Cần Thơ,2023-12-13
+CUS_00047,Khách hàng 00047,Thường xuyên,Bình Dương,2023-04-23
+CUS_00048,Khách hàng 00048,Mới,Cần Thơ,2022-07-18
+CUS_00049,Khách hàng 00049,Mới,An Giang,2024-07-18
+CUS_00050,Khách hàng 00050,Thường xuyên,Hải Phòng,2024-09-03
+CUS_00051,Khách hàng 00051,Mới,Hà Nội,2023-01-14
+CUS_00052,Khách hàng 00052,Thường xuyên,An Giang,2023-03-31
+CUS_00053,Khách hàng 00053,Mới,Nha Trang,2022-01-13
+CUS_00054,Khách hàng 00054,Doanh nghiệp,An Giang,2024-02-11
+CUS_00055,Khách hàng 00055,Mới,TP.HCM,2023-06-25
+CUS_00056,Khách hàng 00056,VIP,Nha Trang,2022-08-07
+CUS_00057,Khách hàng 00057,VIP,Hải Phòng,2024-02-14
+CUS_00058,Khách hàng 00058,Mới,Nha Trang,2024-01-21
+CUS_00059,Khách hàng 00059,VIP,Hải Phòng,2022-01-01
+CUS_00060,Khách hàng 00060,Thường xuyên,Bình Dương,2022-12-30
+CUS_00061,Khách hàng 00061,Mới,Đà Nẵng,2024-11-20
+CUS_00062,Khách hàng 00062,Mới,Hà Nội,2022-03-31
+CUS_00063,Khách hàng 00063,Mới,Đà Nẵng,2022-09-30
+CUS_00064,Khách hàng 00064,Thường xuyên,Bình Dương,2023-02-02
+CUS_00065,Khách hàng 00065,Thường xuyên,Cần Thơ,2024-01-07
+CUS_00066,Khách hàng 00066,VIP,An Giang,2022-07-22
+CUS_00067,Khách hàng 00067,Mới,An Giang,2023-04-28
+CUS_00068,Khách hàng 00068,VIP,Đà Nẵng,2023-06-06
+CUS_00069,Khách hàng 00069,Doanh nghiệp,Đà Nẵng,2024-08-12
+CUS_00070,Khách hàng 00070,Mới,Bình Dương,2023-03-05
+CUS_00071,Khách hàng 00071,Thường xuyên,TP.HCM,2024-01-12
+CUS_00072,Khách hàng 00072,Thường xuyên,Nha Trang,2023-04-12
+CUS_00073,Khách hàng 00073,Mới,Cần Thơ,2024-05-19
+CUS_00074,Khách hàng 00074,Mới,Đà Nẵng,2024-07-31
+CUS_00075,Khách hàng 00075,Thường xuyên,Cần Thơ,2023-10-07
+CUS_00076,Khách hàng 00076,Mới,TP.HCM,2023-09-15
+CUS_00077,Khách hàng 00077,Thường xuyên,Cần Thơ,2024-07-24
+CUS_00078,Khách hàng 00078,Thường xuyên,Hải Phòng,2022-06-03
+CUS_00079,Khách hàng 00079,Mới,Hà Nội,2022-02-23
+CUS_00080,Khách hàng 00080,Mới,Hải Phòng,2024-03-31
+CUS_00081,Khách hàng 00081,Mới,Nha Trang,2022-02-24
+CUS_00082,Khách hàng 00082,Thường xuyên,Hải Phòng,2024-09-23
+CUS_00083,Khách hàng 00083,VIP,Đà Nẵng,2024-12-15
+CUS_00084,Khách hàng 00084,Thường xuyên,Nha Trang,2023-10-13
+CUS_00085,Khách hàng 00085,VIP,An Giang,2023-07-30
+CUS_00086,Khách hàng 00086,Mới,Hải Phòng,2023-12-27
+CUS_00087,Khách hàng 00087,Thường xuyên,Cần Thơ,2022-01-13
+CUS_00088,Khách hàng 00088,Thường xuyên,Hải Phòng,2023-11-08
+CUS_00089,Khách hàng 00089,VIP,Nha Trang,2023-08-05
+CUS_00090,Khách hàng 00090,Thường xuyên,TP.HCM,2023-03-27
+CUS_00091,Khách hàng 00091,Thường xuyên,TP.HCM,2022-12-26
+CUS_00092,Khách hàng 00092,Thường xuyên,Cần Thơ,2024-10-28
+CUS_00093,Khách hàng 00093,Thường xuyên,An Giang,2022-09-11
+CUS_00094,Khách hàng 00094,Thường xuyên,Bình Dương,2024-05-07
+CUS_00095,Khách hàng 00095,VIP,Cần Thơ,2022-07-31
+CUS_00096,Khách hàng 00096,Thường xuyên,Hà Nội,2024-07-15
+CUS_00097,Khách hàng 00097,Thường xuyên,An Giang,2024-12-26
+CUS_00098,Khách hàng 00098,Thường xuyên,An Giang,2022-10-23
+CUS_00099,Khách hàng 00099,Mới,Đà Nẵng,2022-10-06
+CUS_00100,Khách hàng 00100,Mới,Cần Thơ,2022-12-31
+CUS_00101,Khách hàng 00101,Mới,TP.HCM,2024-05-31
+CUS_00102,Khách hàng 00102,Mới,Nha Trang,2022-09-12
+CUS_00103,Khách hàng 00103,VIP,An Giang,2022-09-08
+CUS_00104,Khách hàng 00104,Mới,Cần Thơ,2023-12-08
+CUS_00105,Khách hàng 00105,VIP,Nha Trang,2023-04-21
+CUS_00106,Khách hàng 00106,VIP,Cần Thơ,2022-10-18
+CUS_00107,Khách hàng 00107,Mới,Hà Nội,2024-10-09
+CUS_00108,Khách hàng 00108,Thường xuyên,Bình Dương,2023-01-23
+CUS_00109,Khách hàng 00109,Mới,Nha Trang,2024-09-18
+CUS_00110,Khách hàng 00110,Thường xuyên,Nha Trang,2023-08-29
+CUS_00111,Khách hàng 00111,Mới,Đà Nẵng,2022-04-05
+CUS_00112,Khách hàng 00112,Mới,Bình Dương,2022-01-26
+CUS_00113,Khách hàng 00113,Thường xuyên,An Giang,2024-03-13
+CUS_00114,Khách hàng 00114,Doanh nghiệp,Hà Nội,2023-01-27
+CUS_00115,Khách hàng 00115,Thường xuyên,Bình Dương,2022-07-23
+CUS_00116,Khách hàng 00116,Mới,Hải Phòng,2024-07-23
+CUS_00117,Khách hàng 00117,VIP,Đà Nẵng,2023-05-30
+CUS_00118,Khách hàng 00118,Thường xuyên,Đà Nẵng,2023-07-11
+CUS_00119,Khách hàng 00119,Doanh nghiệp,Đà Nẵng,2022-06-24
+CUS_00120,Khách hàng 00120,Mới,Bình Dương,2023-06-03
+CUS_00121,Khách hàng 00121,Mới,Cần Thơ,2024-03-09
+CUS_00122,Khách hàng 00122,Thường xuyên,Đà Nẵng,2022-11-18
+CUS_00123,Khách hàng 00123,Mới,Đà Nẵng,2022-10-25
+CUS_00124,Khách hàng 00124,Thường xuyên,Đà Nẵng,2023-07-04
+CUS_00125,Khách hàng 00125,Thường xuyên,An Giang,2022-07-28
+CUS_00126,Khách hàng 00126,Thường xuyên,Nha Trang,2022-03-10
+CUS_00127,Khách hàng 00127,Mới,Bình Dương,2023-09-18
+CUS_00128,Khách hàng 00128,Doanh nghiệp,An Giang,2023-12-19
+CUS_00129,Khách hàng 00129,Thường xuyên,Hải Phòng,2023-12-06
+CUS_00130,Khách hàng 00130,Thường xuyên,Hải Phòng,2022-07-12
+CUS_00131,Khách hàng 00131,Mới,Bình Dương,2024-03-11
+CUS_00132,Khách hàng 00132,Mới,Bình Dương,2024-09-06
+CUS_00133,Khách hàng 00133,Mới,Bình Dương,2024-10-03
+CUS_00134,Khách hàng 00134,Thường xuyên,Nha Trang,2024-12-06
+CUS_00135,Khách hàng 00135,VIP,Cần Thơ,2025-01-03
+CUS_00136,Khách hàng 00136,Mới,An Giang,2024-09-18
+CUS_00137,Khách hàng 00137,Thường xuyên,An Giang,2022-09-22
+CUS_00138,Khách hàng 00138,Mới,Bình Dương,2023-08-03
+CUS_00139,Khách hàng 00139,VIP,Đà Nẵng,2022-05-09
+CUS_00140,Khách hàng 00140,Thường xuyên,An Giang,2022-12-31
+CUS_00141,Khách hàng 00141,Mới,Nha Trang,2024-01-17
+CUS_00142,Khách hàng 00142,Mới,Hải Phòng,2023-03-29
+CUS_00143,Khách hàng 00143,Mới,An Giang,2023-03-18
+CUS_00144,Khách hàng 00144,Thường xuyên,Hà Nội,2022-12-22
+CUS_00145,Khách hàng 00145,Thường xuyên,Cần Thơ,2023-07-24
+CUS_00146,Khách hàng 00146,Mới,Hà Nội,2024-01-24
+CUS_00147,Khách hàng 00147,Thường xuyên,Nha Trang,2022-04-06
+CUS_00148,Khách hàng 00148,Mới,Bình Dương,2022-02-22
+CUS_00149,Khách hàng 00149,Mới,Nha Trang,2022-10-28
+CUS_00150,Khách hàng 00150,Thường xuyên,Hải Phòng,2024-03-28
+CUS_00151,Khách hàng 00151,Thường xuyên,An Giang,2022-09-08
+CUS_00152,Khách hàng 00152,Thường xuyên,Hà Nội,2022-10-06
+CUS_00153,Khách hàng 00153,Mới,Bình Dương,2022-03-14
+CUS_00154,Khách hàng 00154,Mới,Cần Thơ,2024-01-10
+CUS_00155,Khách hàng 00155,Thường xuyên,Hà Nội,2023-06-06
+CUS_00156,Khách hàng 00156,Thường xuyên,Hải Phòng,2024-07-08
+CUS_00157,Khách hàng 00157,Mới,Bình Dương,2022-01-26
+CUS_00158,Khách hàng 00158,Mới,Cần Thơ,2022-11-22
+CUS_00159,Khách hàng 00159,VIP,Nha Trang,2023-10-01
+CUS_00160,Khách hàng 00160,Mới,Hải Phòng,2024-10-13
+CUS_00161,Khách hàng 00161,Mới,Hà Nội,2023-08-30
+CUS_00162,Khách hàng 00162,Mới,An Giang,2023-06-30
+CUS_00163,Khách hàng 00163,Mới,Cần Thơ,2022-05-31
+CUS_00164,Khách hàng 00164,Mới,TP.HCM,2024-07-14
+CUS_00165,Khách hàng 00165,Thường xuyên,Hà Nội,2023-12-23
+CUS_00166,Khách hàng 00166,VIP,Cần Thơ,2024-12-10
+CUS_00167,Khách hàng 00167,Thường xuyên,Hải Phòng,2023-05-15
+CUS_00168,Khách hàng 00168,Mới,TP.HCM,2024-05-24
+CUS_00169,Khách hàng 00169,Thường xuyên,TP.HCM,2023-10-06
+CUS_00170,Khách hàng 00170,Thường xuyên,Bình Dương,2024-07-04
+CUS_00171,Khách hàng 00171,Mới,Bình Dương,2022-07-07
+CUS_00172,Khách hàng 00172,Thường xuyên,Nha Trang,2023-08-13
+CUS_00173,Khách hàng 00173,Mới,TP.HCM,2023-05-29
+CUS_00174,Khách hàng 00174,VIP,Nha Trang,2023-04-26
+CUS_00175,Khách hàng 00175,Mới,Hải Phòng,2024-01-20
+CUS_00176,Khách hàng 00176,Thường xuyên,TP.HCM,2022-02-14
+CUS_00177,Khách hàng 00177,Mới,Hải Phòng,2022-05-08
+CUS_00178,Khách hàng 00178,Thường xuyên,An Giang,2024-03-11
+CUS_00179,Khách hàng 00179,Thường xuyên,Hà Nội,2022-09-19
+CUS_00180,Khách hàng 00180,Thường xuyên,Hải Phòng,2022-01-01
+CUS_00181,Khách hàng 00181,Thường xuyên,Cần Thơ,2022-10-05
+CUS_00182,Khách hàng 00182,Thường xuyên,Bình Dương,2023-06-03
+CUS_00183,Khách hàng 00183,Mới,An Giang,2022-07-20
+CUS_00184,Khách hàng 00184,Thường xuyên,Bình Dương,2023-09-03
+CUS_00185,Khách hàng 00185,Thường xuyên,An Giang,2024-09-11
+CUS_00186,Khách hàng 00186,Thường xuyên,Đà Nẵng,2024-09-12
+CUS_00187,Khách hàng 00187,Thường xuyên,Bình Dương,2023-09-21
+CUS_00188,Khách hàng 00188,Mới,Hải Phòng,2023-03-01
+CUS_00189,Khách hàng 00189,Mới,Đà Nẵng,2022-10-13
+CUS_00190,Khách hàng 00190,Mới,TP.HCM,2022-06-09
+CUS_00191,Khách hàng 00191,Thường xuyên,Đà Nẵng,2024-04-21
+CUS_00192,Khách hàng 00192,Thường xuyên,Hải Phòng,2024-01-12
+CUS_00193,Khách hàng 00193,Thường xuyên,Nha Trang,2022-05-17
+CUS_00194,Khách hàng 00194,Mới,Hà Nội,2024-08-01
+CUS_00195,Khách hàng 00195,Thường xuyên,An Giang,2023-08-30
+CUS_00196,Khách hàng 00196,Thường xuyên,TP.HCM,2024-01-27
+CUS_00197,Khách hàng 00197,Thường xuyên,An Giang,2022-08-15
+CUS_00198,Khách hàng 00198,Mới,An Giang,2023-08-23
+CUS_00199,Khách hàng 00199,Mới,Cần Thơ,2024-03-09
+CUS_00200,Khách hàng 00200,Thường xuyên,Hải Phòng,2023-05-22
+CUS_00201,Khách hàng 00201,Thường xuyên,Nha Trang,2022-09-23
+CUS_00202,Khách hàng 00202,Thường xuyên,TP.HCM,2024-03-28
+CUS_00203,Khách hàng 00203,Mới,TP.HCM,2023-04-18
+CUS_00204,Khách hàng 00204,Thường xuyên,An Giang,2022-09-11
+CUS_00205,Khách hàng 00205,Mới,Nha Trang,2022-04-17
+CUS_00206,Khách hàng 00206,VIP,Hải Phòng,2024-05-20
+CUS_00207,Khách hàng 00207,Thường xuyên,TP.HCM,2022-01-09
+CUS_00208,Khách hàng 00208,VIP,Nha Trang,2022-11-14
+CUS_00209,Khách hàng 00209,Thường xuyên,TP.HCM,2024-05-20
+CUS_00210,Khách hàng 00210,Mới,An Giang,2024-07-19
+CUS_00211,Khách hàng 00211,Thường xuyên,Hà Nội,2023-10-12
+CUS_00212,Khách hàng 00212,Thường xuyên,Bình Dương,2024-10-30
+CUS_00213,Khách hàng 00213,Thường xuyên,Cần Thơ,2024-06-21
+CUS_00214,Khách hàng 00214,Mới,Nha Trang,2024-02-07
+CUS_00215,Khách hàng 00215,Mới,Hà Nội,2024-04-12
+CUS_00216,Khách hàng 00216,Thường xuyên,Hải Phòng,2023-09-02
+CUS_00217,Khách hàng 00217,Thường xuyên,Đà Nẵng,2022-10-18
+CUS_00218,Khách hàng 00218,Mới,Nha Trang,2022-05-26
+CUS_00219,Khách hàng 00219,Mới,Đà Nẵng,2022-12-24
+CUS_00220,Khách hàng 00220,VIP,TP.HCM,2023-01-30
+CUS_00221,Khách hàng 00221,Doanh nghiệp,Bình Dương,2023-05-08
+CUS_00222,Khách hàng 00222,Thường xuyên,Bình Dương,2023-01-13
+CUS_00223,Khách hàng 00223,Mới,TP.HCM,2022-03-09
+CUS_00224,Khách hàng 00224,Thường xuyên,Hải Phòng,2024-02-01
+CUS_00225,Khách hàng 00225,Mới,Nha Trang,2022-04-10
+CUS_00226,Khách hàng 00226,VIP,An Giang,2022-07-26
+CUS_00227,Khách hàng 00227,Thường xuyên,An Giang,2023-07-11
+CUS_00228,Khách hàng 00228,Thường xuyên,Bình Dương,2022-05-31
+CUS_00229,Khách hàng 00229,Thường xuyên,Cần Thơ,2024-11-24
+CUS_00230,Khách hàng 00230,Doanh nghiệp,Hà Nội,2022-11-10
+CUS_00231,Khách hàng 00231,Doanh nghiệp,Hà Nội,2022-01-17
+CUS_00232,Khách hàng 00232,Mới,Hải Phòng,2023-11-04
+CUS_00233,Khách hàng 00233,Thường xuyên,Cần Thơ,2024-06-22
+CUS_00234,Khách hàng 00234,Thường xuyên,Cần Thơ,2023-03-09
+CUS_00235,Khách hàng 00235,Mới,Cần Thơ,2023-02-23
+CUS_00236,Khách hàng 00236,Mới,Nha Trang,2022-10-06
+CUS_00237,Khách hàng 00237,Mới,Hải Phòng,2023-03-14
+CUS_00238,Khách hàng 00238,Doanh nghiệp,TP.HCM,2023-12-10
+CUS_00239,Khách hàng 00239,Mới,Hà Nội,2022-07-21
+CUS_00240,Khách hàng 00240,Mới,Hà Nội,2022-08-11
+CUS_00241,Khách hàng 00241,Mới,Bình Dương,2022-02-22
+CUS_00242,Khách hàng 00242,Thường xuyên,An Giang,2022-12-29
+CUS_00243,Khách hàng 00243,VIP,Bình Dương,2023-02-19
+CUS_00244,Khách hàng 00244,Thường xuyên,Cần Thơ,2023-08-04
+CUS_00245,Khách hàng 00245,Thường xuyên,Bình Dương,2024-11-24
+CUS_00246,Khách hàng 00246,VIP,An Giang,2023-03-08
+CUS_00247,Khách hàng 00247,VIP,Hải Phòng,2022-12-02
+CUS_00248,Khách hàng 00248,Thường xuyên,Bình Dương,2023-11-26
+CUS_00249,Khách hàng 00249,Thường xuyên,Nha Trang,2024-11-15
+CUS_00250,Khách hàng 00250,Mới,Hải Phòng,2022-11-14
+CUS_00251,Khách hàng 00251,VIP,Đà Nẵng,2024-08-06
+CUS_00252,Khách hàng 00252,Thường xuyên,Nha Trang,2024-06-26
+CUS_00253,Khách hàng 00253,VIP,Bình Dương,2022-02-02
+CUS_00254,Khách hàng 00254,Thường xuyên,Bình Dương,2022-08-26
+CUS_00255,Khách hàng 00255,Thường xuyên,TP.HCM,2022-08-08
+CUS_00256,Khách hàng 00256,Doanh nghiệp,Hải Phòng,2024-10-02
+CUS_00257,Khách hàng 00257,VIP,Hà Nội,2022-03-21
+CUS_00258,Khách hàng 00258,Mới,Đà Nẵng,2022-08-21
+CUS_00259,Khách hàng 00259,Mới,Nha Trang,2024-06-14
+CUS_00260,Khách hàng 00260,VIP,Bình Dương,2022-09-10
+CUS_00261,Khách hàng 00261,Mới,TP.HCM,2024-03-08
+CUS_00262,Khách hàng 00262,Thường xuyên,Hải Phòng,2024-04-04
+CUS_00263,Khách hàng 00263,Mới,Nha Trang,2024-03-22
+CUS_00264,Khách hàng 00264,VIP,Đà Nẵng,2023-11-17
+CUS_00265,Khách hàng 00265,Thường xuyên,Nha Trang,2022-06-20
+CUS_00266,Khách hàng 00266,Thường xuyên,Đà Nẵng,2022-02-12
+CUS_00267,Khách hàng 00267,Thường xuyên,Cần Thơ,2023-11-18
+CUS_00268,Khách hàng 00268,Mới,Nha Trang,2023-08-31
+CUS_00269,Khách hàng 00269,Mới,TP.HCM,2023-12-27
+CUS_00270,Khách hàng 00270,VIP,Hà Nội,2024-07-11
+CUS_00271,Khách hàng 00271,Mới,Bình Dương,2024-06-18
+CUS_00272,Khách hàng 00272,VIP,TP.HCM,2023-09-15
+CUS_00273,Khách hàng 00273,Thường xuyên,Cần Thơ,2022-01-13
+CUS_00274,Khách hàng 00274,Thường xuyên,Bình Dương,2022-11-24
+CUS_00275,Khách hàng 00275,Thường xuyên,An Giang,2022-10-17
+CUS_00276,Khách hàng 00276,Mới,An Giang,2024-11-10
+CUS_00277,Khách hàng 00277,Doanh nghiệp,Bình Dương,2024-03-30
+CUS_00278,Khách hàng 00278,Thường xuyên,An Giang,2023-10-08
+CUS_00279,Khách hàng 00279,Mới,Hà Nội,2024-07-06
+CUS_00280,Khách hàng 00280,Thường xuyên,Hải Phòng,2023-08-13
+CUS_00281,Khách hàng 00281,VIP,Hải Phòng,2022-04-23
+CUS_00282,Khách hàng 00282,Doanh nghiệp,Bình Dương,2022-06-26
+CUS_00283,Khách hàng 00283,Mới,Cần Thơ,2024-04-01
+CUS_00284,Khách hàng 00284,VIP,Cần Thơ,2023-07-26
+CUS_00285,Khách hàng 00285,Thường xuyên,Hải Phòng,2023-07-21
+CUS_00286,Khách hàng 00286,Thường xuyên,Cần Thơ,2022-01-08
+CUS_00287,Khách hàng 00287,Thường xuyên,An Giang,2022-07-29
+CUS_00288,Khách hàng 00288,Thường xuyên,Bình Dương,2022-01-08
+CUS_00289,Khách hàng 00289,Thường xuyên,Bình Dương,2022-07-04
+CUS_00290,Khách hàng 00290,Thường xuyên,Cần Thơ,2024-10-25
+CUS_00291,Khách hàng 00291,VIP,Hà Nội,2024-05-25
+CUS_00292,Khách hàng 00292,Doanh nghiệp,An Giang,2023-10-24
+CUS_00293,Khách hàng 00293,Thường xuyên,An Giang,2023-08-18
+CUS_00294,Khách hàng 00294,Mới,Đà Nẵng,2024-12-03
+CUS_00295,Khách hàng 00295,Thường xuyên,Cần Thơ,2022-01-08
+CUS_00296,Khách hàng 00296,VIP,Hải Phòng,2023-02-04
+CUS_00297,Khách hàng 00297,Thường xuyên,Cần Thơ,2023-03-30
+CUS_00298,Khách hàng 00298,Mới,Hà Nội,2024-12-27
+CUS_00299,Khách hàng 00299,Mới,An Giang,2024-04-08
+CUS_00300,Khách hàng 00300,Mới,Cần Thơ,2022-11-04
+CUS_00301,Khách hàng 00301,Mới,Đà Nẵng,2023-02-04
+CUS_00302,Khách hàng 00302,Mới,An Giang,2024-10-30
+CUS_00303,Khách hàng 00303,Mới,TP.HCM,2023-05-21
+CUS_00304,Khách hàng 00304,Mới,Bình Dương,2023-10-06
+CUS_00305,Khách hàng 00305,Doanh nghiệp,Đà Nẵng,2022-01-28
+CUS_00306,Khách hàng 00306,Mới,Đà Nẵng,2024-01-27
+CUS_00307,Khách hàng 00307,Mới,Hải Phòng,2023-09-13
+CUS_00308,Khách hàng 00308,Mới,Đà Nẵng,2024-10-14
+CUS_00309,Khách hàng 00309,Mới,Cần Thơ,2022-05-12
+CUS_00310,Khách hàng 00310,Mới,Hà Nội,2024-04-22
+CUS_00311,Khách hàng 00311,Thường xuyên,Nha Trang,2024-09-12
+CUS_00312,Khách hàng 00312,Thường xuyên,Nha Trang,2022-01-06
+CUS_00313,Khách hàng 00313,Thường xuyên,TP.HCM,2023-02-18
+CUS_00314,Khách hàng 00314,Mới,An Giang,2022-12-20
+CUS_00315,Khách hàng 00315,Thường xuyên,Nha Trang,2024-03-22
+CUS_00316,Khách hàng 00316,Mới,Hà Nội,2023-03-10
+CUS_00317,Khách hàng 00317,Doanh nghiệp,An Giang,2022-01-07
+CUS_00318,Khách hàng 00318,Thường xuyên,Bình Dương,2024-05-12
+CUS_00319,Khách hàng 00319,VIP,TP.HCM,2023-01-19
+CUS_00320,Khách hàng 00320,Thường xuyên,Bình Dương,2023-06-18
+CUS_00321,Khách hàng 00321,Thường xuyên,Nha Trang,2024-11-21
+CUS_00322,Khách hàng 00322,Thường xuyên,TP.HCM,2023-02-14
+CUS_00323,Khách hàng 00323,Doanh nghiệp,Hải Phòng,2022-06-15
+CUS_00324,Khách hàng 00324,Thường xuyên,Hải Phòng,2023-09-01
+CUS_00325,Khách hàng 00325,Mới,An Giang,2023-03-16
+CUS_00326,Khách hàng 00326,Mới,Hà Nội,2024-11-05
+CUS_00327,Khách hàng 00327,Thường xuyên,Nha Trang,2023-10-19
+CUS_00328,Khách hàng 00328,VIP,Hải Phòng,2023-09-28
+CUS_00329,Khách hàng 00329,VIP,Hải Phòng,2024-07-13
+CUS_00330,Khách hàng 00330,Doanh nghiệp,An Giang,2024-08-05
+CUS_00331,Khách hàng 00331,Thường xuyên,Cần Thơ,2023-08-31
+CUS_00332,Khách hàng 00332,VIP,Hải Phòng,2022-09-08
+CUS_00333,Khách hàng 00333,Thường xuyên,Nha Trang,2023-05-22
+CUS_00334,Khách hàng 00334,Thường xuyên,Đà Nẵng,2023-06-15
+CUS_00335,Khách hàng 00335,Mới,Đà Nẵng,2023-07-17
+CUS_00336,Khách hàng 00336,Mới,Hải Phòng,2023-01-31
+CUS_00337,Khách hàng 00337,VIP,Hải Phòng,2024-09-18
+CUS_00338,Khách hàng 00338,Thường xuyên,Đà Nẵng,2024-01-23
+CUS_00339,Khách hàng 00339,VIP,Bình Dương,2022-05-10
+CUS_00340,Khách hàng 00340,Thường xuyên,Đà Nẵng,2022-03-03
+CUS_00341,Khách hàng 00341,Thường xuyên,Hà Nội,2024-08-11
+CUS_00342,Khách hàng 00342,Thường xuyên,Nha Trang,2024-11-05
+CUS_00343,Khách hàng 00343,Thường xuyên,TP.HCM,2022-08-10
+CUS_00344,Khách hàng 00344,Mới,Bình Dương,2024-10-06
+CUS_00345,Khách hàng 00345,Thường xuyên,Cần Thơ,2023-11-02
+CUS_00346,Khách hàng 00346,Mới,Hà Nội,2022-09-14
+CUS_00347,Khách hàng 00347,VIP,Cần Thơ,2024-12-07
+CUS_00348,Khách hàng 00348,Mới,Nha Trang,2022-05-29
+CUS_00349,Khách hàng 00349,Mới,Hải Phòng,2022-08-25
+CUS_00350,Khách hàng 00350,Mới,Cần Thơ,2022-12-25
+CUS_00351,Khách hàng 00351,Mới,Đà Nẵng,2023-08-22
+CUS_00352,Khách hàng 00352,Mới,Hải Phòng,2023-07-16
+CUS_00353,Khách hàng 00353,Mới,An Giang,2023-07-30
+CUS_00354,Khách hàng 00354,Mới,Bình Dương,2022-02-26
+CUS_00355,Khách hàng 00355,Mới,An Giang,2024-03-11
+CUS_00356,Khách hàng 00356,Thường xuyên,Hà Nội,2023-10-30
+CUS_00357,Khách hàng 00357,Mới,Hà Nội,2023-04-12
+CUS_00358,Khách hàng 00358,Thường xuyên,Nha Trang,2022-04-01
+CUS_00359,Khách hàng 00359,Mới,Đà Nẵng,2023-01-22
+CUS_00360,Khách hàng 00360,Mới,Nha Trang,2024-10-06
+CUS_00361,Khách hàng 00361,Thường xuyên,Đà Nẵng,2023-01-14
+CUS_00362,Khách hàng 00362,Doanh nghiệp,Hà Nội,2024-02-03
+CUS_00363,Khách hàng 00363,Mới,Cần Thơ,2024-04-07
+CUS_00364,Khách hàng 00364,Thường xuyên,An Giang,2022-12-07
+CUS_00365,Khách hàng 00365,Thường xuyên,Nha Trang,2023-06-26
+CUS_00366,Khách hàng 00366,Mới,Hải Phòng,2023-06-18
+CUS_00367,Khách hàng 00367,Mới,Đà Nẵng,2023-09-07
+CUS_00368,Khách hàng 00368,Mới,Bình Dương,2023-03-19
+CUS_00369,Khách hàng 00369,Thường xuyên,Bình Dương,2024-09-23
+CUS_00370,Khách hàng 00370,Doanh nghiệp,Nha Trang,2022-11-28
+CUS_00371,Khách hàng 00371,Doanh nghiệp,Cần Thơ,2022-05-15
+CUS_00372,Khách hàng 00372,VIP,Đà Nẵng,2022-11-28
+CUS_00373,Khách hàng 00373,Mới,TP.HCM,2023-08-24
+CUS_00374,Khách hàng 00374,Mới,Hà Nội,2023-07-27
+CUS_00375,Khách hàng 00375,Mới,Cần Thơ,2024-07-05
+CUS_00376,Khách hàng 00376,Mới,Hải Phòng,2024-07-03
+CUS_00377,Khách hàng 00377,Thường xuyên,Hải Phòng,2022-03-05
+CUS_00378,Khách hàng 00378,Thường xuyên,TP.HCM,2022-05-27
+CUS_00379,Khách hàng 00379,Mới,Bình Dương,2022-08-06
+CUS_00380,Khách hàng 00380,Thường xuyên,TP.HCM,2023-01-12
+CUS_00381,Khách hàng 00381,VIP,Cần Thơ,2023-11-17
+CUS_00382,Khách hàng 00382,Thường xuyên,TP.HCM,2024-08-02
+CUS_00383,Khách hàng 00383,Thường xuyên,Nha Trang,2022-03-16
+CUS_00384,Khách hàng 00384,Thường xuyên,Nha Trang,2023-11-21
+CUS_00385,Khách hàng 00385,Mới,Nha Trang,2022-11-26
+CUS_00386,Khách hàng 00386,Doanh nghiệp,Hải Phòng,2022-07-03
+CUS_00387,Khách hàng 00387,Mới,TP.HCM,2023-04-25
+CUS_00388,Khách hàng 00388,Thường xuyên,An Giang,2022-08-31
+CUS_00389,Khách hàng 00389,Mới,Hà Nội,2023-08-26
+CUS_00390,Khách hàng 00390,Thường xuyên,Hải Phòng,2023-03-28
+CUS_00391,Khách hàng 00391,Thường xuyên,Bình Dương,2024-07-23
+CUS_00392,Khách hàng 00392,VIP,Bình Dương,2024-11-09
+CUS_00393,Khách hàng 00393,Mới,TP.HCM,2024-10-16
+CUS_00394,Khách hàng 00394,Thường xuyên,Cần Thơ,2022-12-02
+CUS_00395,Khách hàng 00395,VIP,Cần Thơ,2022-04-30
+CUS_00396,Khách hàng 00396,Thường xuyên,TP.HCM,2023-03-08
+CUS_00397,Khách hàng 00397,Mới,An Giang,2022-07-19
+CUS_00398,Khách hàng 00398,VIP,Bình Dương,2022-09-17
+CUS_00399,Khách hàng 00399,Thường xuyên,Cần Thơ,2022-12-31
+CUS_00400,Khách hàng 00400,Thường xuyên,Bình Dương,2022-02-21
+CUS_00401,Khách hàng 00401,Thường xuyên,An Giang,2022-03-01
+CUS_00402,Khách hàng 00402,Thường xuyên,TP.HCM,2023-12-27
+CUS_00403,Khách hàng 00403,Mới,An Giang,2024-10-23
+CUS_00404,Khách hàng 00404,Mới,Nha Trang,2023-01-15
+CUS_00405,Khách hàng 00405,Thường xuyên,Đà Nẵng,2024-08-07
+CUS_00406,Khách hàng 00406,Doanh nghiệp,Đà Nẵng,2022-04-22
+CUS_00407,Khách hàng 00407,VIP,TP.HCM,2023-11-15
+CUS_00408,Khách hàng 00408,Thường xuyên,Cần Thơ,2024-08-07
+CUS_00409,Khách hàng 00409,Thường xuyên,Đà Nẵng,2022-02-02
+CUS_00410,Khách hàng 00410,Mới,Bình Dương,2022-04-08
+CUS_00411,Khách hàng 00411,Thường xuyên,Hà Nội,2023-04-27
+CUS_00412,Khách hàng 00412,Thường xuyên,Cần Thơ,2022-10-29
+CUS_00413,Khách hàng 00413,Mới,TP.HCM,2022-11-27
+CUS_00414,Khách hàng 00414,Thường xuyên,An Giang,2022-12-03
+CUS_00415,Khách hàng 00415,Mới,TP.HCM,2023-01-22
+CUS_00416,Khách hàng 00416,Mới,Cần Thơ,2023-08-01
+CUS_00417,Khách hàng 00417,Thường xuyên,Cần Thơ,2022-04-04
+CUS_00418,Khách hàng 00418,Thường xuyên,TP.HCM,2022-06-11
+CUS_00419,Khách hàng 00419,Thường xuyên,Cần Thơ,2024-01-20
+CUS_00420,Khách hàng 00420,Thường xuyên,An Giang,2023-06-24
+CUS_00421,Khách hàng 00421,Mới,Hải Phòng,2022-09-25
+CUS_00422,Khách hàng 00422,Thường xuyên,Đà Nẵng,2022-08-07
+CUS_00423,Khách hàng 00423,Mới,An Giang,2024-07-10
+CUS_00424,Khách hàng 00424,VIP,Bình Dương,2024-03-14
+CUS_00425,Khách hàng 00425,Thường xuyên,Bình Dương,2022-04-11
+CUS_00426,Khách hàng 00426,Thường xuyên,Hà Nội,2023-06-11
+CUS_00427,Khách hàng 00427,Mới,Hải Phòng,2024-07-17
+CUS_00428,Khách hàng 00428,Doanh nghiệp,Hà Nội,2023-04-25
+CUS_00429,Khách hàng 00429,Mới,Đà Nẵng,2024-08-03
+CUS_00430,Khách hàng 00430,Mới,Nha Trang,2022-07-08
+CUS_00431,Khách hàng 00431,Thường xuyên,Bình Dương,2023-05-16
+CUS_00432,Khách hàng 00432,Mới,Đà Nẵng,2022-03-27
+CUS_00433,Khách hàng 00433,Mới,TP.HCM,2023-08-15
+CUS_00434,Khách hàng 00434,VIP,An Giang,2022-07-24
+CUS_00435,Khách hàng 00435,Thường xuyên,Hà Nội,2022-11-20
+CUS_00436,Khách hàng 00436,Mới,Cần Thơ,2022-11-08
+CUS_00437,Khách hàng 00437,Thường xuyên,Nha Trang,2024-10-02
+CUS_00438,Khách hàng 00438,Doanh nghiệp,Nha Trang,2023-08-13
+CUS_00439,Khách hàng 00439,VIP,Hà Nội,2023-05-06
+CUS_00440,Khách hàng 00440,Mới,TP.HCM,2024-08-14
+CUS_00441,Khách hàng 00441,Mới,Hải Phòng,2024-09-03
+CUS_00442,Khách hàng 00442,Mới,Nha Trang,2022-06-28
+CUS_00443,Khách hàng 00443,Mới,Bình Dương,2023-02-14
+CUS_00444,Khách hàng 00444,Thường xuyên,Cần Thơ,2024-03-26
+CUS_00445,Khách hàng 00445,VIP,Cần Thơ,2024-08-28
+CUS_00446,Khách hàng 00446,Mới,An Giang,2022-06-11
+CUS_00447,Khách hàng 00447,Mới,Hà Nội,2024-11-17
+CUS_00448,Khách hàng 00448,Mới,Hà Nội,2023-08-25
+CUS_00449,Khách hàng 00449,Doanh nghiệp,An Giang,2022-07-24
+CUS_00450,Khách hàng 00450,VIP,Hà Nội,2023-10-08
+CUS_00451,Khách hàng 00451,Mới,Hà Nội,2022-11-24
+CUS_00452,Khách hàng 00452,Mới,Cần Thơ,2024-11-10
+CUS_00453,Khách hàng 00453,Mới,Bình Dương,2023-04-13
+CUS_00454,Khách hàng 00454,Mới,Nha Trang,2022-09-20
+CUS_00455,Khách hàng 00455,Mới,TP.HCM,2024-02-27
+CUS_00456,Khách hàng 00456,Mới,Bình Dương,2023-09-11
+CUS_00457,Khách hàng 00457,Mới,Nha Trang,2022-11-25
+CUS_00458,Khách hàng 00458,Thường xuyên,Bình Dương,2023-04-18
+CUS_00459,Khách hàng 00459,Doanh nghiệp,Nha Trang,2023-10-03
+CUS_00460,Khách hàng 00460,Mới,Cần Thơ,2024-07-15
+CUS_00461,Khách hàng 00461,Thường xuyên,Hải Phòng,2023-02-07
+CUS_00462,Khách hàng 00462,Thường xuyên,Bình Dương,2023-11-17
+CUS_00463,Khách hàng 00463,Thường xuyên,An Giang,2024-02-05
+CUS_00464,Khách hàng 00464,VIP,Đà Nẵng,2022-06-12
+CUS_00465,Khách hàng 00465,Mới,Hải Phòng,2024-07-27
+CUS_00466,Khách hàng 00466,Thường xuyên,Hải Phòng,2023-08-17
+CUS_00467,Khách hàng 00467,Thường xuyên,An Giang,2023-05-17
+CUS_00468,Khách hàng 00468,Thường xuyên,TP.HCM,2023-08-06
+CUS_00469,Khách hàng 00469,Thường xuyên,Đà Nẵng,2024-11-01
+CUS_00470,Khách hàng 00470,Thường xuyên,Nha Trang,2023-01-12
+CUS_00471,Khách hàng 00471,Mới,Cần Thơ,2024-10-26
+CUS_00472,Khách hàng 00472,VIP,Hải Phòng,2023-12-02
+CUS_00473,Khách hàng 00473,Mới,An Giang,2024-02-08
+CUS_00474,Khách hàng 00474,Thường xuyên,Đà Nẵng,2022-03-23
+CUS_00475,Khách hàng 00475,VIP,Nha Trang,2024-05-10
+CUS_00476,Khách hàng 00476,VIP,Hà Nội,2024-07-09
+CUS_00477,Khách hàng 00477,Thường xuyên,Nha Trang,2023-05-13
+CUS_00478,Khách hàng 00478,Mới,Hải Phòng,2024-10-07
+CUS_00479,Khách hàng 00479,Mới,Bình Dương,2023-04-03
+CUS_00480,Khách hàng 00480,Doanh nghiệp,Nha Trang,2024-02-05
+CUS_00481,Khách hàng 00481,Doanh nghiệp,Đà Nẵng,2022-12-25
+CUS_00482,Khách hàng 00482,Mới,Nha Trang,2024-04-10
+CUS_00483,Khách hàng 00483,Doanh nghiệp,Hải Phòng,2023-01-26
+CUS_00484,Khách hàng 00484,Thường xuyên,Hà Nội,2024-09-04
+CUS_00485,Khách hàng 00485,Thường xuyên,Đà Nẵng,2024-10-26
+CUS_00486,Khách hàng 00486,Thường xuyên,Hải Phòng,2023-06-26
+CUS_00487,Khách hàng 00487,Thường xuyên,Hải Phòng,2023-10-03
+CUS_00488,Khách hàng 00488,Thường xuyên,Hà Nội,2023-08-29
+CUS_00489,Khách hàng 00489,Thường xuyên,Đà Nẵng,2022-03-03
+CUS_00490,Khách hàng 00490,Doanh nghiệp,Bình Dương,2022-10-23
+CUS_00491,Khách hàng 00491,VIP,Nha Trang,2023-05-20
+CUS_00492,Khách hàng 00492,Mới,TP.HCM,2023-08-08
+CUS_00493,Khách hàng 00493,Thường xuyên,TP.HCM,2022-11-23
+CUS_00494,Khách hàng 00494,Doanh nghiệp,Nha Trang,2024-06-04
+CUS_00495,Khách hàng 00495,Mới,Nha Trang,2024-03-20
+CUS_00496,Khách hàng 00496,Thường xuyên,Bình Dương,2023-04-20
+CUS_00497,Khách hàng 00497,Mới,TP.HCM,2022-08-16
+CUS_00498,Khách hàng 00498,Mới,Nha Trang,2023-11-18
+CUS_00499,Khách hàng 00499,Mới,Bình Dương,2022-04-29
+CUS_00500,Khách hàng 00500,Thường xuyên,Đà Nẵng,2023-05-06
+CUS_00501,Khách hàng 00501,Doanh nghiệp,Hải Phòng,2022-06-01
+CUS_00502,Khách hàng 00502,Thường xuyên,Bình Dương,2024-07-23
+CUS_00503,Khách hàng 00503,Doanh nghiệp,Bình Dương,2025-01-04
+CUS_00504,Khách hàng 00504,Mới,Nha Trang,2023-09-23
+CUS_00505,Khách hàng 00505,Thường xuyên,An Giang,2022-02-19
+CUS_00506,Khách hàng 00506,Mới,Đà Nẵng,2024-12-09
+CUS_00507,Khách hàng 00507,Thường xuyên,TP.HCM,2022-04-01
+CUS_00508,Khách hàng 00508,Thường xuyên,TP.HCM,2023-12-02
+CUS_00509,Khách hàng 00509,Mới,Nha Trang,2024-07-21
+CUS_00510,Khách hàng 00510,Thường xuyên,Hải Phòng,2024-05-21
+CUS_00511,Khách hàng 00511,Mới,Cần Thơ,2022-04-15
+CUS_00512,Khách hàng 00512,Thường xuyên,TP.HCM,2023-08-17
+CUS_00513,Khách hàng 00513,Mới,Bình Dương,2022-12-20
+CUS_00514,Khách hàng 00514,Mới,Hà Nội,2024-10-17
+CUS_00515,Khách hàng 00515,Mới,An Giang,2022-09-11
+CUS_00516,Khách hàng 00516,Thường xuyên,TP.HCM,2024-09-03
+CUS_00517,Khách hàng 00517,Thường xuyên,Hà Nội,2023-01-31
+CUS_00518,Khách hàng 00518,Mới,Đà Nẵng,2022-04-16
+CUS_00519,Khách hàng 00519,Mới,Hải Phòng,2022-10-18
+CUS_00520,Khách hàng 00520,Thường xuyên,Bình Dương,2022-07-11
+CUS_00521,Khách hàng 00521,Mới,Bình Dương,2023-11-17
+CUS_00522,Khách hàng 00522,Thường xuyên,Hải Phòng,2022-04-27
+CUS_00523,Khách hàng 00523,Thường xuyên,Nha Trang,2022-11-25
+CUS_00524,Khách hàng 00524,Thường xuyên,Hà Nội,2023-09-20
+CUS_00525,Khách hàng 00525,Thường xuyên,An Giang,2023-12-01
+CUS_00526,Khách hàng 00526,Mới,Nha Trang,2022-06-04
+CUS_00527,Khách hàng 00527,Thường xuyên,An Giang,2024-09-14
+CUS_00528,Khách hàng 00528,VIP,Hà Nội,2022-08-07
+CUS_00529,Khách hàng 00529,VIP,Nha Trang,2022-01-26
+CUS_00530,Khách hàng 00530,Mới,TP.HCM,2023-11-22
+CUS_00531,Khách hàng 00531,Thường xuyên,An Giang,2024-12-30
+CUS_00532,Khách hàng 00532,Thường xuyên,Hà Nội,2024-10-07
+CUS_00533,Khách hàng 00533,Mới,Hải Phòng,2022-02-20
+CUS_00534,Khách hàng 00534,Thường xuyên,Cần Thơ,2024-03-30
+CUS_00535,Khách hàng 00535,VIP,Nha Trang,2023-03-09
+CUS_00536,Khách hàng 00536,Mới,Bình Dương,2024-06-19
+CUS_00537,Khách hàng 00537,Mới,An Giang,2023-03-11
+CUS_00538,Khách hàng 00538,Mới,TP.HCM,2024-04-01
+CUS_00539,Khách hàng 00539,Mới,Nha Trang,2022-12-10
+CUS_00540,Khách hàng 00540,Thường xuyên,Cần Thơ,2023-03-29
+CUS_00541,Khách hàng 00541,Thường xuyên,TP.HCM,2023-07-19
+CUS_00542,Khách hàng 00542,Mới,Hà Nội,2024-09-25
+CUS_00543,Khách hàng 00543,Mới,Bình Dương,2024-04-10
+CUS_00544,Khách hàng 00544,Thường xuyên,Nha Trang,2023-11-06
+CUS_00545,Khách hàng 00545,Thường xuyên,TP.HCM,2023-06-16
+CUS_00546,Khách hàng 00546,Thường xuyên,Hải Phòng,2024-02-18
+CUS_00547,Khách hàng 00547,VIP,Nha Trang,2023-11-10
+CUS_00548,Khách hàng 00548,Doanh nghiệp,Hà Nội,2022-05-31
+CUS_00549,Khách hàng 00549,Mới,Cần Thơ,2024-02-17
+CUS_00550,Khách hàng 00550,Mới,Hà Nội,2023-03-07
+CUS_00551,Khách hàng 00551,Mới,Bình Dương,2023-07-07
+CUS_00552,Khách hàng 00552,Mới,Hà Nội,2024-05-17
+CUS_00553,Khách hàng 00553,Mới,TP.HCM,2023-02-18
+CUS_00554,Khách hàng 00554,Mới,Hải Phòng,2022-10-23
+CUS_00555,Khách hàng 00555,Mới,Cần Thơ,2022-12-09
+CUS_00556,Khách hàng 00556,Thường xuyên,Bình Dương,2024-11-15
+CUS_00557,Khách hàng 00557,Thường xuyên,Đà Nẵng,2022-03-29
+CUS_00558,Khách hàng 00558,Mới,Nha Trang,2023-08-13
+CUS_00559,Khách hàng 00559,Thường xuyên,Hải Phòng,2022-07-18
+CUS_00560,Khách hàng 00560,VIP,An Giang,2022-10-09
+CUS_00561,Khách hàng 00561,VIP,Hà Nội,2024-11-08
+CUS_00562,Khách hàng 00562,Thường xuyên,TP.HCM,2022-07-16
+CUS_00563,Khách hàng 00563,Thường xuyên,An Giang,2024-08-13
+CUS_00564,Khách hàng 00564,VIP,An Giang,2024-02-04
+CUS_00565,Khách hàng 00565,Mới,Cần Thơ,2024-05-17
+CUS_00566,Khách hàng 00566,Mới,Hà Nội,2023-08-10
+CUS_00567,Khách hàng 00567,Mới,Bình Dương,2023-03-01
+CUS_00568,Khách hàng 00568,Thường xuyên,TP.HCM,2024-03-24
+CUS_00569,Khách hàng 00569,Thường xuyên,Đà Nẵng,2022-03-02
+CUS_00570,Khách hàng 00570,VIP,Cần Thơ,2024-10-02
+CUS_00571,Khách hàng 00571,Mới,TP.HCM,2022-05-20
+CUS_00572,Khách hàng 00572,VIP,Nha Trang,2022-08-20
+CUS_00573,Khách hàng 00573,Thường xuyên,Hà Nội,2022-12-10
+CUS_00574,Khách hàng 00574,Thường xuyên,TP.HCM,2023-12-10
+CUS_00575,Khách hàng 00575,Mới,Bình Dương,2024-12-05
+CUS_00576,Khách hàng 00576,Mới,Hải Phòng,2023-11-14
+CUS_00577,Khách hàng 00577,Mới,Cần Thơ,2024-11-23
+CUS_00578,Khách hàng 00578,Doanh nghiệp,Hà Nội,2024-09-27
+CUS_00579,Khách hàng 00579,Thường xuyên,Hải Phòng,2025-01-02
+CUS_00580,Khách hàng 00580,Mới,Nha Trang,2023-09-04
+CUS_00581,Khách hàng 00581,Thường xuyên,Đà Nẵng,2022-04-20
+CUS_00582,Khách hàng 00582,Mới,Đà Nẵng,2023-09-25
+CUS_00583,Khách hàng 00583,VIP,TP.HCM,2024-06-27
+CUS_00584,Khách hàng 00584,Mới,Bình Dương,2023-08-09
+CUS_00585,Khách hàng 00585,Mới,Hải Phòng,2023-03-05
+CUS_00586,Khách hàng 00586,Mới,Cần Thơ,2022-05-15
+CUS_00587,Khách hàng 00587,Mới,Hà Nội,2022-01-20
+CUS_00588,Khách hàng 00588,Mới,Cần Thơ,2024-11-11
+CUS_00589,Khách hàng 00589,Mới,Hà Nội,2022-12-07
+CUS_00590,Khách hàng 00590,Mới,An Giang,2023-12-15
+CUS_00591,Khách hàng 00591,Doanh nghiệp,TP.HCM,2022-01-02
+CUS_00592,Khách hàng 00592,Mới,Hà Nội,2022-02-19
+CUS_00593,Khách hàng 00593,Thường xuyên,TP.HCM,2024-06-22
+CUS_00594,Khách hàng 00594,Mới,Bình Dương,2022-10-29
+CUS_00595,Khách hàng 00595,Doanh nghiệp,TP.HCM,2024-09-04
+CUS_00596,Khách hàng 00596,VIP,Hải Phòng,2024-12-05
+CUS_00597,Khách hàng 00597,Thường xuyên,Đà Nẵng,2023-02-07
+CUS_00598,Khách hàng 00598,Thường xuyên,Bình Dương,2024-08-05
+CUS_00599,Khách hàng 00599,Mới,TP.HCM,2022-12-25
+CUS_00600,Khách hàng 00600,Mới,Đà Nẵng,2024-10-18
+CUS_00601,Khách hàng 00601,Thường xuyên,Nha Trang,2024-12-18
+CUS_00602,Khách hàng 00602,Thường xuyên,Hải Phòng,2024-01-26
+CUS_00603,Khách hàng 00603,Thường xuyên,Bình Dương,2022-10-17
+CUS_00604,Khách hàng 00604,Thường xuyên,Hà Nội,2023-07-10
+CUS_00605,Khách hàng 00605,Thường xuyên,Cần Thơ,2023-01-31
+CUS_00606,Khách hàng 00606,Doanh nghiệp,Bình Dương,2023-07-11
+CUS_00607,Khách hàng 00607,Mới,Bình Dương,2022-04-20
+CUS_00608,Khách hàng 00608,VIP,Hải Phòng,2022-10-18
+CUS_00609,Khách hàng 00609,Mới,Nha Trang,2024-03-29
+CUS_00610,Khách hàng 00610,Doanh nghiệp,TP.HCM,2023-11-19
+CUS_00611,Khách hàng 00611,Thường xuyên,Cần Thơ,2022-08-03
+CUS_00612,Khách hàng 00612,Thường xuyên,Nha Trang,2023-04-16
+CUS_00613,Khách hàng 00613,Mới,Nha Trang,2023-01-04
+CUS_00614,Khách hàng 00614,Thường xuyên,Hải Phòng,2022-01-22
+CUS_00615,Khách hàng 00615,Mới,Bình Dương,2023-07-07
+CUS_00616,Khách hàng 00616,VIP,TP.HCM,2023-10-01
+CUS_00617,Khách hàng 00617,Thường xuyên,Hà Nội,2023-01-06
+CUS_00618,Khách hàng 00618,Thường xuyên,Nha Trang,2024-11-16
+CUS_00619,Khách hàng 00619,Thường xuyên,Nha Trang,2024-11-18
+CUS_00620,Khách hàng 00620,Mới,Cần Thơ,2023-08-18
+CUS_00621,Khách hàng 00621,Thường xuyên,Hà Nội,2022-09-23
+CUS_00622,Khách hàng 00622,Thường xuyên,Cần Thơ,2023-12-08
+CUS_00623,Khách hàng 00623,Thường xuyên,Nha Trang,2024-05-12
+CUS_00624,Khách hàng 00624,Mới,Hà Nội,2023-01-10
+CUS_00625,Khách hàng 00625,Thường xuyên,Hải Phòng,2023-10-26
+CUS_00626,Khách hàng 00626,Thường xuyên,An Giang,2024-12-02
+CUS_00627,Khách hàng 00627,Thường xuyên,TP.HCM,2023-10-20
+CUS_00628,Khách hàng 00628,Thường xuyên,Nha Trang,2023-04-03
+CUS_00629,Khách hàng 00629,Mới,An Giang,2023-08-03
+CUS_00630,Khách hàng 00630,Mới,Nha Trang,2022-07-16
+CUS_00631,Khách hàng 00631,VIP,Hà Nội,2024-10-21
+CUS_00632,Khách hàng 00632,Mới,TP.HCM,2024-08-09
+CUS_00633,Khách hàng 00633,Mới,Hà Nội,2022-10-07
+CUS_00634,Khách hàng 00634,Mới,Bình Dương,2022-03-24
+CUS_00635,Khách hàng 00635,Mới,An Giang,2024-06-25
+CUS_00636,Khách hàng 00636,Thường xuyên,Bình Dương,2022-10-11
+CUS_00637,Khách hàng 00637,VIP,Hà Nội,2024-04-16
+CUS_00638,Khách hàng 00638,Mới,Hà Nội,2022-01-10
+CUS_00639,Khách hàng 00639,Thường xuyên,Hà Nội,2024-07-08
+CUS_00640,Khách hàng 00640,Mới,An Giang,2023-05-27
+CUS_00641,Khách hàng 00641,Thường xuyên,Cần Thơ,2023-01-19
+CUS_00642,Khách hàng 00642,Mới,Cần Thơ,2023-03-27
+CUS_00643,Khách hàng 00643,VIP,Đà Nẵng,2023-06-17
+CUS_00644,Khách hàng 00644,Doanh nghiệp,Hải Phòng,2024-08-06
+CUS_00645,Khách hàng 00645,Doanh nghiệp,Đà Nẵng,2023-08-29
+CUS_00646,Khách hàng 00646,Doanh nghiệp,Hải Phòng,2024-09-03
+CUS_00647,Khách hàng 00647,VIP,TP.HCM,2023-12-23
+CUS_00648,Khách hàng 00648,Mới,Bình Dương,2023-09-09
+CUS_00649,Khách hàng 00649,Thường xuyên,Nha Trang,2023-06-21
+CUS_00650,Khách hàng 00650,Thường xuyên,Hà Nội,2024-06-20
+CUS_00651,Khách hàng 00651,Thường xuyên,TP.HCM,2024-03-13
+CUS_00652,Khách hàng 00652,Mới,Nha Trang,2023-11-28
+CUS_00653,Khách hàng 00653,Mới,Cần Thơ,2023-07-11
+CUS_00654,Khách hàng 00654,Thường xuyên,Hà Nội,2022-08-23
+CUS_00655,Khách hàng 00655,Mới,An Giang,2022-05-03
+CUS_00656,Khách hàng 00656,Thường xuyên,An Giang,2022-02-03
+CUS_00657,Khách hàng 00657,Thường xuyên,Hải Phòng,2022-06-13
+CUS_00658,Khách hàng 00658,Mới,Bình Dương,2022-05-22
+CUS_00659,Khách hàng 00659,VIP,Bình Dương,2024-01-22
+CUS_00660,Khách hàng 00660,Mới,Cần Thơ,2023-03-09
+CUS_00661,Khách hàng 00661,Thường xuyên,Hải Phòng,2022-07-27
+CUS_00662,Khách hàng 00662,Mới,Nha Trang,2022-04-25
+CUS_00663,Khách hàng 00663,Thường xuyên,Nha Trang,2023-06-13
+CUS_00664,Khách hàng 00664,Thường xuyên,Đà Nẵng,2024-02-10
+CUS_00665,Khách hàng 00665,VIP,An Giang,2023-08-02
+CUS_00666,Khách hàng 00666,Thường xuyên,Hải Phòng,2022-08-09
+CUS_00667,Khách hàng 00667,Mới,Hải Phòng,2023-06-23
+CUS_00668,Khách hàng 00668,VIP,TP.HCM,2022-05-04
+CUS_00669,Khách hàng 00669,VIP,Bình Dương,2022-08-04
+CUS_00670,Khách hàng 00670,Thường xuyên,Hải Phòng,2022-07-01
+CUS_00671,Khách hàng 00671,Mới,Nha Trang,2024-01-24
+CUS_00672,Khách hàng 00672,Doanh nghiệp,Cần Thơ,2023-09-20
+CUS_00673,Khách hàng 00673,Doanh nghiệp,Đà Nẵng,2023-09-14
+CUS_00674,Khách hàng 00674,Thường xuyên,An Giang,2022-09-29
+CUS_00675,Khách hàng 00675,Mới,Bình Dương,2022-08-06
+CUS_00676,Khách hàng 00676,Mới,Bình Dương,2023-09-07
+CUS_00677,Khách hàng 00677,VIP,Nha Trang,2022-08-12
+CUS_00678,Khách hàng 00678,Mới,Nha Trang,2023-04-30
+CUS_00679,Khách hàng 00679,Mới,Hải Phòng,2024-08-28
+CUS_00680,Khách hàng 00680,Mới,Nha Trang,2023-01-10
+CUS_00681,Khách hàng 00681,Thường xuyên,Cần Thơ,2023-09-27
+CUS_00682,Khách hàng 00682,Thường xuyên,TP.HCM,2023-01-09
+CUS_00683,Khách hàng 00683,Thường xuyên,Cần Thơ,2023-04-22
+CUS_00684,Khách hàng 00684,VIP,An Giang,2024-04-02
+CUS_00685,Khách hàng 00685,Thường xuyên,Nha Trang,2023-06-07
+CUS_00686,Khách hàng 00686,Thường xuyên,Hà Nội,2024-10-26
+CUS_00687,Khách hàng 00687,Thường xuyên,TP.HCM,2022-11-24
+CUS_00688,Khách hàng 00688,Thường xuyên,Hải Phòng,2023-05-06
+CUS_00689,Khách hàng 00689,Thường xuyên,Đà Nẵng,2022-05-05
+CUS_00690,Khách hàng 00690,Mới,Bình Dương,2024-08-08
+CUS_00691,Khách hàng 00691,Mới,TP.HCM,2024-09-12
+CUS_00692,Khách hàng 00692,Thường xuyên,Hải Phòng,2022-09-24
+CUS_00693,Khách hàng 00693,Mới,Nha Trang,2022-09-12
+CUS_00694,Khách hàng 00694,Mới,An Giang,2023-05-03
+CUS_00695,Khách hàng 00695,Thường xuyên,Đà Nẵng,2023-02-14
+CUS_00696,Khách hàng 00696,Doanh nghiệp,Nha Trang,2022-12-03
+CUS_00697,Khách hàng 00697,VIP,Hà Nội,2022-04-30
+CUS_00698,Khách hàng 00698,Thường xuyên,Đà Nẵng,2022-10-01
+CUS_00699,Khách hàng 00699,Mới,Hà Nội,2024-06-09
+CUS_00700,Khách hàng 00700,Mới,Hải Phòng,2024-07-28
+CUS_00701,Khách hàng 00701,Doanh nghiệp,TP.HCM,2022-12-15
+CUS_00702,Khách hàng 00702,Thường xuyên,TP.HCM,2022-06-09
+CUS_00703,Khách hàng 00703,VIP,Bình Dương,2022-01-17
+CUS_00704,Khách hàng 00704,VIP,Hải Phòng,2024-03-03
+CUS_00705,Khách hàng 00705,Mới,Cần Thơ,2022-02-24
+CUS_00706,Khách hàng 00706,Doanh nghiệp,Đà Nẵng,2024-01-15
+CUS_00707,Khách hàng 00707,Doanh nghiệp,Đà Nẵng,2024-02-25
+CUS_00708,Khách hàng 00708,Thường xuyên,Nha Trang,2023-04-10
+CUS_00709,Khách hàng 00709,Mới,Bình Dương,2022-11-01
+CUS_00710,Khách hàng 00710,Thường xuyên,Nha Trang,2024-02-14
+CUS_00711,Khách hàng 00711,Mới,Cần Thơ,2022-10-23
+CUS_00712,Khách hàng 00712,Doanh nghiệp,Hải Phòng,2024-05-16
+CUS_00713,Khách hàng 00713,Thường xuyên,Cần Thơ,2024-08-16
+CUS_00714,Khách hàng 00714,Mới,Hà Nội,2024-07-16
+CUS_00715,Khách hàng 00715,Thường xuyên,Bình Dương,2024-08-22
+CUS_00716,Khách hàng 00716,Mới,TP.HCM,2022-02-17
+CUS_00717,Khách hàng 00717,Thường xuyên,Hà Nội,2024-06-23
+CUS_00718,Khách hàng 00718,Doanh nghiệp,Đà Nẵng,2022-01-26
+CUS_00719,Khách hàng 00719,Thường xuyên,Hải Phòng,2024-05-15
+CUS_00720,Khách hàng 00720,Mới,Đà Nẵng,2023-12-12
+CUS_00721,Khách hàng 00721,VIP,Hà Nội,2023-11-16
+CUS_00722,Khách hàng 00722,Thường xuyên,Bình Dương,2022-02-27
+CUS_00723,Khách hàng 00723,Mới,Hà Nội,2024-02-07
+CUS_00724,Khách hàng 00724,Doanh nghiệp,Cần Thơ,2022-06-03
+CUS_00725,Khách hàng 00725,VIP,An Giang,2023-06-30
+CUS_00726,Khách hàng 00726,Mới,TP.HCM,2022-01-31
+CUS_00727,Khách hàng 00727,Thường xuyên,TP.HCM,2023-02-04
+CUS_00728,Khách hàng 00728,Mới,An Giang,2024-02-15
+CUS_00729,Khách hàng 00729,Mới,An Giang,2022-07-15
+CUS_00730,Khách hàng 00730,Thường xuyên,Hải Phòng,2023-08-25
+CUS_00731,Khách hàng 00731,Mới,Nha Trang,2024-04-02
+CUS_00732,Khách hàng 00732,Doanh nghiệp,Bình Dương,2023-05-21
+CUS_00733,Khách hàng 00733,Thường xuyên,Hải Phòng,2022-12-26
+CUS_00734,Khách hàng 00734,VIP,TP.HCM,2022-06-13
+CUS_00735,Khách hàng 00735,Mới,Nha Trang,2022-07-15
+CUS_00736,Khách hàng 00736,Mới,Cần Thơ,2022-11-24
+CUS_00737,Khách hàng 00737,Mới,Cần Thơ,2023-11-21
+CUS_00738,Khách hàng 00738,VIP,An Giang,2022-07-22
+CUS_00739,Khách hàng 00739,Mới,Hải Phòng,2024-07-04
+CUS_00740,Khách hàng 00740,Thường xuyên,An Giang,2022-07-07
+CUS_00741,Khách hàng 00741,Mới,Cần Thơ,2023-10-27
+CUS_00742,Khách hàng 00742,Mới,Nha Trang,2023-02-25
+CUS_00743,Khách hàng 00743,Thường xuyên,TP.HCM,2023-08-30
+CUS_00744,Khách hàng 00744,Thường xuyên,Bình Dương,2023-12-06
+CUS_00745,Khách hàng 00745,VIP,Hà Nội,2023-07-14
+CUS_00746,Khách hàng 00746,Thường xuyên,Nha Trang,2023-05-07
+CUS_00747,Khách hàng 00747,Mới,Nha Trang,2024-01-08
+CUS_00748,Khách hàng 00748,VIP,Đà Nẵng,2024-03-22
+CUS_00749,Khách hàng 00749,Mới,An Giang,2023-09-10
+CUS_00750,Khách hàng 00750,VIP,Hải Phòng,2023-06-10
+CUS_00751,Khách hàng 00751,Thường xuyên,Cần Thơ,2023-01-15
+CUS_00752,Khách hàng 00752,Mới,TP.HCM,2022-04-08
+CUS_00753,Khách hàng 00753,Mới,Nha Trang,2024-06-29
+CUS_00754,Khách hàng 00754,Mới,Hà Nội,2022-09-01
+CUS_00755,Khách hàng 00755,Thường xuyên,Hải Phòng,2024-03-26
+CUS_00756,Khách hàng 00756,Thường xuyên,Hải Phòng,2022-05-07
+CUS_00757,Khách hàng 00757,VIP,Đà Nẵng,2023-11-18
+CUS_00758,Khách hàng 00758,Thường xuyên,TP.HCM,2024-08-23
+CUS_00759,Khách hàng 00759,Mới,An Giang,2024-08-19
+CUS_00760,Khách hàng 00760,Thường xuyên,Đà Nẵng,2023-01-11
+CUS_00761,Khách hàng 00761,Thường xuyên,Cần Thơ,2024-11-14
+CUS_00762,Khách hàng 00762,Thường xuyên,An Giang,2022-10-08
+CUS_00763,Khách hàng 00763,Mới,An Giang,2023-11-22
+CUS_00764,Khách hàng 00764,Thường xuyên,Nha Trang,2022-03-20
+CUS_00765,Khách hàng 00765,Mới,Hà Nội,2023-10-09
+CUS_00766,Khách hàng 00766,VIP,Đà Nẵng,2024-01-31
+CUS_00767,Khách hàng 00767,Doanh nghiệp,Đà Nẵng,2024-09-26
+CUS_00768,Khách hàng 00768,Doanh nghiệp,Hải Phòng,2023-07-29
+CUS_00769,Khách hàng 00769,VIP,Nha Trang,2024-02-15
+CUS_00770,Khách hàng 00770,Mới,Hà Nội,2024-10-29
+CUS_00771,Khách hàng 00771,Mới,Hà Nội,2023-11-23
+CUS_00772,Khách hàng 00772,VIP,Hà Nội,2024-02-23
+CUS_00773,Khách hàng 00773,Mới,Hải Phòng,2023-11-24
+CUS_00774,Khách hàng 00774,Thường xuyên,TP.HCM,2024-10-01
+CUS_00775,Khách hàng 00775,Mới,Cần Thơ,2023-11-21
+CUS_00776,Khách hàng 00776,Mới,Nha Trang,2023-08-09
+CUS_00777,Khách hàng 00777,Mới,Đà Nẵng,2022-11-20
+CUS_00778,Khách hàng 00778,Thường xuyên,An Giang,2024-10-09
+CUS_00779,Khách hàng 00779,Mới,TP.HCM,2024-10-22
+CUS_00780,Khách hàng 00780,Thường xuyên,Hải Phòng,2023-10-28
+CUS_00781,Khách hàng 00781,Thường xuyên,Hà Nội,2024-05-14
+CUS_00782,Khách hàng 00782,Mới,Cần Thơ,2023-04-02
+CUS_00783,Khách hàng 00783,Mới,Đà Nẵng,2024-07-29
+CUS_00784,Khách hàng 00784,Thường xuyên,Bình Dương,2022-02-26
+CUS_00785,Khách hàng 00785,VIP,Đà Nẵng,2024-06-13
+CUS_00786,Khách hàng 00786,Thường xuyên,Hải Phòng,2024-03-01
+CUS_00787,Khách hàng 00787,Mới,Hà Nội,2022-01-27
+CUS_00788,Khách hàng 00788,Thường xuyên,Đà Nẵng,2024-06-06
+CUS_00789,Khách hàng 00789,Doanh nghiệp,Hà Nội,2022-07-21
+CUS_00790,Khách hàng 00790,Thường xuyên,Hải Phòng,2024-06-25
+CUS_00791,Khách hàng 00791,Thường xuyên,Đà Nẵng,2022-02-19
+CUS_00792,Khách hàng 00792,Doanh nghiệp,Đà Nẵng,2024-09-24
+CUS_00793,Khách hàng 00793,Thường xuyên,Hà Nội,2023-08-21
+CUS_00794,Khách hàng 00794,Doanh nghiệp,Đà Nẵng,2023-02-09
+CUS_00795,Khách hàng 00795,VIP,Đà Nẵng,2023-12-15
+CUS_00796,Khách hàng 00796,Thường xuyên,TP.HCM,2023-09-25
+CUS_00797,Khách hàng 00797,Thường xuyên,Hà Nội,2022-09-05
+CUS_00798,Khách hàng 00798,Mới,Bình Dương,2024-01-06
+CUS_00799,Khách hàng 00799,Mới,TP.HCM,2023-01-27
+CUS_00800,Khách hàng 00800,Thường xuyên,Nha Trang,2023-08-26
+CUS_00801,Khách hàng 00801,Mới,Hải Phòng,2022-12-13
+CUS_00802,Khách hàng 00802,Thường xuyên,Hà Nội,2024-08-16
+CUS_00803,Khách hàng 00803,Thường xuyên,Đà Nẵng,2022-05-01
+CUS_00804,Khách hàng 00804,Thường xuyên,Bình Dương,2023-12-09
+CUS_00805,Khách hàng 00805,Mới,Nha Trang,2023-04-12
+CUS_00806,Khách hàng 00806,Mới,Hà Nội,2023-05-16
+CUS_00807,Khách hàng 00807,VIP,An Giang,2024-04-13
+CUS_00808,Khách hàng 00808,Thường xuyên,TP.HCM,2023-09-27
+CUS_00809,Khách hàng 00809,Mới,An Giang,2024-03-08
+CUS_00810,Khách hàng 00810,VIP,Hải Phòng,2023-05-19
+CUS_00811,Khách hàng 00811,Doanh nghiệp,Hải Phòng,2022-04-29
+CUS_00812,Khách hàng 00812,Thường xuyên,Hà Nội,2022-04-26
+CUS_00813,Khách hàng 00813,Thường xuyên,Hà Nội,2022-07-18
+CUS_00814,Khách hàng 00814,Thường xuyên,An Giang,2022-04-26
+CUS_00815,Khách hàng 00815,Mới,Đà Nẵng,2022-01-04
+CUS_00816,Khách hàng 00816,Mới,Đà Nẵng,2022-03-07
+CUS_00817,Khách hàng 00817,Thường xuyên,Đà Nẵng,2023-05-28
+CUS_00818,Khách hàng 00818,Doanh nghiệp,TP.HCM,2023-05-20
+CUS_00819,Khách hàng 00819,Mới,Bình Dương,2022-06-16
+CUS_00820,Khách hàng 00820,Thường xuyên,Cần Thơ,2024-06-28
+CUS_00821,Khách hàng 00821,Thường xuyên,TP.HCM,2024-01-30
+CUS_00822,Khách hàng 00822,Mới,Đà Nẵng,2022-01-26
+CUS_00823,Khách hàng 00823,Doanh nghiệp,An Giang,2022-06-20
+CUS_00824,Khách hàng 00824,Thường xuyên,TP.HCM,2022-08-17
+CUS_00825,Khách hàng 00825,Thường xuyên,Đà Nẵng,2023-06-22
+CUS_00826,Khách hàng 00826,Thường xuyên,Hải Phòng,2024-11-25
+CUS_00827,Khách hàng 00827,VIP,Hải Phòng,2022-04-27
+CUS_00828,Khách hàng 00828,VIP,Nha Trang,2024-02-10
+CUS_00829,Khách hàng 00829,VIP,TP.HCM,2023-09-20
+CUS_00830,Khách hàng 00830,Thường xuyên,Hải Phòng,2022-05-04
+CUS_00831,Khách hàng 00831,Mới,An Giang,2023-08-18
+CUS_00832,Khách hàng 00832,Thường xuyên,Hà Nội,2022-05-05
+CUS_00833,Khách hàng 00833,Mới,Đà Nẵng,2022-07-06
+CUS_00834,Khách hàng 00834,Thường xuyên,Nha Trang,2024-12-19
+CUS_00835,Khách hàng 00835,Doanh nghiệp,Bình Dương,2023-02-17
+CUS_00836,Khách hàng 00836,Mới,TP.HCM,2022-03-01
+CUS_00837,Khách hàng 00837,Mới,An Giang,2023-02-21
+CUS_00838,Khách hàng 00838,Mới,TP.HCM,2022-06-06
+CUS_00839,Khách hàng 00839,Mới,An Giang,2024-03-31
+CUS_00840,Khách hàng 00840,VIP,Đà Nẵng,2024-05-15
+CUS_00841,Khách hàng 00841,Thường xuyên,Hải Phòng,2024-03-14
+CUS_00842,Khách hàng 00842,Thường xuyên,Cần Thơ,2022-03-09
+CUS_00843,Khách hàng 00843,Thường xuyên,Cần Thơ,2024-08-18
+CUS_00844,Khách hàng 00844,Thường xuyên,Đà Nẵng,2023-05-03
+CUS_00845,Khách hàng 00845,Mới,TP.HCM,2022-10-10
+CUS_00846,Khách hàng 00846,Doanh nghiệp,Nha Trang,2022-06-16
+CUS_00847,Khách hàng 00847,Mới,TP.HCM,2024-05-05
+CUS_00848,Khách hàng 00848,Mới,Cần Thơ,2022-04-03
+CUS_00849,Khách hàng 00849,Mới,Đà Nẵng,2022-11-10
+CUS_00850,Khách hàng 00850,Thường xuyên,Đà Nẵng,2022-11-05
+CUS_00851,Khách hàng 00851,Mới,Nha Trang,2022-01-02
+CUS_00852,Khách hàng 00852,Mới,Nha Trang,2023-01-19
+CUS_00853,Khách hàng 00853,Thường xuyên,An Giang,2022-07-29
+CUS_00854,Khách hàng 00854,Doanh nghiệp,Nha Trang,2022-06-22
+CUS_00855,Khách hàng 00855,Mới,Cần Thơ,2022-11-13
+CUS_00856,Khách hàng 00856,Mới,Nha Trang,2024-12-21
+CUS_00857,Khách hàng 00857,Thường xuyên,TP.HCM,2023-10-26
+CUS_00858,Khách hàng 00858,Thường xuyên,An Giang,2022-02-18
+CUS_00859,Khách hàng 00859,Mới,Nha Trang,2024-10-20
+CUS_00860,Khách hàng 00860,Doanh nghiệp,TP.HCM,2024-02-18
+CUS_00861,Khách hàng 00861,Mới,Hải Phòng,2023-07-13
+CUS_00862,Khách hàng 00862,Thường xuyên,An Giang,2023-08-09
+CUS_00863,Khách hàng 00863,Thường xuyên,Nha Trang,2022-12-26
+CUS_00864,Khách hàng 00864,Thường xuyên,Hải Phòng,2024-07-13
+CUS_00865,Khách hàng 00865,VIP,Bình Dương,2023-01-16
+CUS_00866,Khách hàng 00866,Thường xuyên,Hải Phòng,2024-10-01
+CUS_00867,Khách hàng 00867,VIP,An Giang,2024-10-24
+CUS_00868,Khách hàng 00868,Thường xuyên,Bình Dương,2022-10-30
+CUS_00869,Khách hàng 00869,Thường xuyên,Bình Dương,2024-02-29
+CUS_00870,Khách hàng 00870,Thường xuyên,Cần Thơ,2022-10-04
+CUS_00871,Khách hàng 00871,Thường xuyên,TP.HCM,2022-04-03
+CUS_00872,Khách hàng 00872,Mới,Đà Nẵng,2023-04-06
+CUS_00873,Khách hàng 00873,Thường xuyên,Cần Thơ,2022-10-13
+CUS_00874,Khách hàng 00874,Doanh nghiệp,Bình Dương,2024-11-14
+CUS_00875,Khách hàng 00875,Mới,Cần Thơ,2023-02-27
+CUS_00876,Khách hàng 00876,Thường xuyên,TP.HCM,2023-01-15
+CUS_00877,Khách hàng 00877,Thường xuyên,Cần Thơ,2022-09-25
+CUS_00878,Khách hàng 00878,Mới,Bình Dương,2023-06-16
+CUS_00879,Khách hàng 00879,Mới,Nha Trang,2024-05-19
+CUS_00880,Khách hàng 00880,Thường xuyên,Cần Thơ,2024-11-26
+CUS_00881,Khách hàng 00881,Thường xuyên,TP.HCM,2022-11-08
+CUS_00882,Khách hàng 00882,Mới,Cần Thơ,2023-05-19
+CUS_00883,Khách hàng 00883,Thường xuyên,Bình Dương,2023-11-04
+CUS_00884,Khách hàng 00884,Mới,An Giang,2024-06-22
+CUS_00885,Khách hàng 00885,Mới,Đà Nẵng,2022-01-28
+CUS_00886,Khách hàng 00886,Doanh nghiệp,Hà Nội,2023-05-10
+CUS_00887,Khách hàng 00887,Mới,Hà Nội,2022-07-27
+CUS_00888,Khách hàng 00888,VIP,Cần Thơ,2022-07-14
+CUS_00889,Khách hàng 00889,Thường xuyên,Đà Nẵng,2022-09-01
+CUS_00890,Khách hàng 00890,Mới,Hà Nội,2022-07-19
+CUS_00891,Khách hàng 00891,Thường xuyên,Cần Thơ,2023-11-20
+CUS_00892,Khách hàng 00892,Mới,Hải Phòng,2024-09-12
+CUS_00893,Khách hàng 00893,VIP,Bình Dương,2022-02-27
+CUS_00894,Khách hàng 00894,Thường xuyên,Nha Trang,2022-07-19
+CUS_00895,Khách hàng 00895,Mới,Hà Nội,2023-11-24
+CUS_00896,Khách hàng 00896,Mới,Nha Trang,2022-02-24
+CUS_00897,Khách hàng 00897,Mới,Bình Dương,2023-07-06
+CUS_00898,Khách hàng 00898,Mới,Bình Dương,2022-12-23
+CUS_00899,Khách hàng 00899,Thường xuyên,TP.HCM,2023-06-05
+CUS_00900,Khách hàng 00900,VIP,Hà Nội,2023-10-28
+CUS_00901,Khách hàng 00901,Thường xuyên,Nha Trang,2023-06-15
+CUS_00902,Khách hàng 00902,Mới,Hải Phòng,2022-03-05
+CUS_00903,Khách hàng 00903,Thường xuyên,Hải Phòng,2023-06-02
+CUS_00904,Khách hàng 00904,Mới,Cần Thơ,2024-09-01
+CUS_00905,Khách hàng 00905,VIP,Hải Phòng,2023-12-08
+CUS_00906,Khách hàng 00906,Mới,Nha Trang,2022-06-20
+CUS_00907,Khách hàng 00907,Thường xuyên,An Giang,2022-08-23
+CUS_00908,Khách hàng 00908,Mới,Đà Nẵng,2024-08-23
+CUS_00909,Khách hàng 00909,VIP,Hà Nội,2022-11-01
+CUS_00910,Khách hàng 00910,Thường xuyên,An Giang,2022-12-24
+CUS_00911,Khách hàng 00911,Mới,TP.HCM,2022-05-08
+CUS_00912,Khách hàng 00912,Thường xuyên,Nha Trang,2024-10-28
+CUS_00913,Khách hàng 00913,Doanh nghiệp,An Giang,2023-12-25
+CUS_00914,Khách hàng 00914,Thường xuyên,Cần Thơ,2024-01-30
+CUS_00915,Khách hàng 00915,VIP,Hà Nội,2024-11-23
+CUS_00916,Khách hàng 00916,Mới,TP.HCM,2022-05-13
+CUS_00917,Khách hàng 00917,Thường xuyên,TP.HCM,2024-01-12
+CUS_00918,Khách hàng 00918,Mới,Hải Phòng,2024-07-26
+CUS_00919,Khách hàng 00919,Mới,Cần Thơ,2022-03-27
+CUS_00920,Khách hàng 00920,Doanh nghiệp,Hà Nội,2023-07-25
+CUS_00921,Khách hàng 00921,Thường xuyên,Nha Trang,2024-03-03
+CUS_00922,Khách hàng 00922,Mới,Bình Dương,2022-07-23
+CUS_00923,Khách hàng 00923,Mới,TP.HCM,2022-12-04
+CUS_00924,Khách hàng 00924,Thường xuyên,An Giang,2024-04-23
+CUS_00925,Khách hàng 00925,Thường xuyên,Cần Thơ,2024-10-03
+CUS_00926,Khách hàng 00926,Thường xuyên,Cần Thơ,2023-04-29
+CUS_00927,Khách hàng 00927,VIP,Cần Thơ,2023-03-02
+CUS_00928,Khách hàng 00928,Thường xuyên,Bình Dương,2024-12-19
+CUS_00929,Khách hàng 00929,Thường xuyên,Bình Dương,2022-07-10
+CUS_00930,Khách hàng 00930,Mới,Hà Nội,2024-07-25
+CUS_00931,Khách hàng 00931,Thường xuyên,Đà Nẵng,2023-08-03
+CUS_00932,Khách hàng 00932,Thường xuyên,Cần Thơ,2024-01-08
+CUS_00933,Khách hàng 00933,Mới,Nha Trang,2024-10-30
+CUS_00934,Khách hàng 00934,Mới,TP.HCM,2024-10-19
+CUS_00935,Khách hàng 00935,Doanh nghiệp,Hải Phòng,2024-11-04
+CUS_00936,Khách hàng 00936,Mới,Nha Trang,2023-04-26
+CUS_00937,Khách hàng 00937,Mới,Hà Nội,2022-10-03
+CUS_00938,Khách hàng 00938,Thường xuyên,Cần Thơ,2022-10-09
+CUS_00939,Khách hàng 00939,Mới,Cần Thơ,2024-02-21
+CUS_00940,Khách hàng 00940,Thường xuyên,Hà Nội,2023-11-26
+CUS_00941,Khách hàng 00941,Thường xuyên,Nha Trang,2024-12-20
+CUS_00942,Khách hàng 00942,Thường xuyên,Đà Nẵng,2024-09-01
+CUS_00943,Khách hàng 00943,Thường xuyên,Bình Dương,2024-04-29
+CUS_00944,Khách hàng 00944,Thường xuyên,Hải Phòng,2023-03-30
+CUS_00945,Khách hàng 00945,Thường xuyên,Bình Dương,2023-02-12
+CUS_00946,Khách hàng 00946,Mới,Nha Trang,2022-06-07
+CUS_00947,Khách hàng 00947,Thường xuyên,An Giang,2022-08-09
+CUS_00948,Khách hàng 00948,Mới,Hải Phòng,2022-07-11
+CUS_00949,Khách hàng 00949,Mới,Đà Nẵng,2023-12-12
+CUS_00950,Khách hàng 00950,Mới,Cần Thơ,2024-01-18
+CUS_00951,Khách hàng 00951,Mới,Nha Trang,2022-12-12
+CUS_00952,Khách hàng 00952,Mới,Hà Nội,2022-08-19
+CUS_00953,Khách hàng 00953,Doanh nghiệp,Bình Dương,2024-08-04
+CUS_00954,Khách hàng 00954,Mới,Bình Dương,2024-09-28
+CUS_00955,Khách hàng 00955,Mới,An Giang,2024-11-12
+CUS_00956,Khách hàng 00956,Thường xuyên,Hải Phòng,2024-06-22
+CUS_00957,Khách hàng 00957,Mới,An Giang,2022-05-10
+CUS_00958,Khách hàng 00958,Thường xuyên,Hà Nội,2022-02-22
+CUS_00959,Khách hàng 00959,Thường xuyên,Bình Dương,2023-09-20
+CUS_00960,Khách hàng 00960,Thường xuyên,An Giang,2024-10-31
+CUS_00961,Khách hàng 00961,VIP,Nha Trang,2024-11-06
+CUS_00962,Khách hàng 00962,Thường xuyên,Cần Thơ,2023-05-02
+CUS_00963,Khách hàng 00963,Doanh nghiệp,TP.HCM,2022-10-24
+CUS_00964,Khách hàng 00964,VIP,Cần Thơ,2023-09-27
+CUS_00965,Khách hàng 00965,Mới,Hải Phòng,2023-02-20
+CUS_00966,Khách hàng 00966,VIP,Hà Nội,2023-06-16
+CUS_00967,Khách hàng 00967,Mới,Đà Nẵng,2023-06-19
+CUS_00968,Khách hàng 00968,Thường xuyên,Cần Thơ,2022-06-23
+CUS_00969,Khách hàng 00969,Thường xuyên,An Giang,2022-07-20
+CUS_00970,Khách hàng 00970,Thường xuyên,An Giang,2022-06-22
+CUS_00971,Khách hàng 00971,VIP,Bình Dương,2022-03-01
+CUS_00972,Khách hàng 00972,Thường xuyên,Bình Dương,2022-04-16
+CUS_00973,Khách hàng 00973,VIP,Cần Thơ,2022-12-23
+CUS_00974,Khách hàng 00974,Mới,Hải Phòng,2022-02-12
+CUS_00975,Khách hàng 00975,Thường xuyên,Hải Phòng,2023-07-25
+CUS_00976,Khách hàng 00976,Mới,Cần Thơ,2023-12-31
+CUS_00977,Khách hàng 00977,Mới,Hà Nội,2022-12-23
+CUS_00978,Khách hàng 00978,Thường xuyên,TP.HCM,2022-05-11
+CUS_00979,Khách hàng 00979,Thường xuyên,An Giang,2023-05-15
+CUS_00980,Khách hàng 00980,VIP,An Giang,2024-08-27
+CUS_00981,Khách hàng 00981,Doanh nghiệp,An Giang,2022-02-03
+CUS_00982,Khách hàng 00982,Thường xuyên,Hà Nội,2023-01-29
+CUS_00983,Khách hàng 00983,Thường xuyên,TP.HCM,2024-10-26
+CUS_00984,Khách hàng 00984,VIP,TP.HCM,2023-01-22
+CUS_00985,Khách hàng 00985,VIP,Cần Thơ,2022-07-08
+CUS_00986,Khách hàng 00986,Thường xuyên,Bình Dương,2022-04-12
+CUS_00987,Khách hàng 00987,Thường xuyên,TP.HCM,2024-09-12
+CUS_00988,Khách hàng 00988,Doanh nghiệp,An Giang,2024-08-18
+CUS_00989,Khách hàng 00989,Thường xuyên,Cần Thơ,2024-05-29
+CUS_00990,Khách hàng 00990,Thường xuyên,Nha Trang,2022-02-15
+CUS_00991,Khách hàng 00991,Thường xuyên,Hải Phòng,2022-04-17
+CUS_00992,Khách hàng 00992,Thường xuyên,TP.HCM,2024-06-21
+CUS_00993,Khách hàng 00993,Thường xuyên,Cần Thơ,2022-08-22
+CUS_00994,Khách hàng 00994,Mới,Hà Nội,2022-06-13
+CUS_00995,Khách hàng 00995,VIP,Cần Thơ,2024-04-26
+CUS_00996,Khách hàng 00996,Mới,Hà Nội,2022-07-18
+CUS_00997,Khách hàng 00997,Thường xuyên,Hải Phòng,2022-08-18
+CUS_00998,Khách hàng 00998,Mới,TP.HCM,2023-08-02
+CUS_00999,Khách hàng 00999,Doanh nghiệp,Hải Phòng,2023-03-26
+CUS_01000,Khách hàng 01000,Mới,Nha Trang,2023-03-02
+CUS_01001,Khách hàng 01001,Doanh nghiệp,Hải Phòng,2024-10-12
+CUS_01002,Khách hàng 01002,Thường xuyên,Đà Nẵng,2022-11-21
+CUS_01003,Khách hàng 01003,Thường xuyên,Cần Thơ,2022-10-28
+CUS_01004,Khách hàng 01004,Mới,Bình Dương,2024-04-08
+CUS_01005,Khách hàng 01005,Thường xuyên,Đà Nẵng,2024-03-17
+CUS_01006,Khách hàng 01006,Mới,Hải Phòng,2023-11-15
+CUS_01007,Khách hàng 01007,Mới,Hà Nội,2023-06-11
+CUS_01008,Khách hàng 01008,Mới,Hà Nội,2023-10-24
+CUS_01009,Khách hàng 01009,Mới,Bình Dương,2022-05-24
+CUS_01010,Khách hàng 01010,Thường xuyên,An Giang,2023-02-04
+CUS_01011,Khách hàng 01011,VIP,An Giang,2023-02-22
+CUS_01012,Khách hàng 01012,Mới,Cần Thơ,2022-12-13
+CUS_01013,Khách hàng 01013,VIP,Cần Thơ,2023-11-23
+CUS_01014,Khách hàng 01014,VIP,Bình Dương,2023-05-01
+CUS_01015,Khách hàng 01015,Thường xuyên,Hải Phòng,2022-11-02
+CUS_01016,Khách hàng 01016,Mới,Nha Trang,2023-02-08
+CUS_01017,Khách hàng 01017,Mới,TP.HCM,2022-02-15
+CUS_01018,Khách hàng 01018,Thường xuyên,TP.HCM,2024-10-31
+CUS_01019,Khách hàng 01019,VIP,Hải Phòng,2022-04-09
+CUS_01020,Khách hàng 01020,Mới,An Giang,2024-05-03
+CUS_01021,Khách hàng 01021,Mới,Bình Dương,2022-06-19
+CUS_01022,Khách hàng 01022,Mới,Cần Thơ,2023-08-10
+CUS_01023,Khách hàng 01023,Thường xuyên,Hải Phòng,2023-05-06
+CUS_01024,Khách hàng 01024,Thường xuyên,An Giang,2024-10-30
+CUS_01025,Khách hàng 01025,Thường xuyên,Hải Phòng,2022-12-28
+CUS_01026,Khách hàng 01026,Mới,Bình Dương,2022-09-08
+CUS_01027,Khách hàng 01027,VIP,An Giang,2023-03-02
+CUS_01028,Khách hàng 01028,Thường xuyên,Nha Trang,2023-09-29
+CUS_01029,Khách hàng 01029,Mới,Cần Thơ,2022-08-02
+CUS_01030,Khách hàng 01030,Thường xuyên,An Giang,2023-11-06
+CUS_01031,Khách hàng 01031,Mới,TP.HCM,2023-07-29
+CUS_01032,Khách hàng 01032,Mới,Hà Nội,2022-04-22
+CUS_01033,Khách hàng 01033,Thường xuyên,TP.HCM,2024-01-26
+CUS_01034,Khách hàng 01034,Thường xuyên,TP.HCM,2022-03-12
+CUS_01035,Khách hàng 01035,Mới,Cần Thơ,2024-05-03
+CUS_01036,Khách hàng 01036,Thường xuyên,TP.HCM,2024-03-04
+CUS_01037,Khách hàng 01037,Thường xuyên,TP.HCM,2024-07-29
+CUS_01038,Khách hàng 01038,VIP,Cần Thơ,2023-04-04
+CUS_01039,Khách hàng 01039,Mới,Nha Trang,2022-07-26
+CUS_01040,Khách hàng 01040,Mới,Hải Phòng,2022-05-19
+CUS_01041,Khách hàng 01041,Mới,Cần Thơ,2023-07-07
+CUS_01042,Khách hàng 01042,Mới,Nha Trang,2023-05-07
+CUS_01043,Khách hàng 01043,Mới,Bình Dương,2022-06-26
+CUS_01044,Khách hàng 01044,Mới,Cần Thơ,2022-06-10
+CUS_01045,Khách hàng 01045,Thường xuyên,Bình Dương,2024-05-01
+CUS_01046,Khách hàng 01046,Thường xuyên,Đà Nẵng,2024-06-06
+CUS_01047,Khách hàng 01047,Mới,Cần Thơ,2022-05-05
+CUS_01048,Khách hàng 01048,VIP,Bình Dương,2023-12-19
+CUS_01049,Khách hàng 01049,Thường xuyên,TP.HCM,2023-02-27
+CUS_01050,Khách hàng 01050,Thường xuyên,An Giang,2022-06-24
+CUS_01051,Khách hàng 01051,Thường xuyên,Đà Nẵng,2022-07-16
+CUS_01052,Khách hàng 01052,Doanh nghiệp,Nha Trang,2022-11-18
+CUS_01053,Khách hàng 01053,Mới,TP.HCM,2024-06-22
+CUS_01054,Khách hàng 01054,Mới,Bình Dương,2023-10-08
+CUS_01055,Khách hàng 01055,Thường xuyên,Bình Dương,2022-02-27
+CUS_01056,Khách hàng 01056,Thường xuyên,Đà Nẵng,2023-03-06
+CUS_01057,Khách hàng 01057,Mới,Nha Trang,2024-11-24
+CUS_01058,Khách hàng 01058,Thường xuyên,Hải Phòng,2023-07-19
+CUS_01059,Khách hàng 01059,Mới,Hà Nội,2023-05-02
+CUS_01060,Khách hàng 01060,Mới,Hải Phòng,2022-02-08
+CUS_01061,Khách hàng 01061,VIP,Hà Nội,2023-01-29
+CUS_01062,Khách hàng 01062,Thường xuyên,Nha Trang,2022-08-20
+CUS_01063,Khách hàng 01063,Thường xuyên,Đà Nẵng,2024-03-02
+CUS_01064,Khách hàng 01064,Mới,Hà Nội,2022-06-15
+CUS_01065,Khách hàng 01065,Mới,An Giang,2022-06-17
+CUS_01066,Khách hàng 01066,VIP,Đà Nẵng,2024-08-05
+CUS_01067,Khách hàng 01067,Thường xuyên,Bình Dương,2023-03-10
+CUS_01068,Khách hàng 01068,Mới,An Giang,2022-06-17
+CUS_01069,Khách hàng 01069,Thường xuyên,An Giang,2024-01-31
+CUS_01070,Khách hàng 01070,Mới,An Giang,2022-07-14
+CUS_01071,Khách hàng 01071,Thường xuyên,Hà Nội,2024-10-24
+CUS_01072,Khách hàng 01072,Thường xuyên,Hà Nội,2022-11-01
+CUS_01073,Khách hàng 01073,Mới,Cần Thơ,2023-06-10
+CUS_01074,Khách hàng 01074,Thường xuyên,Đà Nẵng,2023-11-27
+CUS_01075,Khách hàng 01075,Mới,Hải Phòng,2024-05-27
+CUS_01076,Khách hàng 01076,Thường xuyên,Hải Phòng,2022-07-30
+CUS_01077,Khách hàng 01077,Thường xuyên,Nha Trang,2022-09-01
+CUS_01078,Khách hàng 01078,Mới,Hải Phòng,2023-10-18
+CUS_01079,Khách hàng 01079,Mới,Cần Thơ,2023-10-14
+CUS_01080,Khách hàng 01080,Thường xuyên,TP.HCM,2023-10-11
+CUS_01081,Khách hàng 01081,Mới,Bình Dương,2023-07-02
+CUS_01082,Khách hàng 01082,Mới,Hải Phòng,2023-06-28
+CUS_01083,Khách hàng 01083,Thường xuyên,TP.HCM,2023-07-27
+CUS_01084,Khách hàng 01084,VIP,Hải Phòng,2022-04-10
+CUS_01085,Khách hàng 01085,Thường xuyên,Đà Nẵng,2023-01-05
+CUS_01086,Khách hàng 01086,Mới,Hà Nội,2023-10-23
+CUS_01087,Khách hàng 01087,Thường xuyên,Hà Nội,2023-12-12
+CUS_01088,Khách hàng 01088,Thường xuyên,TP.HCM,2024-01-14
+CUS_01089,Khách hàng 01089,Thường xuyên,Cần Thơ,2024-01-25
+CUS_01090,Khách hàng 01090,Thường xuyên,Hà Nội,2022-06-13
+CUS_01091,Khách hàng 01091,Mới,An Giang,2024-10-01
+CUS_01092,Khách hàng 01092,Thường xuyên,Bình Dương,2023-01-08
+CUS_01093,Khách hàng 01093,VIP,TP.HCM,2023-09-04
+CUS_01094,Khách hàng 01094,Thường xuyên,Bình Dương,2024-06-19
+CUS_01095,Khách hàng 01095,Mới,TP.HCM,2023-06-13
+CUS_01096,Khách hàng 01096,Thường xuyên,Hải Phòng,2022-09-20
+CUS_01097,Khách hàng 01097,VIP,Đà Nẵng,2023-05-15
+CUS_01098,Khách hàng 01098,Mới,Bình Dương,2024-06-26
+CUS_01099,Khách hàng 01099,Thường xuyên,Cần Thơ,2023-02-12
+CUS_01100,Khách hàng 01100,Thường xuyên,TP.HCM,2024-11-11
+CUS_01101,Khách hàng 01101,Mới,An Giang,2024-06-18
+CUS_01102,Khách hàng 01102,Thường xuyên,Hải Phòng,2024-02-25
+CUS_01103,Khách hàng 01103,Thường xuyên,TP.HCM,2024-12-30
+CUS_01104,Khách hàng 01104,Thường xuyên,Hải Phòng,2023-02-04
+CUS_01105,Khách hàng 01105,Thường xuyên,Nha Trang,2024-05-10
+CUS_01106,Khách hàng 01106,Mới,Hà Nội,2024-06-09
+CUS_01107,Khách hàng 01107,Mới,Hải Phòng,2022-06-25
+CUS_01108,Khách hàng 01108,Thường xuyên,Bình Dương,2022-02-24
+CUS_01109,Khách hàng 01109,Mới,An Giang,2024-11-28
+CUS_01110,Khách hàng 01110,VIP,Nha Trang,2023-01-31
+CUS_01111,Khách hàng 01111,Thường xuyên,Bình Dương,2023-04-11
+CUS_01112,Khách hàng 01112,Thường xuyên,Cần Thơ,2024-01-29
+CUS_01113,Khách hàng 01113,Mới,An Giang,2024-11-13
+CUS_01114,Khách hàng 01114,Thường xuyên,Hải Phòng,2022-03-21
+CUS_01115,Khách hàng 01115,Mới,Đà Nẵng,2023-12-10
+CUS_01116,Khách hàng 01116,Thường xuyên,Bình Dương,2022-06-20
+CUS_01117,Khách hàng 01117,Mới,Đà Nẵng,2024-08-17
+CUS_01118,Khách hàng 01118,Mới,Đà Nẵng,2023-06-08
+CUS_01119,Khách hàng 01119,Thường xuyên,Nha Trang,2023-02-16
+CUS_01120,Khách hàng 01120,Thường xuyên,TP.HCM,2024-03-25
+CUS_01121,Khách hàng 01121,Mới,An Giang,2024-07-09
+CUS_01122,Khách hàng 01122,Mới,Hải Phòng,2023-05-16
+CUS_01123,Khách hàng 01123,Mới,Nha Trang,2022-07-22
+CUS_01124,Khách hàng 01124,Mới,Nha Trang,2024-04-16
+CUS_01125,Khách hàng 01125,Mới,TP.HCM,2023-02-05
+CUS_01126,Khách hàng 01126,Doanh nghiệp,TP.HCM,2024-01-18
+CUS_01127,Khách hàng 01127,Mới,Đà Nẵng,2024-11-10
+CUS_01128,Khách hàng 01128,Thường xuyên,Bình Dương,2022-11-05
+CUS_01129,Khách hàng 01129,VIP,Bình Dương,2023-12-14
+CUS_01130,Khách hàng 01130,Thường xuyên,Cần Thơ,2024-05-20
+CUS_01131,Khách hàng 01131,Thường xuyên,An Giang,2022-11-02
+CUS_01132,Khách hàng 01132,VIP,Đà Nẵng,2023-01-16
+CUS_01133,Khách hàng 01133,Doanh nghiệp,TP.HCM,2024-11-14
+CUS_01134,Khách hàng 01134,Thường xuyên,An Giang,2023-12-04
+CUS_01135,Khách hàng 01135,Mới,Đà Nẵng,2023-02-04
+CUS_01136,Khách hàng 01136,Thường xuyên,TP.HCM,2023-08-04
+CUS_01137,Khách hàng 01137,Mới,Đà Nẵng,2023-12-25
+CUS_01138,Khách hàng 01138,VIP,Nha Trang,2023-01-01
+CUS_01139,Khách hàng 01139,Thường xuyên,Nha Trang,2024-06-16
+CUS_01140,Khách hàng 01140,Mới,Hải Phòng,2022-08-06
+CUS_01141,Khách hàng 01141,Thường xuyên,Bình Dương,2024-09-22
+CUS_01142,Khách hàng 01142,Thường xuyên,TP.HCM,2022-07-15
+CUS_01143,Khách hàng 01143,Mới,Đà Nẵng,2023-08-15
+CUS_01144,Khách hàng 01144,VIP,Nha Trang,2024-05-01
+CUS_01145,Khách hàng 01145,Thường xuyên,Bình Dương,2023-02-05
+CUS_01146,Khách hàng 01146,Thường xuyên,Cần Thơ,2024-07-14
+CUS_01147,Khách hàng 01147,Mới,Nha Trang,2022-07-19
+CUS_01148,Khách hàng 01148,Thường xuyên,Bình Dương,2024-11-26
+CUS_01149,Khách hàng 01149,Mới,Cần Thơ,2023-03-11
+CUS_01150,Khách hàng 01150,Mới,Hà Nội,2022-10-23
+CUS_01151,Khách hàng 01151,Thường xuyên,An Giang,2022-11-21
+CUS_01152,Khách hàng 01152,Thường xuyên,TP.HCM,2024-12-22
+CUS_01153,Khách hàng 01153,Mới,Nha Trang,2024-09-07
+CUS_01154,Khách hàng 01154,Thường xuyên,Đà Nẵng,2024-03-05
+CUS_01155,Khách hàng 01155,Thường xuyên,Hà Nội,2023-10-03
+CUS_01156,Khách hàng 01156,Thường xuyên,TP.HCM,2023-09-29
+CUS_01157,Khách hàng 01157,Mới,Bình Dương,2024-01-07
+CUS_01158,Khách hàng 01158,Mới,Đà Nẵng,2022-10-28
+CUS_01159,Khách hàng 01159,Mới,TP.HCM,2022-09-25
+CUS_01160,Khách hàng 01160,Mới,An Giang,2023-04-09
+CUS_01161,Khách hàng 01161,Thường xuyên,TP.HCM,2024-05-22
+CUS_01162,Khách hàng 01162,Thường xuyên,Hải Phòng,2024-09-02
+CUS_01163,Khách hàng 01163,Mới,Hải Phòng,2023-03-25
+CUS_01164,Khách hàng 01164,Mới,Nha Trang,2022-07-13
+CUS_01165,Khách hàng 01165,VIP,TP.HCM,2023-03-24
+CUS_01166,Khách hàng 01166,Thường xuyên,Đà Nẵng,2023-05-04
+CUS_01167,Khách hàng 01167,Thường xuyên,Hà Nội,2024-03-01
+CUS_01168,Khách hàng 01168,Thường xuyên,Đà Nẵng,2023-03-26
+CUS_01169,Khách hàng 01169,Thường xuyên,An Giang,2022-05-20
+CUS_01170,Khách hàng 01170,Mới,Hải Phòng,2024-06-23
+CUS_01171,Khách hàng 01171,Thường xuyên,Cần Thơ,2024-06-23
+CUS_01172,Khách hàng 01172,Thường xuyên,Bình Dương,2023-02-26
+CUS_01173,Khách hàng 01173,Mới,TP.HCM,2022-12-14
+CUS_01174,Khách hàng 01174,Mới,Hải Phòng,2024-02-13
+CUS_01175,Khách hàng 01175,Thường xuyên,Hà Nội,2023-04-26
+CUS_01176,Khách hàng 01176,Thường xuyên,TP.HCM,2024-12-05
+CUS_01177,Khách hàng 01177,Thường xuyên,Hải Phòng,2024-08-02
+CUS_01178,Khách hàng 01178,Mới,An Giang,2022-08-29
+CUS_01179,Khách hàng 01179,VIP,Hải Phòng,2023-02-28
+CUS_01180,Khách hàng 01180,Thường xuyên,An Giang,2024-08-29
+CUS_01181,Khách hàng 01181,Thường xuyên,An Giang,2024-01-01
+CUS_01182,Khách hàng 01182,Thường xuyên,Bình Dương,2024-10-06
+CUS_01183,Khách hàng 01183,Mới,An Giang,2022-11-11
+CUS_01184,Khách hàng 01184,Mới,Đà Nẵng,2023-06-02
+CUS_01185,Khách hàng 01185,Doanh nghiệp,Cần Thơ,2024-01-20
+CUS_01186,Khách hàng 01186,Thường xuyên,Hải Phòng,2022-07-18
+CUS_01187,Khách hàng 01187,Mới,TP.HCM,2024-07-16
+CUS_01188,Khách hàng 01188,Mới,An Giang,2022-05-31
+CUS_01189,Khách hàng 01189,Mới,Đà Nẵng,2023-06-25
+CUS_01190,Khách hàng 01190,Mới,An Giang,2022-10-09
+CUS_01191,Khách hàng 01191,Mới,Đà Nẵng,2024-07-14
+CUS_01192,Khách hàng 01192,VIP,Đà Nẵng,2023-07-10
+CUS_01193,Khách hàng 01193,Mới,Đà Nẵng,2022-06-28
+CUS_01194,Khách hàng 01194,Mới,Hà Nội,2024-07-05
+CUS_01195,Khách hàng 01195,Mới,Đà Nẵng,2022-08-21
+CUS_01196,Khách hàng 01196,Mới,Nha Trang,2023-08-06
+CUS_01197,Khách hàng 01197,VIP,An Giang,2024-10-30
+CUS_01198,Khách hàng 01198,Thường xuyên,Cần Thơ,2023-06-12
+CUS_01199,Khách hàng 01199,Thường xuyên,TP.HCM,2022-11-22
+CUS_01200,Khách hàng 01200,Thường xuyên,Hải Phòng,2023-09-10
+CUS_01201,Khách hàng 01201,Mới,Nha Trang,2022-01-22
+CUS_01202,Khách hàng 01202,Doanh nghiệp,Cần Thơ,2022-11-29
+CUS_01203,Khách hàng 01203,Thường xuyên,Đà Nẵng,2023-05-26
+CUS_01204,Khách hàng 01204,Mới,Bình Dương,2022-03-23
+CUS_01205,Khách hàng 01205,VIP,Đà Nẵng,2023-08-01
+CUS_01206,Khách hàng 01206,VIP,Bình Dương,2022-10-29
+CUS_01207,Khách hàng 01207,Mới,Nha Trang,2023-11-20
+CUS_01208,Khách hàng 01208,Thường xuyên,Hải Phòng,2022-03-08
+CUS_01209,Khách hàng 01209,Thường xuyên,Bình Dương,2022-12-13
+CUS_01210,Khách hàng 01210,Doanh nghiệp,Cần Thơ,2023-11-30
+CUS_01211,Khách hàng 01211,Doanh nghiệp,TP.HCM,2024-11-15
+CUS_01212,Khách hàng 01212,VIP,Hải Phòng,2024-08-30
+CUS_01213,Khách hàng 01213,Mới,Đà Nẵng,2022-07-09
+CUS_01214,Khách hàng 01214,Thường xuyên,An Giang,2024-08-11
+CUS_01215,Khách hàng 01215,Thường xuyên,Hà Nội,2022-04-17
+CUS_01216,Khách hàng 01216,Mới,Nha Trang,2023-10-01
+CUS_01217,Khách hàng 01217,Mới,Hà Nội,2024-11-14
+CUS_01218,Khách hàng 01218,Thường xuyên,Nha Trang,2023-02-12
+CUS_01219,Khách hàng 01219,Thường xuyên,Đà Nẵng,2022-02-04
+CUS_01220,Khách hàng 01220,Thường xuyên,Nha Trang,2022-07-11
+CUS_01221,Khách hàng 01221,VIP,Hải Phòng,2023-03-15
+CUS_01222,Khách hàng 01222,Mới,TP.HCM,2024-08-02
+CUS_01223,Khách hàng 01223,Thường xuyên,TP.HCM,2024-11-02
+CUS_01224,Khách hàng 01224,Mới,Cần Thơ,2022-07-30
+CUS_01225,Khách hàng 01225,Thường xuyên,Nha Trang,2023-11-14
+CUS_01226,Khách hàng 01226,Thường xuyên,TP.HCM,2022-10-06
+CUS_01227,Khách hàng 01227,Thường xuyên,An Giang,2022-02-19
+CUS_01228,Khách hàng 01228,Thường xuyên,Hà Nội,2023-04-19
+CUS_01229,Khách hàng 01229,Thường xuyên,Bình Dương,2024-03-27
+CUS_01230,Khách hàng 01230,Thường xuyên,An Giang,2023-09-10
+CUS_01231,Khách hàng 01231,Mới,An Giang,2024-05-15
+CUS_01232,Khách hàng 01232,Mới,Hà Nội,2022-02-10
+CUS_01233,Khách hàng 01233,Thường xuyên,Đà Nẵng,2022-12-14
+CUS_01234,Khách hàng 01234,Doanh nghiệp,TP.HCM,2023-06-02
+CUS_01235,Khách hàng 01235,Mới,Nha Trang,2022-09-22
+CUS_01236,Khách hàng 01236,Thường xuyên,Đà Nẵng,2024-05-04
+CUS_01237,Khách hàng 01237,Thường xuyên,TP.HCM,2024-08-05
+CUS_01238,Khách hàng 01238,Mới,TP.HCM,2024-10-11
+CUS_01239,Khách hàng 01239,Mới,An Giang,2023-12-08
+CUS_01240,Khách hàng 01240,Doanh nghiệp,TP.HCM,2022-03-24
+CUS_01241,Khách hàng 01241,VIP,Đà Nẵng,2022-06-23
+CUS_01242,Khách hàng 01242,Thường xuyên,TP.HCM,2023-12-15
+CUS_01243,Khách hàng 01243,Mới,Bình Dương,2022-09-20
+CUS_01244,Khách hàng 01244,Doanh nghiệp,An Giang,2023-10-22
+CUS_01245,Khách hàng 01245,Thường xuyên,Hải Phòng,2022-12-30
+CUS_01246,Khách hàng 01246,Mới,Hà Nội,2023-07-12
+CUS_01247,Khách hàng 01247,Doanh nghiệp,Bình Dương,2024-04-22
+CUS_01248,Khách hàng 01248,Mới,Bình Dương,2023-07-21
+CUS_01249,Khách hàng 01249,Thường xuyên,Cần Thơ,2022-10-06
+CUS_01250,Khách hàng 01250,VIP,TP.HCM,2024-07-01
+CUS_01251,Khách hàng 01251,Mới,Bình Dương,2024-12-15
+CUS_01252,Khách hàng 01252,Mới,Nha Trang,2024-09-01
+CUS_01253,Khách hàng 01253,Mới,Nha Trang,2024-07-04
+CUS_01254,Khách hàng 01254,Mới,Cần Thơ,2023-01-21
+CUS_01255,Khách hàng 01255,Thường xuyên,An Giang,2022-11-03
+CUS_01256,Khách hàng 01256,Thường xuyên,Nha Trang,2022-01-05
+CUS_01257,Khách hàng 01257,Mới,Nha Trang,2024-08-17
+CUS_01258,Khách hàng 01258,Mới,Hải Phòng,2022-05-13
+CUS_01259,Khách hàng 01259,Mới,Đà Nẵng,2022-07-11
+CUS_01260,Khách hàng 01260,Thường xuyên,Hà Nội,2024-02-21
+CUS_01261,Khách hàng 01261,Thường xuyên,Hải Phòng,2023-10-24
+CUS_01262,Khách hàng 01262,Thường xuyên,Hà Nội,2024-02-16
+CUS_01263,Khách hàng 01263,Thường xuyên,TP.HCM,2022-09-01
+CUS_01264,Khách hàng 01264,Thường xuyên,Đà Nẵng,2024-10-10
+CUS_01265,Khách hàng 01265,Thường xuyên,Hà Nội,2024-08-23
+CUS_01266,Khách hàng 01266,Thường xuyên,Nha Trang,2022-01-19
+CUS_01267,Khách hàng 01267,VIP,Cần Thơ,2022-04-04
+CUS_01268,Khách hàng 01268,Thường xuyên,Bình Dương,2023-11-07
+CUS_01269,Khách hàng 01269,Mới,Đà Nẵng,2023-02-25
+CUS_01270,Khách hàng 01270,Mới,Đà Nẵng,2024-01-10
+CUS_01271,Khách hàng 01271,Thường xuyên,TP.HCM,2024-08-23
+CUS_01272,Khách hàng 01272,Mới,TP.HCM,2022-05-08
+CUS_01273,Khách hàng 01273,Mới,Đà Nẵng,2022-02-06
+CUS_01274,Khách hàng 01274,Thường xuyên,Bình Dương,2023-09-26
+CUS_01275,Khách hàng 01275,Thường xuyên,Nha Trang,2024-05-08
+CUS_01276,Khách hàng 01276,Thường xuyên,Hải Phòng,2022-04-03
+CUS_01277,Khách hàng 01277,Mới,Đà Nẵng,2024-02-12
+CUS_01278,Khách hàng 01278,Thường xuyên,Hải Phòng,2023-10-09
+CUS_01279,Khách hàng 01279,Thường xuyên,Bình Dương,2024-07-20
+CUS_01280,Khách hàng 01280,Mới,An Giang,2024-12-23
+CUS_01281,Khách hàng 01281,Mới,An Giang,2023-03-22
+CUS_01282,Khách hàng 01282,Doanh nghiệp,Cần Thơ,2023-02-07
+CUS_01283,Khách hàng 01283,Thường xuyên,Hải Phòng,2022-08-15
+CUS_01284,Khách hàng 01284,Mới,An Giang,2023-09-06
+CUS_01285,Khách hàng 01285,Mới,Hà Nội,2022-11-18
+CUS_01286,Khách hàng 01286,VIP,Bình Dương,2022-02-25
+CUS_01287,Khách hàng 01287,Doanh nghiệp,An Giang,2024-12-26
+CUS_01288,Khách hàng 01288,Mới,Hải Phòng,2023-11-19
+CUS_01289,Khách hàng 01289,Mới,Nha Trang,2024-03-25
+CUS_01290,Khách hàng 01290,Thường xuyên,TP.HCM,2022-10-16
+CUS_01291,Khách hàng 01291,VIP,Hà Nội,2023-05-20
+CUS_01292,Khách hàng 01292,Thường xuyên,An Giang,2024-07-08
+CUS_01293,Khách hàng 01293,Thường xuyên,Hải Phòng,2023-03-22
+CUS_01294,Khách hàng 01294,Mới,An Giang,2023-01-17
+CUS_01295,Khách hàng 01295,Mới,Hà Nội,2023-06-12
+CUS_01296,Khách hàng 01296,Thường xuyên,Nha Trang,2022-07-01
+CUS_01297,Khách hàng 01297,Thường xuyên,Hà Nội,2023-05-02
+CUS_01298,Khách hàng 01298,Thường xuyên,TP.HCM,2022-02-07
+CUS_01299,Khách hàng 01299,Mới,Đà Nẵng,2022-05-03
+CUS_01300,Khách hàng 01300,VIP,Hải Phòng,2023-05-12
+CUS_01301,Khách hàng 01301,Thường xuyên,Đà Nẵng,2022-05-06
+CUS_01302,Khách hàng 01302,Thường xuyên,Hà Nội,2023-01-07
+CUS_01303,Khách hàng 01303,Thường xuyên,Cần Thơ,2022-07-18
+CUS_01304,Khách hàng 01304,Mới,Hà Nội,2022-01-02
+CUS_01305,Khách hàng 01305,Mới,Đà Nẵng,2022-08-18
+CUS_01306,Khách hàng 01306,Thường xuyên,TP.HCM,2022-01-02
+CUS_01307,Khách hàng 01307,Mới,An Giang,2024-03-25
+CUS_01308,Khách hàng 01308,Doanh nghiệp,Đà Nẵng,2023-01-01
+CUS_01309,Khách hàng 01309,Mới,TP.HCM,2022-07-03
+CUS_01310,Khách hàng 01310,VIP,An Giang,2024-08-12
+CUS_01311,Khách hàng 01311,VIP,Nha Trang,2022-02-19
+CUS_01312,Khách hàng 01312,Mới,Cần Thơ,2023-05-28
+CUS_01313,Khách hàng 01313,Thường xuyên,Đà Nẵng,2024-10-16
+CUS_01314,Khách hàng 01314,VIP,Hải Phòng,2022-09-16
+CUS_01315,Khách hàng 01315,Thường xuyên,An Giang,2024-08-14
+CUS_01316,Khách hàng 01316,Doanh nghiệp,Bình Dương,2022-02-16
+CUS_01317,Khách hàng 01317,VIP,Cần Thơ,2024-06-05
+CUS_01318,Khách hàng 01318,VIP,Cần Thơ,2023-11-05
+CUS_01319,Khách hàng 01319,Mới,TP.HCM,2024-01-18
+CUS_01320,Khách hàng 01320,VIP,An Giang,2024-12-25
+CUS_01321,Khách hàng 01321,Thường xuyên,Hà Nội,2024-11-23
+CUS_01322,Khách hàng 01322,Thường xuyên,Hà Nội,2022-11-13
+CUS_01323,Khách hàng 01323,Thường xuyên,TP.HCM,2024-08-11
+CUS_01324,Khách hàng 01324,Mới,Đà Nẵng,2022-03-09
+CUS_01325,Khách hàng 01325,Mới,Hà Nội,2022-10-08
+CUS_01326,Khách hàng 01326,Mới,Bình Dương,2024-03-12
+CUS_01327,Khách hàng 01327,Thường xuyên,Đà Nẵng,2023-09-27
+CUS_01328,Khách hàng 01328,Thường xuyên,Bình Dương,2024-05-17
+CUS_01329,Khách hàng 01329,Thường xuyên,Đà Nẵng,2023-02-12
+CUS_01330,Khách hàng 01330,Mới,Hà Nội,2022-10-30
+CUS_01331,Khách hàng 01331,Mới,Bình Dương,2024-03-09
+CUS_01332,Khách hàng 01332,Thường xuyên,Hải Phòng,2024-06-29
+CUS_01333,Khách hàng 01333,VIP,Nha Trang,2022-02-08
+CUS_01334,Khách hàng 01334,Thường xuyên,Nha Trang,2023-12-13
+CUS_01335,Khách hàng 01335,Thường xuyên,TP.HCM,2024-07-12
+CUS_01336,Khách hàng 01336,Thường xuyên,Hải Phòng,2023-01-24
+CUS_01337,Khách hàng 01337,VIP,Đà Nẵng,2023-01-03
+CUS_01338,Khách hàng 01338,Mới,Đà Nẵng,2024-09-27
+CUS_01339,Khách hàng 01339,Thường xuyên,Hà Nội,2023-11-22
+CUS_01340,Khách hàng 01340,Mới,Cần Thơ,2024-08-19
+CUS_01341,Khách hàng 01341,Thường xuyên,Hải Phòng,2022-02-08
+CUS_01342,Khách hàng 01342,Mới,Nha Trang,2022-05-20
+CUS_01343,Khách hàng 01343,Thường xuyên,Cần Thơ,2023-10-08
+CUS_01344,Khách hàng 01344,VIP,Nha Trang,2023-11-28
+CUS_01345,Khách hàng 01345,Mới,TP.HCM,2022-09-12
+CUS_01346,Khách hàng 01346,VIP,Hải Phòng,2023-03-31
+CUS_01347,Khách hàng 01347,Thường xuyên,Bình Dương,2022-10-22
+CUS_01348,Khách hàng 01348,Mới,Hải Phòng,2022-12-21
+CUS_01349,Khách hàng 01349,Thường xuyên,TP.HCM,2022-12-27
+CUS_01350,Khách hàng 01350,Mới,Cần Thơ,2023-04-08
+CUS_01351,Khách hàng 01351,Mới,Đà Nẵng,2022-04-03
+CUS_01352,Khách hàng 01352,Thường xuyên,Cần Thơ,2022-07-21
+CUS_01353,Khách hàng 01353,VIP,Nha Trang,2022-06-26
+CUS_01354,Khách hàng 01354,Mới,Hải Phòng,2023-03-07
+CUS_01355,Khách hàng 01355,Thường xuyên,Đà Nẵng,2023-11-22
+CUS_01356,Khách hàng 01356,VIP,TP.HCM,2022-11-22
+CUS_01357,Khách hàng 01357,Mới,Hà Nội,2024-06-12
+CUS_01358,Khách hàng 01358,Mới,Bình Dương,2022-04-05
+CUS_01359,Khách hàng 01359,Thường xuyên,Hải Phòng,2022-05-08
+CUS_01360,Khách hàng 01360,Thường xuyên,Nha Trang,2023-01-06
+CUS_01361,Khách hàng 01361,Mới,Nha Trang,2024-05-10
+CUS_01362,Khách hàng 01362,VIP,Hải Phòng,2024-06-23
+CUS_01363,Khách hàng 01363,Mới,Cần Thơ,2022-06-17
+CUS_01364,Khách hàng 01364,VIP,Bình Dương,2023-12-09
+CUS_01365,Khách hàng 01365,Thường xuyên,Hà Nội,2024-01-22
+CUS_01366,Khách hàng 01366,Mới,Nha Trang,2024-01-19
+CUS_01367,Khách hàng 01367,Thường xuyên,Bình Dương,2023-10-23
+CUS_01368,Khách hàng 01368,Mới,Hà Nội,2022-08-29
+CUS_01369,Khách hàng 01369,Thường xuyên,Đà Nẵng,2023-11-20
+CUS_01370,Khách hàng 01370,Thường xuyên,Hải Phòng,2023-02-28
+CUS_01371,Khách hàng 01371,Mới,Bình Dương,2023-11-16
+CUS_01372,Khách hàng 01372,Mới,Đà Nẵng,2022-04-10
+CUS_01373,Khách hàng 01373,VIP,Bình Dương,2024-09-01
+CUS_01374,Khách hàng 01374,Mới,Đà Nẵng,2023-01-20
+CUS_01375,Khách hàng 01375,Thường xuyên,Hà Nội,2022-01-09
+CUS_01376,Khách hàng 01376,Thường xuyên,Cần Thơ,2022-09-29
+CUS_01377,Khách hàng 01377,Thường xuyên,TP.HCM,2024-03-19
+CUS_01378,Khách hàng 01378,Mới,An Giang,2024-08-15
+CUS_01379,Khách hàng 01379,Mới,Đà Nẵng,2023-07-02
+CUS_01380,Khách hàng 01380,Thường xuyên,Nha Trang,2024-05-05
+CUS_01381,Khách hàng 01381,VIP,Nha Trang,2024-02-05
+CUS_01382,Khách hàng 01382,Thường xuyên,Bình Dương,2022-03-16
+CUS_01383,Khách hàng 01383,Thường xuyên,Đà Nẵng,2022-12-28
+CUS_01384,Khách hàng 01384,Doanh nghiệp,Hà Nội,2023-01-06
+CUS_01385,Khách hàng 01385,Mới,Hải Phòng,2022-07-11
+CUS_01386,Khách hàng 01386,Thường xuyên,Đà Nẵng,2024-09-09
+CUS_01387,Khách hàng 01387,Mới,TP.HCM,2023-02-10
+CUS_01388,Khách hàng 01388,Thường xuyên,Nha Trang,2024-09-06
+CUS_01389,Khách hàng 01389,Doanh nghiệp,Nha Trang,2022-07-29
+CUS_01390,Khách hàng 01390,Mới,Đà Nẵng,2024-06-26
+CUS_01391,Khách hàng 01391,Thường xuyên,TP.HCM,2023-11-12
+CUS_01392,Khách hàng 01392,Mới,Đà Nẵng,2022-05-28
+CUS_01393,Khách hàng 01393,Mới,TP.HCM,2023-02-14
+CUS_01394,Khách hàng 01394,Thường xuyên,Hải Phòng,2022-05-03
+CUS_01395,Khách hàng 01395,Doanh nghiệp,Nha Trang,2022-09-06
+CUS_01396,Khách hàng 01396,Thường xuyên,Hải Phòng,2023-01-19
+CUS_01397,Khách hàng 01397,Mới,Nha Trang,2022-02-07
+CUS_01398,Khách hàng 01398,VIP,An Giang,2023-09-03
+CUS_01399,Khách hàng 01399,VIP,Bình Dương,2024-12-08
+CUS_01400,Khách hàng 01400,Mới,Đà Nẵng,2023-02-20
+CUS_01401,Khách hàng 01401,VIP,Nha Trang,2022-03-20
+CUS_01402,Khách hàng 01402,Mới,Hà Nội,2022-02-24
+CUS_01403,Khách hàng 01403,Thường xuyên,An Giang,2022-05-13
+CUS_01404,Khách hàng 01404,Mới,Hải Phòng,2022-01-20
+CUS_01405,Khách hàng 01405,Mới,Cần Thơ,2022-09-09
+CUS_01406,Khách hàng 01406,Mới,Cần Thơ,2022-01-16
+CUS_01407,Khách hàng 01407,Mới,Nha Trang,2024-11-22
+CUS_01408,Khách hàng 01408,Thường xuyên,Hải Phòng,2024-03-14
+CUS_01409,Khách hàng 01409,Mới,Hải Phòng,2023-04-06
+CUS_01410,Khách hàng 01410,Mới,Hải Phòng,2022-07-13
+CUS_01411,Khách hàng 01411,Thường xuyên,Nha Trang,2022-06-14
+CUS_01412,Khách hàng 01412,Thường xuyên,Nha Trang,2023-07-14
+CUS_01413,Khách hàng 01413,Thường xuyên,An Giang,2024-10-07
+CUS_01414,Khách hàng 01414,Doanh nghiệp,An Giang,2022-12-07
+CUS_01415,Khách hàng 01415,Thường xuyên,Cần Thơ,2024-03-15
+CUS_01416,Khách hàng 01416,VIP,Bình Dương,2023-01-14
+CUS_01417,Khách hàng 01417,Thường xuyên,Đà Nẵng,2023-05-09
+CUS_01418,Khách hàng 01418,VIP,Hà Nội,2024-09-25
+CUS_01419,Khách hàng 01419,Mới,Hải Phòng,2024-07-18
+CUS_01420,Khách hàng 01420,Thường xuyên,Bình Dương,2023-09-19
+CUS_01421,Khách hàng 01421,Mới,Bình Dương,2023-11-29
+CUS_01422,Khách hàng 01422,Mới,Hà Nội,2024-09-16
+CUS_01423,Khách hàng 01423,Thường xuyên,Nha Trang,2024-01-23
+CUS_01424,Khách hàng 01424,VIP,Cần Thơ,2023-01-11
+CUS_01425,Khách hàng 01425,Mới,An Giang,2023-10-22
+CUS_01426,Khách hàng 01426,Thường xuyên,An Giang,2023-03-02
+CUS_01427,Khách hàng 01427,Doanh nghiệp,TP.HCM,2022-03-12
+CUS_01428,Khách hàng 01428,VIP,Hải Phòng,2024-11-01
+CUS_01429,Khách hàng 01429,Thường xuyên,Cần Thơ,2022-08-20
+CUS_01430,Khách hàng 01430,Doanh nghiệp,TP.HCM,2023-07-06
+CUS_01431,Khách hàng 01431,Mới,Hà Nội,2023-06-24
+CUS_01432,Khách hàng 01432,VIP,TP.HCM,2022-03-11
+CUS_01433,Khách hàng 01433,Doanh nghiệp,TP.HCM,2022-11-22
+CUS_01434,Khách hàng 01434,Thường xuyên,Đà Nẵng,2023-11-14
+CUS_01435,Khách hàng 01435,Thường xuyên,Hà Nội,2023-07-17
+CUS_01436,Khách hàng 01436,Mới,TP.HCM,2023-05-19
+CUS_01437,Khách hàng 01437,Thường xuyên,Nha Trang,2022-07-09
+CUS_01438,Khách hàng 01438,Thường xuyên,An Giang,2023-10-12
+CUS_01439,Khách hàng 01439,Thường xuyên,Nha Trang,2022-03-07
+CUS_01440,Khách hàng 01440,Thường xuyên,Cần Thơ,2024-05-13
+CUS_01441,Khách hàng 01441,Mới,Nha Trang,2024-12-02
+CUS_01442,Khách hàng 01442,Mới,Cần Thơ,2023-07-31
+CUS_01443,Khách hàng 01443,Mới,Đà Nẵng,2023-09-20
+CUS_01444,Khách hàng 01444,Thường xuyên,TP.HCM,2022-10-03
+CUS_01445,Khách hàng 01445,Mới,Bình Dương,2023-09-23
+CUS_01446,Khách hàng 01446,VIP,Đà Nẵng,2024-12-12
+CUS_01447,Khách hàng 01447,Mới,Hải Phòng,2022-01-06
+CUS_01448,Khách hàng 01448,Mới,An Giang,2024-08-22
+CUS_01449,Khách hàng 01449,Thường xuyên,Hải Phòng,2024-09-14
+CUS_01450,Khách hàng 01450,Mới,Nha Trang,2023-04-09
+CUS_01451,Khách hàng 01451,Mới,Đà Nẵng,2023-12-13
+CUS_01452,Khách hàng 01452,Mới,Bình Dương,2022-01-01
+CUS_01453,Khách hàng 01453,Doanh nghiệp,Hà Nội,2024-06-15
+CUS_01454,Khách hàng 01454,Mới,Nha Trang,2024-02-28
+CUS_01455,Khách hàng 01455,VIP,Bình Dương,2023-12-25
+CUS_01456,Khách hàng 01456,VIP,Bình Dương,2022-03-21
+CUS_01457,Khách hàng 01457,Mới,An Giang,2022-03-15
+CUS_01458,Khách hàng 01458,Thường xuyên,Hà Nội,2024-12-03
+CUS_01459,Khách hàng 01459,Mới,An Giang,2023-02-18
+CUS_01460,Khách hàng 01460,Thường xuyên,Bình Dương,2022-01-20
+CUS_01461,Khách hàng 01461,VIP,An Giang,2024-05-27
+CUS_01462,Khách hàng 01462,Doanh nghiệp,An Giang,2022-04-01
+CUS_01463,Khách hàng 01463,Mới,Nha Trang,2024-03-08
+CUS_01464,Khách hàng 01464,Mới,An Giang,2022-10-11
+CUS_01465,Khách hàng 01465,Thường xuyên,An Giang,2024-11-12
+CUS_01466,Khách hàng 01466,Doanh nghiệp,Hà Nội,2024-09-01
+CUS_01467,Khách hàng 01467,VIP,Hải Phòng,2022-07-16
+CUS_01468,Khách hàng 01468,Mới,Cần Thơ,2024-05-20
+CUS_01469,Khách hàng 01469,VIP,Hà Nội,2024-09-04
+CUS_01470,Khách hàng 01470,Doanh nghiệp,TP.HCM,2023-03-21
+CUS_01471,Khách hàng 01471,Thường xuyên,Hải Phòng,2023-08-29
+CUS_01472,Khách hàng 01472,Mới,Hải Phòng,2024-10-27
+CUS_01473,Khách hàng 01473,Mới,Nha Trang,2023-01-26
+CUS_01474,Khách hàng 01474,Mới,An Giang,2023-03-16
+CUS_01475,Khách hàng 01475,Thường xuyên,Hà Nội,2023-11-15
+CUS_01476,Khách hàng 01476,Mới,TP.HCM,2023-01-06
+CUS_01477,Khách hàng 01477,Thường xuyên,An Giang,2024-03-10
+CUS_01478,Khách hàng 01478,Mới,Hà Nội,2022-01-03
+CUS_01479,Khách hàng 01479,Mới,TP.HCM,2024-10-15
+CUS_01480,Khách hàng 01480,Mới,An Giang,2023-11-18
+CUS_01481,Khách hàng 01481,Thường xuyên,An Giang,2022-05-17
+CUS_01482,Khách hàng 01482,Mới,Đà Nẵng,2022-08-30
+CUS_01483,Khách hàng 01483,Doanh nghiệp,Bình Dương,2024-01-05
+CUS_01484,Khách hàng 01484,Doanh nghiệp,Đà Nẵng,2022-02-08
+CUS_01485,Khách hàng 01485,Thường xuyên,TP.HCM,2024-10-16
+CUS_01486,Khách hàng 01486,Mới,Đà Nẵng,2024-08-12
+CUS_01487,Khách hàng 01487,Thường xuyên,An Giang,2023-12-09
+CUS_01488,Khách hàng 01488,VIP,Hà Nội,2022-09-15
+CUS_01489,Khách hàng 01489,VIP,TP.HCM,2024-08-06
+CUS_01490,Khách hàng 01490,Thường xuyên,Nha Trang,2022-11-14
+CUS_01491,Khách hàng 01491,Thường xuyên,Nha Trang,2023-12-31
+CUS_01492,Khách hàng 01492,VIP,Cần Thơ,2024-10-21
+CUS_01493,Khách hàng 01493,Mới,Bình Dương,2022-04-06
+CUS_01494,Khách hàng 01494,Doanh nghiệp,Bình Dương,2022-03-10
+CUS_01495,Khách hàng 01495,VIP,Nha Trang,2024-07-09
+CUS_01496,Khách hàng 01496,Thường xuyên,Nha Trang,2024-07-05
+CUS_01497,Khách hàng 01497,Mới,Đà Nẵng,2023-12-24
+CUS_01498,Khách hàng 01498,Doanh nghiệp,Nha Trang,2024-12-26
+CUS_01499,Khách hàng 01499,Mới,Hà Nội,2022-06-25
+CUS_01500,Khách hàng 01500,Doanh nghiệp,An Giang,2024-06-27
+CUS_01501,Khách hàng 01501,Mới,Cần Thơ,2024-02-26
+CUS_01502,Khách hàng 01502,Mới,Nha Trang,2023-06-15
+CUS_01503,Khách hàng 01503,Thường xuyên,An Giang,2023-09-27
+CUS_01504,Khách hàng 01504,Thường xuyên,An Giang,2024-03-04
+CUS_01505,Khách hàng 01505,Thường xuyên,Bình Dương,2022-08-24
+CUS_01506,Khách hàng 01506,Thường xuyên,Bình Dương,2024-08-14
+CUS_01507,Khách hàng 01507,Thường xuyên,Hải Phòng,2022-10-25
+CUS_01508,Khách hàng 01508,Thường xuyên,TP.HCM,2023-07-28
+CUS_01509,Khách hàng 01509,Mới,Hà Nội,2024-01-13
+CUS_01510,Khách hàng 01510,Mới,Hải Phòng,2024-04-12
+CUS_01511,Khách hàng 01511,Mới,Hà Nội,2023-06-17
+CUS_01512,Khách hàng 01512,Thường xuyên,Nha Trang,2022-10-06
+CUS_01513,Khách hàng 01513,Mới,An Giang,2022-04-14
+CUS_01514,Khách hàng 01514,Mới,An Giang,2024-01-15
+CUS_01515,Khách hàng 01515,Thường xuyên,Cần Thơ,2022-05-05
+CUS_01516,Khách hàng 01516,Mới,Nha Trang,2023-06-18
+CUS_01517,Khách hàng 01517,VIP,Hà Nội,2022-09-25
+CUS_01518,Khách hàng 01518,Thường xuyên,Bình Dương,2022-10-21
+CUS_01519,Khách hàng 01519,Thường xuyên,Đà Nẵng,2022-12-31
+CUS_01520,Khách hàng 01520,Mới,Hà Nội,2023-01-08
+CUS_01521,Khách hàng 01521,Thường xuyên,Nha Trang,2022-08-21
+CUS_01522,Khách hàng 01522,Doanh nghiệp,An Giang,2024-04-07
+CUS_01523,Khách hàng 01523,Thường xuyên,Cần Thơ,2024-03-30
+CUS_01524,Khách hàng 01524,Thường xuyên,Hà Nội,2023-04-08
+CUS_01525,Khách hàng 01525,Thường xuyên,Bình Dương,2022-08-03
+CUS_01526,Khách hàng 01526,Mới,Hà Nội,2024-09-07
+CUS_01527,Khách hàng 01527,VIP,Đà Nẵng,2022-10-28
+CUS_01528,Khách hàng 01528,Doanh nghiệp,Hải Phòng,2023-07-17
+CUS_01529,Khách hàng 01529,Thường xuyên,Hà Nội,2023-09-18
+CUS_01530,Khách hàng 01530,VIP,Hải Phòng,2024-12-29
+CUS_01531,Khách hàng 01531,Mới,Đà Nẵng,2022-09-15
+CUS_01532,Khách hàng 01532,Doanh nghiệp,An Giang,2024-02-08
+CUS_01533,Khách hàng 01533,Mới,Hà Nội,2024-08-15
+CUS_01534,Khách hàng 01534,Mới,TP.HCM,2024-12-13
+CUS_01535,Khách hàng 01535,Thường xuyên,Đà Nẵng,2022-09-19
+CUS_01536,Khách hàng 01536,Doanh nghiệp,Nha Trang,2022-11-06
+CUS_01537,Khách hàng 01537,Thường xuyên,An Giang,2024-01-04
+CUS_01538,Khách hàng 01538,Thường xuyên,TP.HCM,2022-07-06
+CUS_01539,Khách hàng 01539,Thường xuyên,An Giang,2023-03-17
+CUS_01540,Khách hàng 01540,Mới,Hải Phòng,2024-02-18
+CUS_01541,Khách hàng 01541,Thường xuyên,An Giang,2024-05-27
+CUS_01542,Khách hàng 01542,Thường xuyên,Nha Trang,2024-01-10
+CUS_01543,Khách hàng 01543,Mới,Cần Thơ,2024-05-29
+CUS_01544,Khách hàng 01544,Thường xuyên,Bình Dương,2024-02-06
+CUS_01545,Khách hàng 01545,Thường xuyên,An Giang,2023-03-07
+CUS_01546,Khách hàng 01546,Mới,Cần Thơ,2022-08-03
+CUS_01547,Khách hàng 01547,Mới,Cần Thơ,2023-09-12
+CUS_01548,Khách hàng 01548,Doanh nghiệp,Hà Nội,2022-06-28
+CUS_01549,Khách hàng 01549,Thường xuyên,Nha Trang,2024-04-01
+CUS_01550,Khách hàng 01550,Mới,Hà Nội,2024-08-04
+CUS_01551,Khách hàng 01551,Thường xuyên,Hải Phòng,2022-12-28
+CUS_01552,Khách hàng 01552,Mới,Cần Thơ,2023-06-16
+CUS_01553,Khách hàng 01553,Thường xuyên,Cần Thơ,2023-05-23
+CUS_01554,Khách hàng 01554,Mới,Đà Nẵng,2023-05-28
+CUS_01555,Khách hàng 01555,Thường xuyên,Đà Nẵng,2023-03-18
+CUS_01556,Khách hàng 01556,VIP,Bình Dương,2023-07-11
+CUS_01557,Khách hàng 01557,Thường xuyên,Hải Phòng,2024-06-15
+CUS_01558,Khách hàng 01558,Thường xuyên,Đà Nẵng,2022-09-02
+CUS_01559,Khách hàng 01559,Thường xuyên,Đà Nẵng,2022-11-25
+CUS_01560,Khách hàng 01560,Mới,Bình Dương,2024-09-23
+CUS_01561,Khách hàng 01561,Mới,Đà Nẵng,2023-12-28
+CUS_01562,Khách hàng 01562,Mới,Cần Thơ,2022-02-23
+CUS_01563,Khách hàng 01563,Mới,Đà Nẵng,2022-09-08
+CUS_01564,Khách hàng 01564,Doanh nghiệp,Cần Thơ,2024-03-10
+CUS_01565,Khách hàng 01565,Mới,Bình Dương,2024-02-13
+CUS_01566,Khách hàng 01566,VIP,Đà Nẵng,2022-05-15
+CUS_01567,Khách hàng 01567,Thường xuyên,An Giang,2025-01-03
+CUS_01568,Khách hàng 01568,VIP,Đà Nẵng,2022-11-25
+CUS_01569,Khách hàng 01569,Thường xuyên,Hà Nội,2023-08-17
+CUS_01570,Khách hàng 01570,VIP,Bình Dương,2024-05-25
+CUS_01571,Khách hàng 01571,Thường xuyên,TP.HCM,2022-03-12
+CUS_01572,Khách hàng 01572,Mới,Nha Trang,2023-02-06
+CUS_01573,Khách hàng 01573,Thường xuyên,Đà Nẵng,2023-11-13
+CUS_01574,Khách hàng 01574,Thường xuyên,Bình Dương,2023-09-03
+CUS_01575,Khách hàng 01575,Mới,Đà Nẵng,2024-03-13
+CUS_01576,Khách hàng 01576,Thường xuyên,Bình Dương,2022-04-03
+CUS_01577,Khách hàng 01577,Mới,Nha Trang,2023-01-13
+CUS_01578,Khách hàng 01578,Thường xuyên,Hà Nội,2024-07-02
+CUS_01579,Khách hàng 01579,Mới,Cần Thơ,2022-07-10
+CUS_01580,Khách hàng 01580,Mới,Cần Thơ,2023-10-05
+CUS_01581,Khách hàng 01581,Mới,Hải Phòng,2024-05-20
+CUS_01582,Khách hàng 01582,Thường xuyên,Đà Nẵng,2023-05-13
+CUS_01583,Khách hàng 01583,Mới,Hà Nội,2022-08-14
+CUS_01584,Khách hàng 01584,Mới,Nha Trang,2024-12-19
+CUS_01585,Khách hàng 01585,Mới,An Giang,2022-01-10
+CUS_01586,Khách hàng 01586,Mới,Bình Dương,2023-04-10
+CUS_01587,Khách hàng 01587,Thường xuyên,Bình Dương,2024-09-15
+CUS_01588,Khách hàng 01588,Doanh nghiệp,TP.HCM,2024-07-30
+CUS_01589,Khách hàng 01589,Thường xuyên,An Giang,2024-07-18
+CUS_01590,Khách hàng 01590,Mới,Cần Thơ,2022-06-05
+CUS_01591,Khách hàng 01591,Mới,TP.HCM,2022-08-11
+CUS_01592,Khách hàng 01592,Thường xuyên,Đà Nẵng,2024-08-20
+CUS_01593,Khách hàng 01593,Thường xuyên,Bình Dương,2024-02-20
+CUS_01594,Khách hàng 01594,Thường xuyên,Nha Trang,2024-03-16
+CUS_01595,Khách hàng 01595,Thường xuyên,Hà Nội,2023-03-05
+CUS_01596,Khách hàng 01596,Mới,Đà Nẵng,2024-11-24
+CUS_01597,Khách hàng 01597,Thường xuyên,Bình Dương,2023-04-25
+CUS_01598,Khách hàng 01598,Thường xuyên,Nha Trang,2024-05-31
+CUS_01599,Khách hàng 01599,Thường xuyên,Cần Thơ,2024-07-25
+CUS_01600,Khách hàng 01600,VIP,Hà Nội,2023-05-24
+CUS_01601,Khách hàng 01601,Mới,Đà Nẵng,2022-01-17
+CUS_01602,Khách hàng 01602,Mới,Hà Nội,2024-11-22
+CUS_01603,Khách hàng 01603,Thường xuyên,Hải Phòng,2024-01-12
+CUS_01604,Khách hàng 01604,Mới,Hải Phòng,2023-04-11
+CUS_01605,Khách hàng 01605,Mới,An Giang,2023-06-06
+CUS_01606,Khách hàng 01606,Doanh nghiệp,Hải Phòng,2024-08-20
+CUS_01607,Khách hàng 01607,Thường xuyên,TP.HCM,2024-12-23
+CUS_01608,Khách hàng 01608,Mới,Bình Dương,2024-11-13
+CUS_01609,Khách hàng 01609,Mới,Đà Nẵng,2022-06-25
+CUS_01610,Khách hàng 01610,Mới,Đà Nẵng,2023-08-14
+CUS_01611,Khách hàng 01611,Mới,Đà Nẵng,2023-10-25
+CUS_01612,Khách hàng 01612,Thường xuyên,Hải Phòng,2022-02-05
+CUS_01613,Khách hàng 01613,Doanh nghiệp,Đà Nẵng,2024-05-03
+CUS_01614,Khách hàng 01614,Doanh nghiệp,Hà Nội,2023-12-27
+CUS_01615,Khách hàng 01615,Thường xuyên,TP.HCM,2024-09-02
+CUS_01616,Khách hàng 01616,Thường xuyên,An Giang,2024-02-10
+CUS_01617,Khách hàng 01617,Thường xuyên,TP.HCM,2022-12-21
+CUS_01618,Khách hàng 01618,Mới,TP.HCM,2022-11-05
+CUS_01619,Khách hàng 01619,Thường xuyên,Đà Nẵng,2022-06-13
+CUS_01620,Khách hàng 01620,Doanh nghiệp,Bình Dương,2023-08-25
+CUS_01621,Khách hàng 01621,Mới,Bình Dương,2023-12-12
+CUS_01622,Khách hàng 01622,Thường xuyên,Cần Thơ,2023-05-15
+CUS_01623,Khách hàng 01623,Mới,TP.HCM,2022-10-14
+CUS_01624,Khách hàng 01624,Thường xuyên,Cần Thơ,2023-09-29
+CUS_01625,Khách hàng 01625,Mới,Hải Phòng,2023-07-08
+CUS_01626,Khách hàng 01626,Thường xuyên,Nha Trang,2024-01-23
+CUS_01627,Khách hàng 01627,Thường xuyên,Nha Trang,2022-10-29
+CUS_01628,Khách hàng 01628,Doanh nghiệp,Hà Nội,2024-12-06
+CUS_01629,Khách hàng 01629,Mới,Bình Dương,2024-04-04
+CUS_01630,Khách hàng 01630,Mới,Hà Nội,2022-06-15
+CUS_01631,Khách hàng 01631,Mới,Cần Thơ,2023-04-16
+CUS_01632,Khách hàng 01632,Doanh nghiệp,Cần Thơ,2024-04-26
+CUS_01633,Khách hàng 01633,VIP,Đà Nẵng,2023-12-22
+CUS_01634,Khách hàng 01634,Mới,Nha Trang,2024-06-17
+CUS_01635,Khách hàng 01635,Thường xuyên,Nha Trang,2023-07-02
+CUS_01636,Khách hàng 01636,Doanh nghiệp,Hải Phòng,2024-10-06
+CUS_01637,Khách hàng 01637,Mới,Hà Nội,2022-11-09
+CUS_01638,Khách hàng 01638,VIP,Hà Nội,2022-07-10
+CUS_01639,Khách hàng 01639,VIP,Nha Trang,2022-04-27
+CUS_01640,Khách hàng 01640,Thường xuyên,TP.HCM,2023-02-18
+CUS_01641,Khách hàng 01641,Mới,Hải Phòng,2022-06-26
+CUS_01642,Khách hàng 01642,Mới,Nha Trang,2022-07-19
+CUS_01643,Khách hàng 01643,Thường xuyên,An Giang,2022-10-26
+CUS_01644,Khách hàng 01644,Thường xuyên,Nha Trang,2024-07-24
+CUS_01645,Khách hàng 01645,Thường xuyên,Cần Thơ,2023-04-25
+CUS_01646,Khách hàng 01646,Mới,TP.HCM,2024-03-15
+CUS_01647,Khách hàng 01647,VIP,An Giang,2024-07-17
+CUS_01648,Khách hàng 01648,Thường xuyên,TP.HCM,2023-01-24
+CUS_01649,Khách hàng 01649,Thường xuyên,Bình Dương,2022-03-01
+CUS_01650,Khách hàng 01650,Thường xuyên,Nha Trang,2024-03-13
+CUS_01651,Khách hàng 01651,Thường xuyên,Cần Thơ,2024-02-19
+CUS_01652,Khách hàng 01652,Thường xuyên,TP.HCM,2024-10-13
+CUS_01653,Khách hàng 01653,Thường xuyên,Cần Thơ,2023-05-27
+CUS_01654,Khách hàng 01654,Mới,Cần Thơ,2023-06-21
+CUS_01655,Khách hàng 01655,Mới,Hải Phòng,2022-12-17
+CUS_01656,Khách hàng 01656,Mới,Bình Dương,2022-01-22
+CUS_01657,Khách hàng 01657,Thường xuyên,Bình Dương,2022-08-11
+CUS_01658,Khách hàng 01658,Mới,Hà Nội,2022-08-19
+CUS_01659,Khách hàng 01659,Thường xuyên,Hải Phòng,2024-10-22
+CUS_01660,Khách hàng 01660,Mới,Nha Trang,2022-08-31
+CUS_01661,Khách hàng 01661,Mới,Nha Trang,2022-04-11
+CUS_01662,Khách hàng 01662,Thường xuyên,Cần Thơ,2022-05-11
+CUS_01663,Khách hàng 01663,Mới,Hải Phòng,2024-06-18
+CUS_01664,Khách hàng 01664,Thường xuyên,Nha Trang,2024-03-05
+CUS_01665,Khách hàng 01665,Mới,TP.HCM,2023-10-27
+CUS_01666,Khách hàng 01666,Thường xuyên,Nha Trang,2022-07-29
+CUS_01667,Khách hàng 01667,Mới,Cần Thơ,2023-12-15
+CUS_01668,Khách hàng 01668,Doanh nghiệp,Bình Dương,2023-05-28
+CUS_01669,Khách hàng 01669,Doanh nghiệp,Bình Dương,2023-11-07
+CUS_01670,Khách hàng 01670,Thường xuyên,Nha Trang,2024-10-28
+CUS_01671,Khách hàng 01671,Thường xuyên,An Giang,2024-04-01
+CUS_01672,Khách hàng 01672,VIP,An Giang,2024-03-29
+CUS_01673,Khách hàng 01673,VIP,Bình Dương,2022-07-24
+CUS_01674,Khách hàng 01674,Doanh nghiệp,Hải Phòng,2022-04-03
+CUS_01675,Khách hàng 01675,Thường xuyên,Hà Nội,2022-06-02
+CUS_01676,Khách hàng 01676,Doanh nghiệp,Hải Phòng,2024-10-11
+CUS_01677,Khách hàng 01677,Thường xuyên,An Giang,2024-12-27
+CUS_01678,Khách hàng 01678,Thường xuyên,Hải Phòng,2022-06-26
+CUS_01679,Khách hàng 01679,Thường xuyên,Đà Nẵng,2024-08-23
+CUS_01680,Khách hàng 01680,Thường xuyên,Nha Trang,2023-11-22
+CUS_01681,Khách hàng 01681,Mới,Đà Nẵng,2024-01-07
+CUS_01682,Khách hàng 01682,Mới,Hải Phòng,2024-02-23
+CUS_01683,Khách hàng 01683,Thường xuyên,Hải Phòng,2023-07-21
+CUS_01684,Khách hàng 01684,Mới,Cần Thơ,2024-06-16
+CUS_01685,Khách hàng 01685,Mới,Cần Thơ,2022-04-28
+CUS_01686,Khách hàng 01686,Thường xuyên,Đà Nẵng,2022-05-26
+CUS_01687,Khách hàng 01687,Thường xuyên,An Giang,2022-08-06
+CUS_01688,Khách hàng 01688,Mới,Hà Nội,2022-05-09
+CUS_01689,Khách hàng 01689,Thường xuyên,An Giang,2023-12-01
+CUS_01690,Khách hàng 01690,Thường xuyên,Hải Phòng,2024-10-18
+CUS_01691,Khách hàng 01691,VIP,TP.HCM,2022-08-22
+CUS_01692,Khách hàng 01692,Doanh nghiệp,TP.HCM,2022-06-18
+CUS_01693,Khách hàng 01693,VIP,Bình Dương,2022-05-20
+CUS_01694,Khách hàng 01694,Thường xuyên,Hải Phòng,2024-07-04
+CUS_01695,Khách hàng 01695,Mới,Bình Dương,2023-07-06
+CUS_01696,Khách hàng 01696,Mới,Cần Thơ,2024-12-09
+CUS_01697,Khách hàng 01697,Thường xuyên,Nha Trang,2022-03-04
+CUS_01698,Khách hàng 01698,Thường xuyên,Đà Nẵng,2024-11-08
+CUS_01699,Khách hàng 01699,Mới,An Giang,2023-12-17
+CUS_01700,Khách hàng 01700,Thường xuyên,An Giang,2024-03-17
+CUS_01701,Khách hàng 01701,Mới,Cần Thơ,2024-11-08
+CUS_01702,Khách hàng 01702,VIP,Đà Nẵng,2024-02-19
+CUS_01703,Khách hàng 01703,Mới,Hà Nội,2022-03-27
+CUS_01704,Khách hàng 01704,VIP,An Giang,2022-11-25
+CUS_01705,Khách hàng 01705,Mới,Cần Thơ,2022-05-01
+CUS_01706,Khách hàng 01706,Mới,TP.HCM,2022-07-15
+CUS_01707,Khách hàng 01707,Mới,An Giang,2024-10-17
+CUS_01708,Khách hàng 01708,Mới,Đà Nẵng,2022-05-04
+CUS_01709,Khách hàng 01709,Mới,Nha Trang,2023-04-05
+CUS_01710,Khách hàng 01710,Mới,Hà Nội,2023-12-25
+CUS_01711,Khách hàng 01711,Mới,Đà Nẵng,2023-04-19
+CUS_01712,Khách hàng 01712,Thường xuyên,An Giang,2024-07-18
+CUS_01713,Khách hàng 01713,Thường xuyên,Bình Dương,2022-05-20
+CUS_01714,Khách hàng 01714,Thường xuyên,Bình Dương,2022-07-04
+CUS_01715,Khách hàng 01715,Mới,Bình Dương,2024-12-05
+CUS_01716,Khách hàng 01716,Mới,Nha Trang,2023-07-10
+CUS_01717,Khách hàng 01717,VIP,Hà Nội,2023-02-18
+CUS_01718,Khách hàng 01718,Thường xuyên,Nha Trang,2022-09-20
+CUS_01719,Khách hàng 01719,Mới,TP.HCM,2022-09-20
+CUS_01720,Khách hàng 01720,Mới,Bình Dương,2024-03-31
+CUS_01721,Khách hàng 01721,Mới,Hải Phòng,2023-03-07
+CUS_01722,Khách hàng 01722,Thường xuyên,Đà Nẵng,2023-08-25
+CUS_01723,Khách hàng 01723,Thường xuyên,Bình Dương,2022-09-04
+CUS_01724,Khách hàng 01724,Thường xuyên,Hải Phòng,2022-08-08
+CUS_01725,Khách hàng 01725,Mới,Hải Phòng,2024-05-07
+CUS_01726,Khách hàng 01726,Mới,Hải Phòng,2022-10-15
+CUS_01727,Khách hàng 01727,Mới,Cần Thơ,2022-12-01
+CUS_01728,Khách hàng 01728,Thường xuyên,Nha Trang,2023-12-12
+CUS_01729,Khách hàng 01729,Mới,Hà Nội,2023-06-19
+CUS_01730,Khách hàng 01730,VIP,Cần Thơ,2023-06-20
+CUS_01731,Khách hàng 01731,Thường xuyên,Cần Thơ,2024-10-05
+CUS_01732,Khách hàng 01732,Mới,An Giang,2022-08-21
+CUS_01733,Khách hàng 01733,Thường xuyên,Nha Trang,2022-10-20
+CUS_01734,Khách hàng 01734,Mới,Nha Trang,2023-01-26
+CUS_01735,Khách hàng 01735,Mới,Hải Phòng,2023-08-31
+CUS_01736,Khách hàng 01736,Thường xuyên,TP.HCM,2023-11-26
+CUS_01737,Khách hàng 01737,Mới,Đà Nẵng,2022-02-03
+CUS_01738,Khách hàng 01738,Thường xuyên,Bình Dương,2024-04-27
+CUS_01739,Khách hàng 01739,Thường xuyên,Đà Nẵng,2022-09-03
+CUS_01740,Khách hàng 01740,Thường xuyên,TP.HCM,2022-03-08
+CUS_01741,Khách hàng 01741,Mới,Cần Thơ,2024-01-19
+CUS_01742,Khách hàng 01742,Doanh nghiệp,Hải Phòng,2022-07-09
+CUS_01743,Khách hàng 01743,Thường xuyên,TP.HCM,2023-03-02
+CUS_01744,Khách hàng 01744,Thường xuyên,Cần Thơ,2024-08-05
+CUS_01745,Khách hàng 01745,Mới,Hải Phòng,2023-01-26
+CUS_01746,Khách hàng 01746,Mới,Đà Nẵng,2023-11-29
+CUS_01747,Khách hàng 01747,Mới,Hải Phòng,2024-08-15
+CUS_01748,Khách hàng 01748,Thường xuyên,An Giang,2024-08-12
+CUS_01749,Khách hàng 01749,Mới,Hải Phòng,2024-02-25
+CUS_01750,Khách hàng 01750,Mới,Hà Nội,2022-10-30
+CUS_01751,Khách hàng 01751,Doanh nghiệp,An Giang,2024-11-04
+CUS_01752,Khách hàng 01752,Thường xuyên,Cần Thơ,2024-07-09
+CUS_01753,Khách hàng 01753,Thường xuyên,Hà Nội,2022-12-30
+CUS_01754,Khách hàng 01754,Mới,Hải Phòng,2023-08-02
+CUS_01755,Khách hàng 01755,Mới,Đà Nẵng,2024-01-22
+CUS_01756,Khách hàng 01756,Thường xuyên,TP.HCM,2022-01-08
+CUS_01757,Khách hàng 01757,Mới,An Giang,2022-03-01
+CUS_01758,Khách hàng 01758,Thường xuyên,Cần Thơ,2022-11-22
+CUS_01759,Khách hàng 01759,Thường xuyên,Cần Thơ,2023-06-05
+CUS_01760,Khách hàng 01760,Thường xuyên,Hải Phòng,2022-10-02
+CUS_01761,Khách hàng 01761,Thường xuyên,An Giang,2022-06-22
+CUS_01762,Khách hàng 01762,Doanh nghiệp,TP.HCM,2022-01-17
+CUS_01763,Khách hàng 01763,Thường xuyên,Cần Thơ,2024-04-25
+CUS_01764,Khách hàng 01764,Thường xuyên,Bình Dương,2024-03-19
+CUS_01765,Khách hàng 01765,Mới,An Giang,2024-05-20
+CUS_01766,Khách hàng 01766,Mới,Bình Dương,2024-12-27
+CUS_01767,Khách hàng 01767,VIP,Hải Phòng,2024-07-28
+CUS_01768,Khách hàng 01768,VIP,Bình Dương,2024-12-22
+CUS_01769,Khách hàng 01769,Doanh nghiệp,Hải Phòng,2022-04-28
+CUS_01770,Khách hàng 01770,Thường xuyên,An Giang,2022-03-02
+CUS_01771,Khách hàng 01771,Mới,Nha Trang,2024-02-18
+CUS_01772,Khách hàng 01772,Thường xuyên,Bình Dương,2023-07-20
+CUS_01773,Khách hàng 01773,VIP,Đà Nẵng,2023-08-22
+CUS_01774,Khách hàng 01774,VIP,An Giang,2023-08-16
+CUS_01775,Khách hàng 01775,Thường xuyên,Bình Dương,2022-12-22
+CUS_01776,Khách hàng 01776,Thường xuyên,Cần Thơ,2022-06-29
+CUS_01777,Khách hàng 01777,Mới,Hà Nội,2024-04-18
+CUS_01778,Khách hàng 01778,Thường xuyên,An Giang,2023-05-23
+CUS_01779,Khách hàng 01779,Thường xuyên,An Giang,2022-05-30
+CUS_01780,Khách hàng 01780,Mới,An Giang,2024-03-15
+CUS_01781,Khách hàng 01781,Mới,TP.HCM,2024-12-06
+CUS_01782,Khách hàng 01782,Thường xuyên,An Giang,2024-06-10
+CUS_01783,Khách hàng 01783,Doanh nghiệp,Hải Phòng,2022-07-22
+CUS_01784,Khách hàng 01784,Mới,Hà Nội,2022-08-22
+CUS_01785,Khách hàng 01785,Mới,Hải Phòng,2022-12-17
+CUS_01786,Khách hàng 01786,Doanh nghiệp,Nha Trang,2024-02-15
+CUS_01787,Khách hàng 01787,Thường xuyên,Hà Nội,2023-07-24
+CUS_01788,Khách hàng 01788,Thường xuyên,Nha Trang,2022-12-16
+CUS_01789,Khách hàng 01789,Mới,An Giang,2023-02-11
+CUS_01790,Khách hàng 01790,Mới,Hà Nội,2024-06-03
+CUS_01791,Khách hàng 01791,VIP,An Giang,2023-01-17
+CUS_01792,Khách hàng 01792,Doanh nghiệp,An Giang,2024-02-16
+CUS_01793,Khách hàng 01793,Mới,Hải Phòng,2024-11-24
+CUS_01794,Khách hàng 01794,Thường xuyên,Cần Thơ,2023-09-27
+CUS_01795,Khách hàng 01795,Thường xuyên,Cần Thơ,2024-10-08
+CUS_01796,Khách hàng 01796,Thường xuyên,Nha Trang,2024-06-21
+CUS_01797,Khách hàng 01797,Mới,Hải Phòng,2022-07-10
+CUS_01798,Khách hàng 01798,Mới,Cần Thơ,2024-06-11
+CUS_01799,Khách hàng 01799,Mới,Nha Trang,2022-02-19
+CUS_01800,Khách hàng 01800,Thường xuyên,Nha Trang,2023-05-18
+CUS_01801,Khách hàng 01801,Doanh nghiệp,TP.HCM,2022-11-10
+CUS_01802,Khách hàng 01802,Mới,Bình Dương,2024-12-27
+CUS_01803,Khách hàng 01803,Thường xuyên,Cần Thơ,2023-12-07
+CUS_01804,Khách hàng 01804,Mới,Hải Phòng,2023-01-28
+CUS_01805,Khách hàng 01805,Thường xuyên,Nha Trang,2024-02-16
+CUS_01806,Khách hàng 01806,Thường xuyên,Hà Nội,2024-08-03
+CUS_01807,Khách hàng 01807,VIP,Đà Nẵng,2023-04-27
+CUS_01808,Khách hàng 01808,Thường xuyên,An Giang,2022-08-30
+CUS_01809,Khách hàng 01809,Mới,Nha Trang,2023-10-10
+CUS_01810,Khách hàng 01810,Thường xuyên,Nha Trang,2024-10-30
+CUS_01811,Khách hàng 01811,Mới,TP.HCM,2024-03-20
+CUS_01812,Khách hàng 01812,Mới,TP.HCM,2024-05-11
+CUS_01813,Khách hàng 01813,Mới,Hà Nội,2024-01-18
+CUS_01814,Khách hàng 01814,Mới,An Giang,2024-02-15
+CUS_01815,Khách hàng 01815,Thường xuyên,Cần Thơ,2023-05-12
+CUS_01816,Khách hàng 01816,Thường xuyên,Hải Phòng,2022-06-12
+CUS_01817,Khách hàng 01817,Thường xuyên,Cần Thơ,2023-07-23
+CUS_01818,Khách hàng 01818,Thường xuyên,TP.HCM,2023-08-19
+CUS_01819,Khách hàng 01819,Mới,Hà Nội,2022-01-07
+CUS_01820,Khách hàng 01820,Thường xuyên,Cần Thơ,2022-05-08
+CUS_01821,Khách hàng 01821,Mới,Bình Dương,2023-05-17
+CUS_01822,Khách hàng 01822,Thường xuyên,Hải Phòng,2022-03-31
+CUS_01823,Khách hàng 01823,Mới,Cần Thơ,2024-04-17
+CUS_01824,Khách hàng 01824,VIP,Nha Trang,2024-08-16
+CUS_01825,Khách hàng 01825,VIP,Cần Thơ,2022-08-17
+CUS_01826,Khách hàng 01826,Thường xuyên,Bình Dương,2023-10-14
+CUS_01827,Khách hàng 01827,Thường xuyên,Hà Nội,2022-12-10
+CUS_01828,Khách hàng 01828,Thường xuyên,Đà Nẵng,2024-03-12
+CUS_01829,Khách hàng 01829,Thường xuyên,Nha Trang,2022-10-03
+CUS_01830,Khách hàng 01830,Thường xuyên,Đà Nẵng,2022-11-17
+CUS_01831,Khách hàng 01831,Thường xuyên,Bình Dương,2024-10-26
+CUS_01832,Khách hàng 01832,Thường xuyên,Hà Nội,2024-01-06
+CUS_01833,Khách hàng 01833,Mới,Bình Dương,2024-12-19
+CUS_01834,Khách hàng 01834,Thường xuyên,Hà Nội,2024-01-12
+CUS_01835,Khách hàng 01835,Thường xuyên,Nha Trang,2022-05-07
+CUS_01836,Khách hàng 01836,Doanh nghiệp,TP.HCM,2024-01-19
+CUS_01837,Khách hàng 01837,Mới,Nha Trang,2024-01-24
+CUS_01838,Khách hàng 01838,Mới,TP.HCM,2022-06-11
+CUS_01839,Khách hàng 01839,Doanh nghiệp,Hải Phòng,2022-11-12
+CUS_01840,Khách hàng 01840,Mới,Nha Trang,2022-01-15
+CUS_01841,Khách hàng 01841,Thường xuyên,TP.HCM,2022-02-11
+CUS_01842,Khách hàng 01842,Thường xuyên,An Giang,2024-04-01
+CUS_01843,Khách hàng 01843,Thường xuyên,Hà Nội,2023-11-20
+CUS_01844,Khách hàng 01844,Mới,Hải Phòng,2022-05-04
+CUS_01845,Khách hàng 01845,Thường xuyên,Hải Phòng,2024-09-01
+CUS_01846,Khách hàng 01846,Thường xuyên,Hải Phòng,2024-04-29
+CUS_01847,Khách hàng 01847,Mới,An Giang,2022-04-20
+CUS_01848,Khách hàng 01848,Mới,Đà Nẵng,2024-12-01
+CUS_01849,Khách hàng 01849,Thường xuyên,Đà Nẵng,2022-06-17
+CUS_01850,Khách hàng 01850,Thường xuyên,Hà Nội,2022-01-04
+CUS_01851,Khách hàng 01851,Thường xuyên,Nha Trang,2022-09-07
+CUS_01852,Khách hàng 01852,Mới,Cần Thơ,2024-03-13
+CUS_01853,Khách hàng 01853,Mới,Cần Thơ,2024-03-20
+CUS_01854,Khách hàng 01854,Mới,Bình Dương,2024-03-11
+CUS_01855,Khách hàng 01855,Mới,Hải Phòng,2023-03-26
+CUS_01856,Khách hàng 01856,Doanh nghiệp,An Giang,2023-03-29
+CUS_01857,Khách hàng 01857,Mới,TP.HCM,2023-02-08
+CUS_01858,Khách hàng 01858,Mới,Bình Dương,2022-10-12
+CUS_01859,Khách hàng 01859,Mới,Cần Thơ,2024-12-05
+CUS_01860,Khách hàng 01860,Thường xuyên,Đà Nẵng,2022-03-15
+CUS_01861,Khách hàng 01861,VIP,An Giang,2023-04-02
+CUS_01862,Khách hàng 01862,Mới,Đà Nẵng,2024-04-15
+CUS_01863,Khách hàng 01863,Mới,Bình Dương,2022-12-02
+CUS_01864,Khách hàng 01864,Mới,An Giang,2022-08-02
+CUS_01865,Khách hàng 01865,VIP,Đà Nẵng,2022-06-13
+CUS_01866,Khách hàng 01866,Thường xuyên,Cần Thơ,2023-11-23
+CUS_01867,Khách hàng 01867,Mới,Nha Trang,2024-11-21
+CUS_01868,Khách hàng 01868,Thường xuyên,Bình Dương,2022-12-10
+CUS_01869,Khách hàng 01869,Thường xuyên,TP.HCM,2023-07-31
+CUS_01870,Khách hàng 01870,Doanh nghiệp,Cần Thơ,2024-06-05
+CUS_01871,Khách hàng 01871,Mới,Hà Nội,2022-07-17
+CUS_01872,Khách hàng 01872,Mới,Nha Trang,2023-06-02
+CUS_01873,Khách hàng 01873,Thường xuyên,Cần Thơ,2023-12-08
+CUS_01874,Khách hàng 01874,Mới,Nha Trang,2024-08-06
+CUS_01875,Khách hàng 01875,Doanh nghiệp,Nha Trang,2024-11-13
+CUS_01876,Khách hàng 01876,Mới,An Giang,2024-06-13
+CUS_01877,Khách hàng 01877,Thường xuyên,Đà Nẵng,2022-07-31
+CUS_01878,Khách hàng 01878,Doanh nghiệp,Bình Dương,2022-04-13
+CUS_01879,Khách hàng 01879,Mới,Hải Phòng,2024-09-28
+CUS_01880,Khách hàng 01880,Mới,Hải Phòng,2023-05-16
+CUS_01881,Khách hàng 01881,Thường xuyên,Hà Nội,2023-06-13
+CUS_01882,Khách hàng 01882,Thường xuyên,Cần Thơ,2024-12-13
+CUS_01883,Khách hàng 01883,VIP,Cần Thơ,2023-07-13
+CUS_01884,Khách hàng 01884,Thường xuyên,Hải Phòng,2024-07-21
+CUS_01885,Khách hàng 01885,Doanh nghiệp,Nha Trang,2022-11-29
+CUS_01886,Khách hàng 01886,Thường xuyên,Hải Phòng,2022-11-13
+CUS_01887,Khách hàng 01887,Doanh nghiệp,Nha Trang,2023-09-23
+CUS_01888,Khách hàng 01888,Mới,Nha Trang,2022-11-15
+CUS_01889,Khách hàng 01889,Thường xuyên,Bình Dương,2024-09-24
+CUS_01890,Khách hàng 01890,Thường xuyên,Nha Trang,2024-08-06
+CUS_01891,Khách hàng 01891,Thường xuyên,TP.HCM,2023-06-02
+CUS_01892,Khách hàng 01892,Thường xuyên,Hải Phòng,2023-01-19
+CUS_01893,Khách hàng 01893,Mới,Bình Dương,2023-05-15
+CUS_01894,Khách hàng 01894,VIP,Nha Trang,2023-05-26
+CUS_01895,Khách hàng 01895,Thường xuyên,Hà Nội,2023-03-05
+CUS_01896,Khách hàng 01896,Thường xuyên,Hải Phòng,2023-11-04
+CUS_01897,Khách hàng 01897,Mới,Hải Phòng,2024-08-08
+CUS_01898,Khách hàng 01898,Mới,Hà Nội,2024-01-18
+CUS_01899,Khách hàng 01899,Mới,An Giang,2022-06-01
+CUS_01900,Khách hàng 01900,Doanh nghiệp,Hải Phòng,2024-05-10
+CUS_01901,Khách hàng 01901,Mới,TP.HCM,2022-10-27
+CUS_01902,Khách hàng 01902,Thường xuyên,An Giang,2022-04-12
+CUS_01903,Khách hàng 01903,Thường xuyên,Cần Thơ,2022-07-01
+CUS_01904,Khách hàng 01904,Thường xuyên,Hà Nội,2023-11-04
+CUS_01905,Khách hàng 01905,Mới,Đà Nẵng,2022-08-01
+CUS_01906,Khách hàng 01906,Mới,An Giang,2024-07-20
+CUS_01907,Khách hàng 01907,Mới,Nha Trang,2023-08-10
+CUS_01908,Khách hàng 01908,Mới,Nha Trang,2022-12-19
+CUS_01909,Khách hàng 01909,VIP,TP.HCM,2024-08-06
+CUS_01910,Khách hàng 01910,Thường xuyên,Đà Nẵng,2023-02-23
+CUS_01911,Khách hàng 01911,Thường xuyên,Bình Dương,2024-10-13
+CUS_01912,Khách hàng 01912,Thường xuyên,An Giang,2022-02-21
+CUS_01913,Khách hàng 01913,Thường xuyên,Cần Thơ,2024-07-25
+CUS_01914,Khách hàng 01914,Mới,TP.HCM,2022-11-20
+CUS_01915,Khách hàng 01915,Mới,Cần Thơ,2022-09-17
+CUS_01916,Khách hàng 01916,Thường xuyên,Hà Nội,2022-08-13
+CUS_01917,Khách hàng 01917,Thường xuyên,An Giang,2024-07-22
+CUS_01918,Khách hàng 01918,Thường xuyên,TP.HCM,2024-10-16
+CUS_01919,Khách hàng 01919,Mới,Hải Phòng,2024-07-07
+CUS_01920,Khách hàng 01920,Mới,An Giang,2024-09-22
+CUS_01921,Khách hàng 01921,Mới,Nha Trang,2023-01-21
+CUS_01922,Khách hàng 01922,Mới,TP.HCM,2022-06-28
+CUS_01923,Khách hàng 01923,Thường xuyên,Bình Dương,2023-05-18
+CUS_01924,Khách hàng 01924,VIP,TP.HCM,2024-07-11
+CUS_01925,Khách hàng 01925,VIP,Đà Nẵng,2023-01-24
+CUS_01926,Khách hàng 01926,Thường xuyên,Nha Trang,2024-12-02
+CUS_01927,Khách hàng 01927,Thường xuyên,Hải Phòng,2022-06-15
+CUS_01928,Khách hàng 01928,Thường xuyên,Hải Phòng,2023-02-18
+CUS_01929,Khách hàng 01929,Mới,Đà Nẵng,2024-07-21
+CUS_01930,Khách hàng 01930,Doanh nghiệp,Hải Phòng,2024-06-25
+CUS_01931,Khách hàng 01931,Mới,Hà Nội,2023-05-09
+CUS_01932,Khách hàng 01932,Thường xuyên,Cần Thơ,2022-06-17
+CUS_01933,Khách hàng 01933,Mới,Hà Nội,2022-09-20
+CUS_01934,Khách hàng 01934,VIP,Cần Thơ,2024-07-08
+CUS_01935,Khách hàng 01935,Mới,Đà Nẵng,2023-09-13
+CUS_01936,Khách hàng 01936,Mới,Bình Dương,2022-12-02
+CUS_01937,Khách hàng 01937,VIP,Hải Phòng,2022-04-03
+CUS_01938,Khách hàng 01938,Doanh nghiệp,Nha Trang,2022-03-08
+CUS_01939,Khách hàng 01939,Thường xuyên,Đà Nẵng,2024-09-28
+CUS_01940,Khách hàng 01940,Thường xuyên,An Giang,2022-10-17
+CUS_01941,Khách hàng 01941,Thường xuyên,TP.HCM,2023-03-30
+CUS_01942,Khách hàng 01942,Mới,An Giang,2022-12-01
+CUS_01943,Khách hàng 01943,Thường xuyên,TP.HCM,2023-03-02
+CUS_01944,Khách hàng 01944,Thường xuyên,Đà Nẵng,2022-08-29
+CUS_01945,Khách hàng 01945,VIP,Cần Thơ,2023-03-18
+CUS_01946,Khách hàng 01946,Doanh nghiệp,TP.HCM,2022-08-08
+CUS_01947,Khách hàng 01947,Thường xuyên,Hà Nội,2024-07-03
+CUS_01948,Khách hàng 01948,Doanh nghiệp,Đà Nẵng,2022-11-25
+CUS_01949,Khách hàng 01949,Thường xuyên,Nha Trang,2023-07-27
+CUS_01950,Khách hàng 01950,Thường xuyên,Hà Nội,2022-12-13
+CUS_01951,Khách hàng 01951,Thường xuyên,Hải Phòng,2024-04-11
+CUS_01952,Khách hàng 01952,Thường xuyên,Đà Nẵng,2023-08-08
+CUS_01953,Khách hàng 01953,Thường xuyên,Hà Nội,2023-02-09
+CUS_01954,Khách hàng 01954,Mới,Đà Nẵng,2024-09-06
+CUS_01955,Khách hàng 01955,Mới,Đà Nẵng,2024-05-01
+CUS_01956,Khách hàng 01956,Thường xuyên,Nha Trang,2024-05-16
+CUS_01957,Khách hàng 01957,Mới,Hà Nội,2023-12-07
+CUS_01958,Khách hàng 01958,Doanh nghiệp,Nha Trang,2022-12-31
+CUS_01959,Khách hàng 01959,Thường xuyên,Bình Dương,2024-07-01
+CUS_01960,Khách hàng 01960,Doanh nghiệp,TP.HCM,2022-05-13
+CUS_01961,Khách hàng 01961,Mới,TP.HCM,2023-10-16
+CUS_01962,Khách hàng 01962,VIP,TP.HCM,2022-02-08
+CUS_01963,Khách hàng 01963,Mới,Nha Trang,2024-02-08
+CUS_01964,Khách hàng 01964,Mới,Hà Nội,2022-05-18
+CUS_01965,Khách hàng 01965,Thường xuyên,Bình Dương,2024-03-01
+CUS_01966,Khách hàng 01966,Thường xuyên,TP.HCM,2023-10-01
+CUS_01967,Khách hàng 01967,Thường xuyên,Đà Nẵng,2023-06-27
+CUS_01968,Khách hàng 01968,Mới,Hải Phòng,2022-06-08
+CUS_01969,Khách hàng 01969,Mới,Hà Nội,2024-03-14
+CUS_01970,Khách hàng 01970,Doanh nghiệp,Bình Dương,2022-05-26
+CUS_01971,Khách hàng 01971,VIP,Hải Phòng,2022-11-21
+CUS_01972,Khách hàng 01972,Thường xuyên,Đà Nẵng,2023-02-17
+CUS_01973,Khách hàng 01973,Thường xuyên,Hải Phòng,2023-07-14
+CUS_01974,Khách hàng 01974,Thường xuyên,Cần Thơ,2022-04-04
+CUS_01975,Khách hàng 01975,Mới,Bình Dương,2022-03-26
+CUS_01976,Khách hàng 01976,Thường xuyên,Bình Dương,2024-12-09
+CUS_01977,Khách hàng 01977,Mới,TP.HCM,2022-11-25
+CUS_01978,Khách hàng 01978,VIP,Hà Nội,2024-11-12
+CUS_01979,Khách hàng 01979,VIP,TP.HCM,2022-10-15
+CUS_01980,Khách hàng 01980,Mới,Nha Trang,2022-07-07
+CUS_01981,Khách hàng 01981,Mới,Hà Nội,2024-08-31
+CUS_01982,Khách hàng 01982,Thường xuyên,Đà Nẵng,2024-02-02
+CUS_01983,Khách hàng 01983,Thường xuyên,Hải Phòng,2022-11-11
+CUS_01984,Khách hàng 01984,Mới,Hải Phòng,2023-04-08
+CUS_01985,Khách hàng 01985,Mới,Cần Thơ,2023-09-06
+CUS_01986,Khách hàng 01986,Mới,Bình Dương,2024-02-07
+CUS_01987,Khách hàng 01987,VIP,Nha Trang,2023-12-31
+CUS_01988,Khách hàng 01988,Thường xuyên,An Giang,2022-06-01
+CUS_01989,Khách hàng 01989,Mới,Bình Dương,2024-09-29
+CUS_01990,Khách hàng 01990,Doanh nghiệp,Nha Trang,2022-07-23
+CUS_01991,Khách hàng 01991,Mới,An Giang,2023-01-09
+CUS_01992,Khách hàng 01992,Mới,Nha Trang,2022-08-03
+CUS_01993,Khách hàng 01993,Thường xuyên,Bình Dương,2024-05-18
+CUS_01994,Khách hàng 01994,Mới,Cần Thơ,2024-08-11
+CUS_01995,Khách hàng 01995,Mới,Hải Phòng,2024-04-08
+CUS_01996,Khách hàng 01996,Thường xuyên,TP.HCM,2023-08-15
+CUS_01997,Khách hàng 01997,Thường xuyên,Bình Dương,2023-08-01
+CUS_01998,Khách hàng 01998,Mới,Hà Nội,2023-04-17
+CUS_01999,Khách hàng 01999,Mới,Bình Dương,2023-12-15
+CUS_02000,Khách hàng 02000,Mới,Hải Phòng,2023-03-08
+CUS_02001,Khách hàng 02001,Mới,TP.HCM,2022-01-26
+CUS_02002,Khách hàng 02002,Mới,Nha Trang,2023-03-05
+CUS_02003,Khách hàng 02003,VIP,TP.HCM,2024-12-14
+CUS_02004,Khách hàng 02004,VIP,Hải Phòng,2023-08-02
+CUS_02005,Khách hàng 02005,Thường xuyên,Đà Nẵng,2023-08-27
+CUS_02006,Khách hàng 02006,Doanh nghiệp,An Giang,2022-09-16
+CUS_02007,Khách hàng 02007,Thường xuyên,Cần Thơ,2022-02-27
+CUS_02008,Khách hàng 02008,Doanh nghiệp,Cần Thơ,2023-07-03
+CUS_02009,Khách hàng 02009,Mới,An Giang,2022-10-15
+CUS_02010,Khách hàng 02010,Thường xuyên,Cần Thơ,2022-05-07
+CUS_02011,Khách hàng 02011,Mới,Nha Trang,2023-08-26
+CUS_02012,Khách hàng 02012,Doanh nghiệp,TP.HCM,2023-12-19
+CUS_02013,Khách hàng 02013,Mới,TP.HCM,2024-07-22
+CUS_02014,Khách hàng 02014,Mới,Cần Thơ,2022-07-17
+CUS_02015,Khách hàng 02015,VIP,Nha Trang,2023-03-29
+CUS_02016,Khách hàng 02016,Thường xuyên,Hà Nội,2022-06-30
+CUS_02017,Khách hàng 02017,Mới,Bình Dương,2022-04-23
+CUS_02018,Khách hàng 02018,Mới,Nha Trang,2022-06-27
+CUS_02019,Khách hàng 02019,Thường xuyên,Bình Dương,2022-08-29
+CUS_02020,Khách hàng 02020,Thường xuyên,Bình Dương,2023-02-13
+CUS_02021,Khách hàng 02021,Thường xuyên,Hà Nội,2024-07-25
+CUS_02022,Khách hàng 02022,VIP,Hải Phòng,2023-08-30
+CUS_02023,Khách hàng 02023,Thường xuyên,TP.HCM,2024-12-03
+CUS_02024,Khách hàng 02024,Mới,Bình Dương,2023-09-06
+CUS_02025,Khách hàng 02025,Thường xuyên,Nha Trang,2024-09-02
+CUS_02026,Khách hàng 02026,Thường xuyên,TP.HCM,2022-06-26
+CUS_02027,Khách hàng 02027,Thường xuyên,Hải Phòng,2022-12-06
+CUS_02028,Khách hàng 02028,Thường xuyên,Hà Nội,2023-09-17
+CUS_02029,Khách hàng 02029,Mới,TP.HCM,2023-04-03
+CUS_02030,Khách hàng 02030,Mới,Đà Nẵng,2024-11-07
+CUS_02031,Khách hàng 02031,Mới,An Giang,2024-01-07
+CUS_02032,Khách hàng 02032,Doanh nghiệp,Bình Dương,2024-06-15
+CUS_02033,Khách hàng 02033,Thường xuyên,Hà Nội,2023-04-01
+CUS_02034,Khách hàng 02034,Mới,TP.HCM,2022-12-10
+CUS_02035,Khách hàng 02035,Thường xuyên,An Giang,2022-07-08
+CUS_02036,Khách hàng 02036,Thường xuyên,Nha Trang,2024-05-04
+CUS_02037,Khách hàng 02037,Thường xuyên,Hà Nội,2023-09-07
+CUS_02038,Khách hàng 02038,Thường xuyên,Đà Nẵng,2024-06-13
+CUS_02039,Khách hàng 02039,Mới,Đà Nẵng,2022-07-15
+CUS_02040,Khách hàng 02040,Mới,Nha Trang,2022-06-11
+CUS_02041,Khách hàng 02041,VIP,Hải Phòng,2022-05-11
+CUS_02042,Khách hàng 02042,VIP,Hải Phòng,2022-06-26
+CUS_02043,Khách hàng 02043,Thường xuyên,Cần Thơ,2024-12-04
+CUS_02044,Khách hàng 02044,Thường xuyên,An Giang,2024-10-05
+CUS_02045,Khách hàng 02045,Thường xuyên,Đà Nẵng,2023-07-18
+CUS_02046,Khách hàng 02046,Thường xuyên,Hà Nội,2024-03-22
+CUS_02047,Khách hàng 02047,Thường xuyên,Hải Phòng,2024-05-09
+CUS_02048,Khách hàng 02048,Mới,Đà Nẵng,2022-01-04
+CUS_02049,Khách hàng 02049,Mới,TP.HCM,2022-04-09
+CUS_02050,Khách hàng 02050,Thường xuyên,Hà Nội,2022-08-24
+CUS_02051,Khách hàng 02051,Mới,Hà Nội,2023-12-10
+CUS_02052,Khách hàng 02052,Mới,TP.HCM,2022-06-08
+CUS_02053,Khách hàng 02053,VIP,Bình Dương,2024-06-17
+CUS_02054,Khách hàng 02054,Mới,Cần Thơ,2024-03-23
+CUS_02055,Khách hàng 02055,Mới,Cần Thơ,2022-09-30
+CUS_02056,Khách hàng 02056,Thường xuyên,Cần Thơ,2024-11-16
+CUS_02057,Khách hàng 02057,Mới,Hà Nội,2023-01-27
+CUS_02058,Khách hàng 02058,Thường xuyên,Nha Trang,2022-10-07
+CUS_02059,Khách hàng 02059,Mới,Hà Nội,2023-05-01
+CUS_02060,Khách hàng 02060,Thường xuyên,Bình Dương,2022-02-05
+CUS_02061,Khách hàng 02061,Mới,Nha Trang,2024-05-01
+CUS_02062,Khách hàng 02062,Mới,Cần Thơ,2024-03-24
+CUS_02063,Khách hàng 02063,Thường xuyên,Hải Phòng,2024-08-31
+CUS_02064,Khách hàng 02064,Mới,Bình Dương,2022-10-17
+CUS_02065,Khách hàng 02065,VIP,Bình Dương,2024-08-27
+CUS_02066,Khách hàng 02066,Mới,Hải Phòng,2023-06-26
+CUS_02067,Khách hàng 02067,Mới,Hà Nội,2023-04-05
+CUS_02068,Khách hàng 02068,Mới,Đà Nẵng,2023-07-27
+CUS_02069,Khách hàng 02069,Thường xuyên,Hải Phòng,2024-04-02
+CUS_02070,Khách hàng 02070,Thường xuyên,Hải Phòng,2024-09-27
+CUS_02071,Khách hàng 02071,Mới,Nha Trang,2024-07-06
+CUS_02072,Khách hàng 02072,Thường xuyên,TP.HCM,2023-03-14
+CUS_02073,Khách hàng 02073,Thường xuyên,Cần Thơ,2023-09-16
+CUS_02074,Khách hàng 02074,Mới,Cần Thơ,2024-09-22
+CUS_02075,Khách hàng 02075,Thường xuyên,Hải Phòng,2024-04-12
+CUS_02076,Khách hàng 02076,Mới,Hải Phòng,2024-02-19
+CUS_02077,Khách hàng 02077,VIP,Hà Nội,2024-05-28
+CUS_02078,Khách hàng 02078,Thường xuyên,Đà Nẵng,2022-08-13
+CUS_02079,Khách hàng 02079,Mới,Hải Phòng,2022-08-06
+CUS_02080,Khách hàng 02080,Mới,TP.HCM,2023-11-09
+CUS_02081,Khách hàng 02081,Mới,Bình Dương,2022-07-08
+CUS_02082,Khách hàng 02082,Mới,Bình Dương,2022-05-08
+CUS_02083,Khách hàng 02083,Thường xuyên,TP.HCM,2022-09-04
+CUS_02084,Khách hàng 02084,Mới,Hà Nội,2023-03-09
+CUS_02085,Khách hàng 02085,Thường xuyên,Hà Nội,2022-07-13
+CUS_02086,Khách hàng 02086,Mới,TP.HCM,2023-11-16
+CUS_02087,Khách hàng 02087,Thường xuyên,An Giang,2023-03-18
+CUS_02088,Khách hàng 02088,VIP,Cần Thơ,2023-04-19
+CUS_02089,Khách hàng 02089,Doanh nghiệp,Hà Nội,2022-10-07
+CUS_02090,Khách hàng 02090,Mới,An Giang,2022-07-31
+CUS_02091,Khách hàng 02091,Thường xuyên,TP.HCM,2024-09-23
+CUS_02092,Khách hàng 02092,VIP,Đà Nẵng,2023-03-22
+CUS_02093,Khách hàng 02093,Thường xuyên,Bình Dương,2022-10-01
+CUS_02094,Khách hàng 02094,VIP,An Giang,2024-01-13
+CUS_02095,Khách hàng 02095,Thường xuyên,Cần Thơ,2022-01-16
+CUS_02096,Khách hàng 02096,Doanh nghiệp,Hải Phòng,2023-11-21
+CUS_02097,Khách hàng 02097,Thường xuyên,Nha Trang,2022-05-10
+CUS_02098,Khách hàng 02098,Mới,Nha Trang,2022-12-15
+CUS_02099,Khách hàng 02099,Thường xuyên,An Giang,2022-03-01
+CUS_02100,Khách hàng 02100,Doanh nghiệp,Hải Phòng,2024-08-24
+CUS_02101,Khách hàng 02101,Thường xuyên,TP.HCM,2022-06-30
+CUS_02102,Khách hàng 02102,Thường xuyên,TP.HCM,2023-07-09
+CUS_02103,Khách hàng 02103,Mới,Hà Nội,2024-09-22
+CUS_02104,Khách hàng 02104,VIP,Bình Dương,2023-03-13
+CUS_02105,Khách hàng 02105,Thường xuyên,TP.HCM,2023-03-01
+CUS_02106,Khách hàng 02106,Thường xuyên,Bình Dương,2023-03-07
+CUS_02107,Khách hàng 02107,Doanh nghiệp,Cần Thơ,2023-03-21
+CUS_02108,Khách hàng 02108,Mới,TP.HCM,2022-09-03
+CUS_02109,Khách hàng 02109,Thường xuyên,Đà Nẵng,2023-10-29
+CUS_02110,Khách hàng 02110,Thường xuyên,Bình Dương,2022-05-04
+CUS_02111,Khách hàng 02111,Mới,Hà Nội,2024-02-14
+CUS_02112,Khách hàng 02112,Mới,Đà Nẵng,2024-08-28
+CUS_02113,Khách hàng 02113,Thường xuyên,Đà Nẵng,2023-09-26
+CUS_02114,Khách hàng 02114,Thường xuyên,Hà Nội,2023-04-16
+CUS_02115,Khách hàng 02115,Mới,Hà Nội,2022-02-05
+CUS_02116,Khách hàng 02116,Thường xuyên,Đà Nẵng,2022-07-27
+CUS_02117,Khách hàng 02117,Thường xuyên,Hà Nội,2023-10-01
+CUS_02118,Khách hàng 02118,VIP,Bình Dương,2022-01-26
+CUS_02119,Khách hàng 02119,Mới,Đà Nẵng,2022-09-06
+CUS_02120,Khách hàng 02120,Thường xuyên,Bình Dương,2024-01-26
+CUS_02121,Khách hàng 02121,Mới,TP.HCM,2023-04-17
+CUS_02122,Khách hàng 02122,Thường xuyên,An Giang,2023-06-07
+CUS_02123,Khách hàng 02123,Mới,Đà Nẵng,2024-06-06
+CUS_02124,Khách hàng 02124,VIP,TP.HCM,2024-02-20
+CUS_02125,Khách hàng 02125,Mới,Hà Nội,2022-03-01
+CUS_02126,Khách hàng 02126,Mới,Đà Nẵng,2022-08-04
+CUS_02127,Khách hàng 02127,Thường xuyên,Cần Thơ,2023-05-04
+CUS_02128,Khách hàng 02128,VIP,Nha Trang,2023-08-17
+CUS_02129,Khách hàng 02129,Thường xuyên,TP.HCM,2023-09-12
+CUS_02130,Khách hàng 02130,Thường xuyên,Nha Trang,2023-01-07
+CUS_02131,Khách hàng 02131,Thường xuyên,Hải Phòng,2024-05-21
+CUS_02132,Khách hàng 02132,Thường xuyên,Đà Nẵng,2024-12-03
+CUS_02133,Khách hàng 02133,Thường xuyên,Nha Trang,2023-04-05
+CUS_02134,Khách hàng 02134,Thường xuyên,Hà Nội,2024-06-13
+CUS_02135,Khách hàng 02135,VIP,Hà Nội,2024-01-18
+CUS_02136,Khách hàng 02136,Mới,TP.HCM,2022-04-27
+CUS_02137,Khách hàng 02137,VIP,TP.HCM,2023-04-30
+CUS_02138,Khách hàng 02138,Thường xuyên,Hà Nội,2022-09-01
+CUS_02139,Khách hàng 02139,Thường xuyên,An Giang,2024-04-13
+CUS_02140,Khách hàng 02140,Thường xuyên,Hải Phòng,2023-09-22
+CUS_02141,Khách hàng 02141,Mới,Đà Nẵng,2022-08-18
+CUS_02142,Khách hàng 02142,Doanh nghiệp,Bình Dương,2023-10-16
+CUS_02143,Khách hàng 02143,VIP,Đà Nẵng,2024-11-12
+CUS_02144,Khách hàng 02144,Thường xuyên,Đà Nẵng,2024-04-09
+CUS_02145,Khách hàng 02145,Thường xuyên,TP.HCM,2024-11-15
+CUS_02146,Khách hàng 02146,Mới,Bình Dương,2024-07-05
+CUS_02147,Khách hàng 02147,VIP,Đà Nẵng,2023-03-22
+CUS_02148,Khách hàng 02148,Mới,Cần Thơ,2022-07-27
+CUS_02149,Khách hàng 02149,Mới,Đà Nẵng,2022-01-05
+CUS_02150,Khách hàng 02150,Thường xuyên,Cần Thơ,2023-06-21
+CUS_02151,Khách hàng 02151,Thường xuyên,Hà Nội,2022-08-15
+CUS_02152,Khách hàng 02152,Thường xuyên,Hà Nội,2023-06-06
+CUS_02153,Khách hàng 02153,VIP,Cần Thơ,2022-11-12
+CUS_02154,Khách hàng 02154,Doanh nghiệp,TP.HCM,2024-04-17
+CUS_02155,Khách hàng 02155,Thường xuyên,Đà Nẵng,2022-12-07
+CUS_02156,Khách hàng 02156,Thường xuyên,Nha Trang,2023-07-05
+CUS_02157,Khách hàng 02157,Thường xuyên,Hải Phòng,2024-07-19
+CUS_02158,Khách hàng 02158,VIP,Bình Dương,2022-08-30
+CUS_02159,Khách hàng 02159,Thường xuyên,TP.HCM,2023-05-05
+CUS_02160,Khách hàng 02160,Thường xuyên,An Giang,2024-08-03
+CUS_02161,Khách hàng 02161,Thường xuyên,TP.HCM,2023-05-07
+CUS_02162,Khách hàng 02162,Mới,Bình Dương,2023-03-07
+CUS_02163,Khách hàng 02163,Mới,An Giang,2023-01-17
+CUS_02164,Khách hàng 02164,Mới,An Giang,2023-09-08
+CUS_02165,Khách hàng 02165,Thường xuyên,Cần Thơ,2022-01-09
+CUS_02166,Khách hàng 02166,Mới,Bình Dương,2024-07-09
+CUS_02167,Khách hàng 02167,Mới,Bình Dương,2023-02-05
+CUS_02168,Khách hàng 02168,Thường xuyên,TP.HCM,2023-11-23
+CUS_02169,Khách hàng 02169,VIP,Hà Nội,2024-03-21
+CUS_02170,Khách hàng 02170,Thường xuyên,An Giang,2024-12-20
+CUS_02171,Khách hàng 02171,Thường xuyên,Hải Phòng,2024-03-22
+CUS_02172,Khách hàng 02172,Mới,Hà Nội,2024-05-07
+CUS_02173,Khách hàng 02173,Mới,An Giang,2022-11-05
+CUS_02174,Khách hàng 02174,Thường xuyên,TP.HCM,2022-02-23
+CUS_02175,Khách hàng 02175,Mới,An Giang,2023-09-13
+CUS_02176,Khách hàng 02176,Mới,Cần Thơ,2024-04-19
+CUS_02177,Khách hàng 02177,Mới,Nha Trang,2023-11-29
+CUS_02178,Khách hàng 02178,Doanh nghiệp,Hải Phòng,2022-06-09
+CUS_02179,Khách hàng 02179,Thường xuyên,An Giang,2022-10-14
+CUS_02180,Khách hàng 02180,Thường xuyên,Hà Nội,2022-11-03
+CUS_02181,Khách hàng 02181,VIP,Cần Thơ,2024-10-24
+CUS_02182,Khách hàng 02182,Mới,Đà Nẵng,2024-09-25
+CUS_02183,Khách hàng 02183,Mới,Hà Nội,2023-09-05
+CUS_02184,Khách hàng 02184,Mới,Hải Phòng,2023-01-25
+CUS_02185,Khách hàng 02185,Mới,Hà Nội,2022-09-04
+CUS_02186,Khách hàng 02186,Mới,Bình Dương,2024-04-24
+CUS_02187,Khách hàng 02187,Thường xuyên,Nha Trang,2023-11-25
+CUS_02188,Khách hàng 02188,Mới,Nha Trang,2024-04-10
+CUS_02189,Khách hàng 02189,Thường xuyên,Đà Nẵng,2022-09-02
+CUS_02190,Khách hàng 02190,Doanh nghiệp,An Giang,2024-12-28
+CUS_02191,Khách hàng 02191,Thường xuyên,Nha Trang,2023-03-05
+CUS_02192,Khách hàng 02192,Mới,Cần Thơ,2024-01-11
+CUS_02193,Khách hàng 02193,Doanh nghiệp,Bình Dương,2023-08-14
+CUS_02194,Khách hàng 02194,Mới,Hải Phòng,2022-03-27
+CUS_02195,Khách hàng 02195,Mới,Bình Dương,2022-02-10
+CUS_02196,Khách hàng 02196,Thường xuyên,Đà Nẵng,2022-06-20
+CUS_02197,Khách hàng 02197,Thường xuyên,TP.HCM,2023-08-10
+CUS_02198,Khách hàng 02198,Mới,Bình Dương,2024-01-18
+CUS_02199,Khách hàng 02199,VIP,An Giang,2022-04-13
+CUS_02200,Khách hàng 02200,Doanh nghiệp,TP.HCM,2022-07-01
+CUS_02201,Khách hàng 02201,Thường xuyên,TP.HCM,2023-08-19
+CUS_02202,Khách hàng 02202,Mới,TP.HCM,2023-10-01
+CUS_02203,Khách hàng 02203,Mới,Hà Nội,2022-11-10
+CUS_02204,Khách hàng 02204,Mới,Đà Nẵng,2024-11-09
+CUS_02205,Khách hàng 02205,Doanh nghiệp,An Giang,2023-12-12
+CUS_02206,Khách hàng 02206,Mới,Bình Dương,2022-05-23
+CUS_02207,Khách hàng 02207,Thường xuyên,An Giang,2023-05-21
+CUS_02208,Khách hàng 02208,Mới,TP.HCM,2024-05-21
+CUS_02209,Khách hàng 02209,Thường xuyên,TP.HCM,2024-01-25
+CUS_02210,Khách hàng 02210,Thường xuyên,Hà Nội,2022-07-06
+CUS_02211,Khách hàng 02211,Thường xuyên,Bình Dương,2022-03-09
+CUS_02212,Khách hàng 02212,Doanh nghiệp,Đà Nẵng,2022-09-08
+CUS_02213,Khách hàng 02213,VIP,Bình Dương,2024-04-25
+CUS_02214,Khách hàng 02214,Thường xuyên,TP.HCM,2023-08-07
+CUS_02215,Khách hàng 02215,VIP,Đà Nẵng,2024-02-16
+CUS_02216,Khách hàng 02216,Mới,Cần Thơ,2022-04-17
+CUS_02217,Khách hàng 02217,Thường xuyên,Nha Trang,2022-03-28
+CUS_02218,Khách hàng 02218,Thường xuyên,Hà Nội,2024-02-20
+CUS_02219,Khách hàng 02219,Doanh nghiệp,An Giang,2022-03-30
+CUS_02220,Khách hàng 02220,Thường xuyên,Cần Thơ,2023-07-22
+CUS_02221,Khách hàng 02221,Doanh nghiệp,Hải Phòng,2024-04-17
+CUS_02222,Khách hàng 02222,Mới,Đà Nẵng,2023-01-29
+CUS_02223,Khách hàng 02223,VIP,Bình Dương,2023-03-12
+CUS_02224,Khách hàng 02224,VIP,TP.HCM,2024-10-23
+CUS_02225,Khách hàng 02225,VIP,Hà Nội,2024-08-07
+CUS_02226,Khách hàng 02226,Thường xuyên,Cần Thơ,2024-10-14
+CUS_02227,Khách hàng 02227,Thường xuyên,Cần Thơ,2023-10-19
+CUS_02228,Khách hàng 02228,Thường xuyên,An Giang,2022-01-31
+CUS_02229,Khách hàng 02229,Mới,Cần Thơ,2024-07-31
+CUS_02230,Khách hàng 02230,Mới,Đà Nẵng,2022-12-20
+CUS_02231,Khách hàng 02231,Mới,Cần Thơ,2022-04-09
+CUS_02232,Khách hàng 02232,Mới,Hải Phòng,2023-10-22
+CUS_02233,Khách hàng 02233,Thường xuyên,Bình Dương,2022-05-14
+CUS_02234,Khách hàng 02234,Mới,An Giang,2023-10-15
+CUS_02235,Khách hàng 02235,Thường xuyên,Bình Dương,2024-08-13
+CUS_02236,Khách hàng 02236,Thường xuyên,An Giang,2022-08-15
+CUS_02237,Khách hàng 02237,Doanh nghiệp,Hải Phòng,2024-05-02
+CUS_02238,Khách hàng 02238,Thường xuyên,Bình Dương,2023-07-10
+CUS_02239,Khách hàng 02239,Thường xuyên,TP.HCM,2023-05-02
+CUS_02240,Khách hàng 02240,Mới,Bình Dương,2024-09-23
+CUS_02241,Khách hàng 02241,Mới,Cần Thơ,2023-04-02
+CUS_02242,Khách hàng 02242,Mới,Cần Thơ,2024-10-29
+CUS_02243,Khách hàng 02243,VIP,An Giang,2023-08-09
+CUS_02244,Khách hàng 02244,Doanh nghiệp,Hải Phòng,2022-06-02
+CUS_02245,Khách hàng 02245,Mới,Hải Phòng,2024-11-05
+CUS_02246,Khách hàng 02246,Mới,Bình Dương,2022-03-13
+CUS_02247,Khách hàng 02247,Mới,Nha Trang,2022-05-10
+CUS_02248,Khách hàng 02248,Mới,Hà Nội,2024-01-01
+CUS_02249,Khách hàng 02249,Mới,Hà Nội,2025-01-01
+CUS_02250,Khách hàng 02250,Thường xuyên,TP.HCM,2023-03-13
+CUS_02251,Khách hàng 02251,Doanh nghiệp,Hà Nội,2024-02-18
+CUS_02252,Khách hàng 02252,VIP,Hải Phòng,2024-07-16
+CUS_02253,Khách hàng 02253,Thường xuyên,TP.HCM,2022-04-15
+CUS_02254,Khách hàng 02254,Thường xuyên,An Giang,2022-06-17
+CUS_02255,Khách hàng 02255,Thường xuyên,TP.HCM,2022-09-23
+CUS_02256,Khách hàng 02256,Thường xuyên,Cần Thơ,2024-10-30
+CUS_02257,Khách hàng 02257,Thường xuyên,Hà Nội,2023-12-09
+CUS_02258,Khách hàng 02258,Mới,Hải Phòng,2022-06-09
+CUS_02259,Khách hàng 02259,Mới,Đà Nẵng,2022-12-01
+CUS_02260,Khách hàng 02260,Thường xuyên,Cần Thơ,2024-08-27
+CUS_02261,Khách hàng 02261,Thường xuyên,Nha Trang,2024-01-07
+CUS_02262,Khách hàng 02262,Thường xuyên,TP.HCM,2023-02-10
+CUS_02263,Khách hàng 02263,Thường xuyên,An Giang,2023-01-12
+CUS_02264,Khách hàng 02264,Thường xuyên,TP.HCM,2022-06-16
+CUS_02265,Khách hàng 02265,Doanh nghiệp,TP.HCM,2022-01-13
+CUS_02266,Khách hàng 02266,VIP,Nha Trang,2024-06-14
+CUS_02267,Khách hàng 02267,Doanh nghiệp,Nha Trang,2023-02-03
+CUS_02268,Khách hàng 02268,Mới,Cần Thơ,2022-08-20
+CUS_02269,Khách hàng 02269,Mới,Bình Dương,2024-02-23
+CUS_02270,Khách hàng 02270,Thường xuyên,Bình Dương,2023-06-06
+CUS_02271,Khách hàng 02271,Mới,Hà Nội,2024-12-26
+CUS_02272,Khách hàng 02272,VIP,Cần Thơ,2022-05-30
+CUS_02273,Khách hàng 02273,Thường xuyên,Hải Phòng,2024-06-29
+CUS_02274,Khách hàng 02274,Thường xuyên,Hà Nội,2024-06-29
+CUS_02275,Khách hàng 02275,Mới,Hải Phòng,2023-06-08
+CUS_02276,Khách hàng 02276,Mới,Nha Trang,2022-07-15
+CUS_02277,Khách hàng 02277,Mới,Đà Nẵng,2024-09-26
+CUS_02278,Khách hàng 02278,Mới,Hải Phòng,2022-06-18
+CUS_02279,Khách hàng 02279,Thường xuyên,Hà Nội,2022-03-12
+CUS_02280,Khách hàng 02280,Thường xuyên,Đà Nẵng,2023-08-13
+CUS_02281,Khách hàng 02281,Mới,TP.HCM,2024-05-07
+CUS_02282,Khách hàng 02282,Thường xuyên,Đà Nẵng,2022-03-15
+CUS_02283,Khách hàng 02283,Thường xuyên,Hải Phòng,2022-06-28
+CUS_02284,Khách hàng 02284,Mới,Hải Phòng,2022-10-29
+CUS_02285,Khách hàng 02285,Mới,An Giang,2022-03-31
+CUS_02286,Khách hàng 02286,Doanh nghiệp,An Giang,2022-06-03
+CUS_02287,Khách hàng 02287,Thường xuyên,Đà Nẵng,2023-03-26
+CUS_02288,Khách hàng 02288,Mới,Nha Trang,2023-08-13
+CUS_02289,Khách hàng 02289,Thường xuyên,Cần Thơ,2023-03-26
+CUS_02290,Khách hàng 02290,Thường xuyên,Cần Thơ,2022-12-23
+CUS_02291,Khách hàng 02291,Mới,Nha Trang,2022-08-07
+CUS_02292,Khách hàng 02292,Thường xuyên,Đà Nẵng,2024-01-07
+CUS_02293,Khách hàng 02293,Mới,Hải Phòng,2024-08-20
+CUS_02294,Khách hàng 02294,Mới,Hà Nội,2022-09-03
+CUS_02295,Khách hàng 02295,Thường xuyên,An Giang,2024-06-26
+CUS_02296,Khách hàng 02296,Mới,Cần Thơ,2024-12-14
+CUS_02297,Khách hàng 02297,VIP,TP.HCM,2022-01-05
+CUS_02298,Khách hàng 02298,Doanh nghiệp,Đà Nẵng,2022-07-12
+CUS_02299,Khách hàng 02299,Mới,Hải Phòng,2023-06-15
+CUS_02300,Khách hàng 02300,Thường xuyên,Cần Thơ,2023-02-17
+CUS_02301,Khách hàng 02301,Mới,TP.HCM,2024-10-26
+CUS_02302,Khách hàng 02302,VIP,Hải Phòng,2022-11-21
+CUS_02303,Khách hàng 02303,Thường xuyên,Hà Nội,2022-09-27
+CUS_02304,Khách hàng 02304,Mới,An Giang,2023-02-05
+CUS_02305,Khách hàng 02305,VIP,Hà Nội,2024-10-26
+CUS_02306,Khách hàng 02306,Mới,Bình Dương,2022-12-09
+CUS_02307,Khách hàng 02307,Mới,Hà Nội,2023-06-17
+CUS_02308,Khách hàng 02308,Thường xuyên,Nha Trang,2023-08-04
+CUS_02309,Khách hàng 02309,Mới,Hải Phòng,2023-07-11
+CUS_02310,Khách hàng 02310,VIP,Đà Nẵng,2023-05-11
+CUS_02311,Khách hàng 02311,VIP,Bình Dương,2022-12-12
+CUS_02312,Khách hàng 02312,VIP,Hà Nội,2022-01-30
+CUS_02313,Khách hàng 02313,Thường xuyên,Đà Nẵng,2022-02-19
+CUS_02314,Khách hàng 02314,VIP,Bình Dương,2022-02-15
+CUS_02315,Khách hàng 02315,Thường xuyên,Nha Trang,2023-08-28
+CUS_02316,Khách hàng 02316,Mới,Hải Phòng,2023-03-08
+CUS_02317,Khách hàng 02317,VIP,Đà Nẵng,2022-08-05
+CUS_02318,Khách hàng 02318,Mới,Cần Thơ,2023-06-13
+CUS_02319,Khách hàng 02319,Mới,Hà Nội,2023-10-08
+CUS_02320,Khách hàng 02320,Thường xuyên,Bình Dương,2023-05-13
+CUS_02321,Khách hàng 02321,Thường xuyên,TP.HCM,2024-08-13
+CUS_02322,Khách hàng 02322,Thường xuyên,Nha Trang,2022-10-22
+CUS_02323,Khách hàng 02323,Thường xuyên,Đà Nẵng,2024-12-04
+CUS_02324,Khách hàng 02324,VIP,Hải Phòng,2023-07-05
+CUS_02325,Khách hàng 02325,Mới,Nha Trang,2023-05-24
+CUS_02326,Khách hàng 02326,Doanh nghiệp,Hải Phòng,2023-01-06
+CUS_02327,Khách hàng 02327,Doanh nghiệp,TP.HCM,2024-03-25
+CUS_02328,Khách hàng 02328,Mới,Cần Thơ,2024-09-03
+CUS_02329,Khách hàng 02329,Mới,TP.HCM,2024-04-26
+CUS_02330,Khách hàng 02330,Thường xuyên,Cần Thơ,2022-07-21
+CUS_02331,Khách hàng 02331,Mới,Cần Thơ,2024-03-10
+CUS_02332,Khách hàng 02332,Mới,Hà Nội,2022-02-02
+CUS_02333,Khách hàng 02333,Thường xuyên,Đà Nẵng,2024-10-30
+CUS_02334,Khách hàng 02334,Thường xuyên,Hà Nội,2023-10-30
+CUS_02335,Khách hàng 02335,Mới,Đà Nẵng,2023-09-04
+CUS_02336,Khách hàng 02336,Mới,Hà Nội,2024-05-18
+CUS_02337,Khách hàng 02337,Mới,An Giang,2023-11-05
+CUS_02338,Khách hàng 02338,Thường xuyên,Hải Phòng,2023-08-03
+CUS_02339,Khách hàng 02339,Thường xuyên,An Giang,2024-05-04
+CUS_02340,Khách hàng 02340,Thường xuyên,TP.HCM,2023-08-30
+CUS_02341,Khách hàng 02341,Thường xuyên,Bình Dương,2024-10-28
+CUS_02342,Khách hàng 02342,Thường xuyên,Đà Nẵng,2024-01-28
+CUS_02343,Khách hàng 02343,VIP,Nha Trang,2022-06-12
+CUS_02344,Khách hàng 02344,Thường xuyên,Nha Trang,2023-08-11
+CUS_02345,Khách hàng 02345,Thường xuyên,Hải Phòng,2022-11-17
+CUS_02346,Khách hàng 02346,Mới,Bình Dương,2024-03-22
+CUS_02347,Khách hàng 02347,Thường xuyên,Đà Nẵng,2024-11-23
+CUS_02348,Khách hàng 02348,Mới,Bình Dương,2023-10-11
+CUS_02349,Khách hàng 02349,Thường xuyên,Hải Phòng,2023-08-31
+CUS_02350,Khách hàng 02350,Mới,Cần Thơ,2023-08-28
+CUS_02351,Khách hàng 02351,Mới,Bình Dương,2024-11-04
+CUS_02352,Khách hàng 02352,Mới,An Giang,2022-08-28
+CUS_02353,Khách hàng 02353,Mới,Bình Dương,2024-12-17
+CUS_02354,Khách hàng 02354,Mới,Đà Nẵng,2022-04-07
+CUS_02355,Khách hàng 02355,Thường xuyên,TP.HCM,2023-08-15
+CUS_02356,Khách hàng 02356,Thường xuyên,TP.HCM,2022-08-27
+CUS_02357,Khách hàng 02357,Mới,Đà Nẵng,2022-02-12
+CUS_02358,Khách hàng 02358,Doanh nghiệp,Hà Nội,2023-12-29
+CUS_02359,Khách hàng 02359,Mới,Đà Nẵng,2023-09-05
+CUS_02360,Khách hàng 02360,Mới,TP.HCM,2023-01-20
+CUS_02361,Khách hàng 02361,VIP,An Giang,2023-12-25
+CUS_02362,Khách hàng 02362,Mới,Cần Thơ,2022-09-28
+CUS_02363,Khách hàng 02363,Mới,An Giang,2023-10-29
+CUS_02364,Khách hàng 02364,Mới,Bình Dương,2022-06-26
+CUS_02365,Khách hàng 02365,Thường xuyên,Hà Nội,2022-01-20
+CUS_02366,Khách hàng 02366,Thường xuyên,Bình Dương,2024-12-14
+CUS_02367,Khách hàng 02367,Mới,Cần Thơ,2023-05-08
+CUS_02368,Khách hàng 02368,Thường xuyên,Hải Phòng,2023-12-01
+CUS_02369,Khách hàng 02369,VIP,Cần Thơ,2024-02-18
+CUS_02370,Khách hàng 02370,Thường xuyên,Bình Dương,2024-07-13
+CUS_02371,Khách hàng 02371,Doanh nghiệp,Hải Phòng,2024-11-07
+CUS_02372,Khách hàng 02372,Thường xuyên,Nha Trang,2022-05-08
+CUS_02373,Khách hàng 02373,Mới,Nha Trang,2024-09-10
+CUS_02374,Khách hàng 02374,Thường xuyên,An Giang,2024-03-15
+CUS_02375,Khách hàng 02375,Doanh nghiệp,Đà Nẵng,2022-07-06
+CUS_02376,Khách hàng 02376,Mới,TP.HCM,2022-09-24
+CUS_02377,Khách hàng 02377,Thường xuyên,Bình Dương,2023-10-29
+CUS_02378,Khách hàng 02378,Thường xuyên,Đà Nẵng,2023-10-23
+CUS_02379,Khách hàng 02379,Thường xuyên,Cần Thơ,2022-03-21
+CUS_02380,Khách hàng 02380,Mới,An Giang,2022-11-12
+CUS_02381,Khách hàng 02381,Thường xuyên,Bình Dương,2024-11-17
+CUS_02382,Khách hàng 02382,Thường xuyên,Hà Nội,2022-06-29
+CUS_02383,Khách hàng 02383,Thường xuyên,An Giang,2023-05-13
+CUS_02384,Khách hàng 02384,Thường xuyên,Hải Phòng,2024-09-11
+CUS_02385,Khách hàng 02385,VIP,Hà Nội,2022-10-29
+CUS_02386,Khách hàng 02386,Mới,Hải Phòng,2024-07-28
+CUS_02387,Khách hàng 02387,Mới,Hải Phòng,2024-10-13
+CUS_02388,Khách hàng 02388,Mới,Hà Nội,2024-10-03
+CUS_02389,Khách hàng 02389,Thường xuyên,Bình Dương,2023-10-07
+CUS_02390,Khách hàng 02390,Mới,Đà Nẵng,2022-03-15
+CUS_02391,Khách hàng 02391,Thường xuyên,Bình Dương,2024-07-16
+CUS_02392,Khách hàng 02392,VIP,TP.HCM,2024-10-14
+CUS_02393,Khách hàng 02393,Thường xuyên,Bình Dương,2024-02-25
+CUS_02394,Khách hàng 02394,Mới,Hải Phòng,2023-10-15
+CUS_02395,Khách hàng 02395,Thường xuyên,Hải Phòng,2022-03-21
+CUS_02396,Khách hàng 02396,Doanh nghiệp,Bình Dương,2023-08-27
+CUS_02397,Khách hàng 02397,Thường xuyên,An Giang,2024-07-15
+CUS_02398,Khách hàng 02398,Thường xuyên,An Giang,2024-12-23
+CUS_02399,Khách hàng 02399,Mới,Hà Nội,2023-09-06
+CUS_02400,Khách hàng 02400,VIP,An Giang,2023-02-04
+CUS_02401,Khách hàng 02401,Mới,Cần Thơ,2024-08-05
+CUS_02402,Khách hàng 02402,Doanh nghiệp,An Giang,2022-01-14
+CUS_02403,Khách hàng 02403,VIP,An Giang,2024-12-23
+CUS_02404,Khách hàng 02404,Mới,An Giang,2024-08-15
+CUS_02405,Khách hàng 02405,Thường xuyên,Đà Nẵng,2023-02-18
+CUS_02406,Khách hàng 02406,Thường xuyên,Cần Thơ,2023-03-08
+CUS_02407,Khách hàng 02407,Thường xuyên,Nha Trang,2023-06-05
+CUS_02408,Khách hàng 02408,Mới,Hà Nội,2024-05-11
+CUS_02409,Khách hàng 02409,Thường xuyên,Bình Dương,2022-05-18
+CUS_02410,Khách hàng 02410,Mới,Hà Nội,2024-10-23
+CUS_02411,Khách hàng 02411,Thường xuyên,Bình Dương,2022-09-18
+CUS_02412,Khách hàng 02412,Doanh nghiệp,TP.HCM,2023-08-16
+CUS_02413,Khách hàng 02413,Mới,Hà Nội,2022-04-17
+CUS_02414,Khách hàng 02414,Mới,TP.HCM,2024-12-07
+CUS_02415,Khách hàng 02415,Mới,Đà Nẵng,2024-10-15
+CUS_02416,Khách hàng 02416,Mới,Hải Phòng,2024-08-14
+CUS_02417,Khách hàng 02417,Mới,Hà Nội,2023-01-15
+CUS_02418,Khách hàng 02418,VIP,Nha Trang,2023-06-07
+CUS_02419,Khách hàng 02419,Thường xuyên,Cần Thơ,2022-06-09
+CUS_02420,Khách hàng 02420,Mới,Bình Dương,2024-01-08
+CUS_02421,Khách hàng 02421,Thường xuyên,TP.HCM,2024-11-26
+CUS_02422,Khách hàng 02422,Doanh nghiệp,Hải Phòng,2022-09-05
+CUS_02423,Khách hàng 02423,Mới,TP.HCM,2022-11-22
+CUS_02424,Khách hàng 02424,Mới,Cần Thơ,2024-04-27
+CUS_02425,Khách hàng 02425,Thường xuyên,TP.HCM,2024-12-09
+CUS_02426,Khách hàng 02426,VIP,TP.HCM,2024-07-11
+CUS_02427,Khách hàng 02427,Thường xuyên,Nha Trang,2022-08-26
+CUS_02428,Khách hàng 02428,Mới,Hải Phòng,2024-08-13
+CUS_02429,Khách hàng 02429,Thường xuyên,Cần Thơ,2023-04-16
+CUS_02430,Khách hàng 02430,Doanh nghiệp,Nha Trang,2025-01-04
+CUS_02431,Khách hàng 02431,Thường xuyên,TP.HCM,2022-05-11
+CUS_02432,Khách hàng 02432,Mới,Nha Trang,2024-07-31
+CUS_02433,Khách hàng 02433,Thường xuyên,Nha Trang,2024-05-11
+CUS_02434,Khách hàng 02434,Mới,An Giang,2022-07-08
+CUS_02435,Khách hàng 02435,Thường xuyên,An Giang,2024-09-10
+CUS_02436,Khách hàng 02436,Thường xuyên,TP.HCM,2024-09-25
+CUS_02437,Khách hàng 02437,Mới,An Giang,2023-08-10
+CUS_02438,Khách hàng 02438,Thường xuyên,Bình Dương,2022-05-21
+CUS_02439,Khách hàng 02439,VIP,An Giang,2023-01-28
+CUS_02440,Khách hàng 02440,Mới,TP.HCM,2022-08-09
+CUS_02441,Khách hàng 02441,Thường xuyên,Nha Trang,2022-11-22
+CUS_02442,Khách hàng 02442,Mới,Hà Nội,2023-07-23
+CUS_02443,Khách hàng 02443,VIP,Bình Dương,2024-07-10
+CUS_02444,Khách hàng 02444,VIP,Nha Trang,2023-06-03
+CUS_02445,Khách hàng 02445,Thường xuyên,TP.HCM,2022-03-19
+CUS_02446,Khách hàng 02446,Thường xuyên,Hà Nội,2024-05-05
+CUS_02447,Khách hàng 02447,VIP,Cần Thơ,2023-02-03
+CUS_02448,Khách hàng 02448,VIP,Hải Phòng,2022-10-24
+CUS_02449,Khách hàng 02449,Mới,TP.HCM,2022-07-05
+CUS_02450,Khách hàng 02450,Mới,Bình Dương,2024-06-13
+CUS_02451,Khách hàng 02451,VIP,Hà Nội,2024-05-21
+CUS_02452,Khách hàng 02452,Thường xuyên,Hải Phòng,2022-08-13
+CUS_02453,Khách hàng 02453,VIP,Hải Phòng,2023-01-27
+CUS_02454,Khách hàng 02454,VIP,Đà Nẵng,2023-06-01
+CUS_02455,Khách hàng 02455,Thường xuyên,Nha Trang,2023-11-24
+CUS_02456,Khách hàng 02456,Mới,Cần Thơ,2022-08-30
+CUS_02457,Khách hàng 02457,Mới,An Giang,2024-10-12
+CUS_02458,Khách hàng 02458,Mới,Cần Thơ,2022-05-19
+CUS_02459,Khách hàng 02459,Mới,Bình Dương,2024-10-03
+CUS_02460,Khách hàng 02460,Mới,Hà Nội,2022-11-08
+CUS_02461,Khách hàng 02461,Doanh nghiệp,Hải Phòng,2022-03-14
+CUS_02462,Khách hàng 02462,Thường xuyên,An Giang,2024-08-11
+CUS_02463,Khách hàng 02463,Mới,Đà Nẵng,2022-01-17
+CUS_02464,Khách hàng 02464,Thường xuyên,Hải Phòng,2024-01-02
+CUS_02465,Khách hàng 02465,Thường xuyên,TP.HCM,2023-04-09
+CUS_02466,Khách hàng 02466,Thường xuyên,An Giang,2024-08-02
+CUS_02467,Khách hàng 02467,Mới,Hà Nội,2024-06-10
+CUS_02468,Khách hàng 02468,Thường xuyên,An Giang,2024-11-17
+CUS_02469,Khách hàng 02469,Thường xuyên,Bình Dương,2023-10-09
+CUS_02470,Khách hàng 02470,Thường xuyên,Cần Thơ,2022-01-23
+CUS_02471,Khách hàng 02471,Mới,Hải Phòng,2024-03-04
+CUS_02472,Khách hàng 02472,Doanh nghiệp,Hải Phòng,2022-12-18
+CUS_02473,Khách hàng 02473,VIP,TP.HCM,2023-11-29
+CUS_02474,Khách hàng 02474,Mới,TP.HCM,2024-05-12
+CUS_02475,Khách hàng 02475,Mới,TP.HCM,2023-05-13
+CUS_02476,Khách hàng 02476,Mới,Bình Dương,2024-04-12
+CUS_02477,Khách hàng 02477,VIP,TP.HCM,2022-04-29
+CUS_02478,Khách hàng 02478,Mới,Hà Nội,2023-05-14
+CUS_02479,Khách hàng 02479,Mới,TP.HCM,2023-04-24
+CUS_02480,Khách hàng 02480,VIP,Nha Trang,2022-09-06
+CUS_02481,Khách hàng 02481,Mới,Đà Nẵng,2024-11-01
+CUS_02482,Khách hàng 02482,Mới,Hà Nội,2022-01-17
+CUS_02483,Khách hàng 02483,Thường xuyên,Đà Nẵng,2024-06-15
+CUS_02484,Khách hàng 02484,Thường xuyên,Nha Trang,2022-12-19
+CUS_02485,Khách hàng 02485,Thường xuyên,Cần Thơ,2024-05-05
+CUS_02486,Khách hàng 02486,Doanh nghiệp,Cần Thơ,2023-07-06
+CUS_02487,Khách hàng 02487,Thường xuyên,An Giang,2023-07-18
+CUS_02488,Khách hàng 02488,Mới,Đà Nẵng,2024-04-28
+CUS_02489,Khách hàng 02489,Mới,Hải Phòng,2024-04-30
+CUS_02490,Khách hàng 02490,Thường xuyên,Đà Nẵng,2023-12-07
+CUS_02491,Khách hàng 02491,Mới,Hà Nội,2022-12-21
+CUS_02492,Khách hàng 02492,VIP,Nha Trang,2024-01-30
+CUS_02493,Khách hàng 02493,Thường xuyên,Hà Nội,2022-10-05
+CUS_02494,Khách hàng 02494,Thường xuyên,TP.HCM,2022-03-20
+CUS_02495,Khách hàng 02495,Thường xuyên,Bình Dương,2022-01-14
+CUS_02496,Khách hàng 02496,Doanh nghiệp,Cần Thơ,2024-03-03
+CUS_02497,Khách hàng 02497,Thường xuyên,Bình Dương,2023-06-16
+CUS_02498,Khách hàng 02498,Thường xuyên,TP.HCM,2024-02-01
+CUS_02499,Khách hàng 02499,Thường xuyên,Đà Nẵng,2022-01-22
+CUS_02500,Khách hàng 02500,VIP,Đà Nẵng,2023-05-07
+CUS_02501,Khách hàng 02501,Thường xuyên,Đà Nẵng,2024-08-14
+CUS_02502,Khách hàng 02502,Mới,An Giang,2024-04-10
+CUS_02503,Khách hàng 02503,Mới,Đà Nẵng,2024-11-09
+CUS_02504,Khách hàng 02504,Mới,TP.HCM,2023-04-12
+CUS_02505,Khách hàng 02505,Thường xuyên,Hà Nội,2022-03-24
+CUS_02506,Khách hàng 02506,VIP,Hà Nội,2022-05-03
+CUS_02507,Khách hàng 02507,Thường xuyên,An Giang,2023-02-16
+CUS_02508,Khách hàng 02508,Mới,An Giang,2024-03-24
+CUS_02509,Khách hàng 02509,Mới,Đà Nẵng,2024-02-01
+CUS_02510,Khách hàng 02510,Mới,Bình Dương,2023-11-03
+CUS_02511,Khách hàng 02511,Mới,Nha Trang,2022-01-08
+CUS_02512,Khách hàng 02512,Thường xuyên,Bình Dương,2023-10-02
+CUS_02513,Khách hàng 02513,Thường xuyên,Bình Dương,2022-06-28
+CUS_02514,Khách hàng 02514,Mới,Cần Thơ,2022-07-15
+CUS_02515,Khách hàng 02515,Thường xuyên,Hà Nội,2022-08-31
+CUS_02516,Khách hàng 02516,Thường xuyên,Nha Trang,2024-05-19
+CUS_02517,Khách hàng 02517,Thường xuyên,Hà Nội,2023-08-10
+CUS_02518,Khách hàng 02518,Thường xuyên,Hà Nội,2024-07-10
+CUS_02519,Khách hàng 02519,Mới,An Giang,2024-04-19
+CUS_02520,Khách hàng 02520,Mới,Đà Nẵng,2023-03-21
+CUS_02521,Khách hàng 02521,Thường xuyên,Hải Phòng,2024-11-21
+CUS_02522,Khách hàng 02522,Mới,Hải Phòng,2024-03-21
+CUS_02523,Khách hàng 02523,Mới,Đà Nẵng,2024-10-27
+CUS_02524,Khách hàng 02524,Thường xuyên,An Giang,2024-10-17
+CUS_02525,Khách hàng 02525,Thường xuyên,Nha Trang,2023-05-05
+CUS_02526,Khách hàng 02526,Thường xuyên,Đà Nẵng,2023-02-28
+CUS_02527,Khách hàng 02527,Thường xuyên,Cần Thơ,2022-01-08
+CUS_02528,Khách hàng 02528,Thường xuyên,Cần Thơ,2023-07-02
+CUS_02529,Khách hàng 02529,Mới,Bình Dương,2023-02-18
+CUS_02530,Khách hàng 02530,Thường xuyên,Hải Phòng,2024-04-30
+CUS_02531,Khách hàng 02531,Thường xuyên,An Giang,2022-12-28
+CUS_02532,Khách hàng 02532,Mới,Cần Thơ,2023-10-09
+CUS_02533,Khách hàng 02533,Mới,Bình Dương,2024-02-15
+CUS_02534,Khách hàng 02534,Thường xuyên,Hà Nội,2023-11-17
+CUS_02535,Khách hàng 02535,Doanh nghiệp,Hải Phòng,2022-06-29
+CUS_02536,Khách hàng 02536,VIP,An Giang,2023-01-13
+CUS_02537,Khách hàng 02537,Thường xuyên,Hải Phòng,2024-12-15
+CUS_02538,Khách hàng 02538,Mới,Cần Thơ,2022-08-22
+CUS_02539,Khách hàng 02539,Thường xuyên,Nha Trang,2023-12-16
+CUS_02540,Khách hàng 02540,Thường xuyên,TP.HCM,2024-07-23
+CUS_02541,Khách hàng 02541,VIP,Đà Nẵng,2023-12-09
+CUS_02542,Khách hàng 02542,Thường xuyên,Bình Dương,2023-01-23
+CUS_02543,Khách hàng 02543,Mới,Cần Thơ,2024-12-19
+CUS_02544,Khách hàng 02544,Thường xuyên,TP.HCM,2022-07-07
+CUS_02545,Khách hàng 02545,Thường xuyên,Cần Thơ,2022-04-23
+CUS_02546,Khách hàng 02546,Thường xuyên,Cần Thơ,2023-06-23
+CUS_02547,Khách hàng 02547,Mới,Cần Thơ,2024-07-01
+CUS_02548,Khách hàng 02548,Doanh nghiệp,An Giang,2024-08-06
+CUS_02549,Khách hàng 02549,Thường xuyên,Nha Trang,2023-05-17
+CUS_02550,Khách hàng 02550,Thường xuyên,Hà Nội,2024-02-26
+CUS_02551,Khách hàng 02551,VIP,An Giang,2023-12-10
+CUS_02552,Khách hàng 02552,Mới,Hải Phòng,2024-09-18
+CUS_02553,Khách hàng 02553,Thường xuyên,Hải Phòng,2023-07-14
+CUS_02554,Khách hàng 02554,Mới,Bình Dương,2024-10-29
+CUS_02555,Khách hàng 02555,Thường xuyên,Cần Thơ,2024-12-13
+CUS_02556,Khách hàng 02556,Mới,Đà Nẵng,2023-02-13
+CUS_02557,Khách hàng 02557,Doanh nghiệp,TP.HCM,2023-09-07
+CUS_02558,Khách hàng 02558,Thường xuyên,Cần Thơ,2024-06-29
+CUS_02559,Khách hàng 02559,Thường xuyên,Nha Trang,2023-07-07
+CUS_02560,Khách hàng 02560,Mới,An Giang,2023-03-13
+CUS_02561,Khách hàng 02561,Mới,Bình Dương,2023-07-09
+CUS_02562,Khách hàng 02562,Doanh nghiệp,An Giang,2024-12-24
+CUS_02563,Khách hàng 02563,Mới,Đà Nẵng,2022-08-13
+CUS_02564,Khách hàng 02564,Thường xuyên,Đà Nẵng,2024-11-19
+CUS_02565,Khách hàng 02565,VIP,Nha Trang,2024-09-19
+CUS_02566,Khách hàng 02566,Thường xuyên,Nha Trang,2023-04-28
+CUS_02567,Khách hàng 02567,VIP,Cần Thơ,2022-01-19
+CUS_02568,Khách hàng 02568,Mới,Bình Dương,2024-08-24
+CUS_02569,Khách hàng 02569,Thường xuyên,Hà Nội,2024-02-28
+CUS_02570,Khách hàng 02570,Mới,Hà Nội,2024-07-22
+CUS_02571,Khách hàng 02571,Thường xuyên,Bình Dương,2023-05-06
+CUS_02572,Khách hàng 02572,Mới,Nha Trang,2023-06-17
+CUS_02573,Khách hàng 02573,Mới,Hà Nội,2023-09-18
+CUS_02574,Khách hàng 02574,Mới,Đà Nẵng,2024-05-25
+CUS_02575,Khách hàng 02575,Thường xuyên,Cần Thơ,2022-09-29
+CUS_02576,Khách hàng 02576,Thường xuyên,Đà Nẵng,2022-06-11
+CUS_02577,Khách hàng 02577,Thường xuyên,Bình Dương,2024-06-12
+CUS_02578,Khách hàng 02578,VIP,Nha Trang,2024-04-25
+CUS_02579,Khách hàng 02579,Thường xuyên,Nha Trang,2022-11-09
+CUS_02580,Khách hàng 02580,Mới,Hải Phòng,2024-11-11
+CUS_02581,Khách hàng 02581,Mới,Bình Dương,2022-01-17
+CUS_02582,Khách hàng 02582,Thường xuyên,Hải Phòng,2022-02-12
+CUS_02583,Khách hàng 02583,Thường xuyên,Cần Thơ,2024-11-04
+CUS_02584,Khách hàng 02584,Mới,Bình Dương,2024-07-18
+CUS_02585,Khách hàng 02585,Thường xuyên,Nha Trang,2024-07-09
+CUS_02586,Khách hàng 02586,Thường xuyên,Nha Trang,2024-09-17
+CUS_02587,Khách hàng 02587,VIP,TP.HCM,2024-08-26
+CUS_02588,Khách hàng 02588,Mới,Nha Trang,2023-04-02
+CUS_02589,Khách hàng 02589,Thường xuyên,Đà Nẵng,2024-05-24
+CUS_02590,Khách hàng 02590,Thường xuyên,TP.HCM,2022-02-03
+CUS_02591,Khách hàng 02591,Mới,Hà Nội,2024-10-26
+CUS_02592,Khách hàng 02592,VIP,An Giang,2023-06-28
+CUS_02593,Khách hàng 02593,Thường xuyên,Bình Dương,2024-01-15
+CUS_02594,Khách hàng 02594,Thường xuyên,Nha Trang,2022-08-11
+CUS_02595,Khách hàng 02595,Thường xuyên,Cần Thơ,2023-06-15
+CUS_02596,Khách hàng 02596,Mới,An Giang,2024-12-01
+CUS_02597,Khách hàng 02597,Doanh nghiệp,Bình Dương,2023-01-27
+CUS_02598,Khách hàng 02598,Thường xuyên,Nha Trang,2024-06-28
+CUS_02599,Khách hàng 02599,Mới,Cần Thơ,2023-09-04
+CUS_02600,Khách hàng 02600,Thường xuyên,Cần Thơ,2024-09-23
+CUS_02601,Khách hàng 02601,Thường xuyên,Hà Nội,2022-11-19
+CUS_02602,Khách hàng 02602,Mới,Cần Thơ,2023-08-04
+CUS_02603,Khách hàng 02603,Mới,Hải Phòng,2023-07-27
+CUS_02604,Khách hàng 02604,Mới,TP.HCM,2023-05-31
+CUS_02605,Khách hàng 02605,Thường xuyên,Nha Trang,2022-11-08
+CUS_02606,Khách hàng 02606,Thường xuyên,Hà Nội,2023-09-12
+CUS_02607,Khách hàng 02607,Thường xuyên,An Giang,2022-02-27
+CUS_02608,Khách hàng 02608,Thường xuyên,TP.HCM,2023-05-24
+CUS_02609,Khách hàng 02609,Mới,Cần Thơ,2022-05-05
+CUS_02610,Khách hàng 02610,VIP,Nha Trang,2024-06-30
+CUS_02611,Khách hàng 02611,Doanh nghiệp,Nha Trang,2023-12-18
+CUS_02612,Khách hàng 02612,Thường xuyên,Nha Trang,2025-01-03
+CUS_02613,Khách hàng 02613,VIP,TP.HCM,2024-11-27
+CUS_02614,Khách hàng 02614,Thường xuyên,An Giang,2023-02-04
+CUS_02615,Khách hàng 02615,Mới,TP.HCM,2023-10-15
+CUS_02616,Khách hàng 02616,Thường xuyên,Hà Nội,2023-11-16
+CUS_02617,Khách hàng 02617,Thường xuyên,TP.HCM,2022-12-08
+CUS_02618,Khách hàng 02618,Doanh nghiệp,Cần Thơ,2022-04-08
+CUS_02619,Khách hàng 02619,Thường xuyên,Đà Nẵng,2024-02-18
+CUS_02620,Khách hàng 02620,Thường xuyên,Nha Trang,2024-05-30
+CUS_02621,Khách hàng 02621,Thường xuyên,Hà Nội,2022-07-11
+CUS_02622,Khách hàng 02622,Thường xuyên,Hà Nội,2024-05-28
+CUS_02623,Khách hàng 02623,Thường xuyên,Đà Nẵng,2024-04-16
+CUS_02624,Khách hàng 02624,Thường xuyên,An Giang,2022-02-21
+CUS_02625,Khách hàng 02625,Thường xuyên,Hà Nội,2022-10-24
+CUS_02626,Khách hàng 02626,Mới,Nha Trang,2023-12-06
+CUS_02627,Khách hàng 02627,Mới,Hải Phòng,2023-03-24
+CUS_02628,Khách hàng 02628,Mới,Cần Thơ,2022-01-02
+CUS_02629,Khách hàng 02629,Thường xuyên,Hải Phòng,2024-09-25
+CUS_02630,Khách hàng 02630,Mới,Đà Nẵng,2022-10-01
+CUS_02631,Khách hàng 02631,Thường xuyên,Cần Thơ,2022-12-22
+CUS_02632,Khách hàng 02632,Doanh nghiệp,Bình Dương,2023-09-18
+CUS_02633,Khách hàng 02633,Mới,TP.HCM,2023-02-04
+CUS_02634,Khách hàng 02634,Mới,Bình Dương,2022-04-26
+CUS_02635,Khách hàng 02635,Mới,Cần Thơ,2022-06-15
+CUS_02636,Khách hàng 02636,Thường xuyên,Bình Dương,2022-08-13
+CUS_02637,Khách hàng 02637,Thường xuyên,Hà Nội,2024-05-31
+CUS_02638,Khách hàng 02638,Thường xuyên,An Giang,2023-05-02
+CUS_02639,Khách hàng 02639,Thường xuyên,Hà Nội,2022-06-25
+CUS_02640,Khách hàng 02640,Mới,Đà Nẵng,2024-09-28
+CUS_02641,Khách hàng 02641,Mới,An Giang,2022-08-01
+CUS_02642,Khách hàng 02642,Mới,Hải Phòng,2022-01-28
+CUS_02643,Khách hàng 02643,Thường xuyên,Bình Dương,2023-11-21
+CUS_02644,Khách hàng 02644,Mới,Hải Phòng,2022-04-12
+CUS_02645,Khách hàng 02645,Mới,Nha Trang,2023-04-01
+CUS_02646,Khách hàng 02646,Mới,Đà Nẵng,2022-09-27
+CUS_02647,Khách hàng 02647,Doanh nghiệp,Hải Phòng,2023-04-29
+CUS_02648,Khách hàng 02648,Mới,Nha Trang,2022-08-28
+CUS_02649,Khách hàng 02649,Doanh nghiệp,Bình Dương,2024-11-15
+CUS_02650,Khách hàng 02650,Thường xuyên,Đà Nẵng,2024-06-19
+CUS_02651,Khách hàng 02651,VIP,Cần Thơ,2022-03-04
+CUS_02652,Khách hàng 02652,Mới,Bình Dương,2024-07-12
+CUS_02653,Khách hàng 02653,Mới,Cần Thơ,2024-02-27
+CUS_02654,Khách hàng 02654,Mới,Hải Phòng,2023-06-30
+CUS_02655,Khách hàng 02655,Mới,Hà Nội,2022-08-07
+CUS_02656,Khách hàng 02656,Thường xuyên,An Giang,2023-10-01
+CUS_02657,Khách hàng 02657,Thường xuyên,Đà Nẵng,2022-02-28
+CUS_02658,Khách hàng 02658,Thường xuyên,Nha Trang,2022-09-12
+CUS_02659,Khách hàng 02659,Mới,Cần Thơ,2022-12-22
+CUS_02660,Khách hàng 02660,VIP,Hà Nội,2024-07-01
+CUS_02661,Khách hàng 02661,Mới,Cần Thơ,2022-04-19
+CUS_02662,Khách hàng 02662,Thường xuyên,Cần Thơ,2022-02-19
+CUS_02663,Khách hàng 02663,Mới,Cần Thơ,2022-10-22
+CUS_02664,Khách hàng 02664,Mới,TP.HCM,2022-02-07
+CUS_02665,Khách hàng 02665,Doanh nghiệp,An Giang,2022-05-24
+CUS_02666,Khách hàng 02666,Mới,Hải Phòng,2024-01-05
+CUS_02667,Khách hàng 02667,Thường xuyên,Đà Nẵng,2023-12-01
+CUS_02668,Khách hàng 02668,Mới,Hải Phòng,2023-09-25
+CUS_02669,Khách hàng 02669,Thường xuyên,Hà Nội,2023-07-06
+CUS_02670,Khách hàng 02670,Thường xuyên,Đà Nẵng,2024-04-15
+CUS_02671,Khách hàng 02671,Thường xuyên,Hải Phòng,2024-01-01
+CUS_02672,Khách hàng 02672,VIP,Cần Thơ,2022-12-15
+CUS_02673,Khách hàng 02673,Mới,TP.HCM,2023-10-07
+CUS_02674,Khách hàng 02674,Mới,An Giang,2022-12-14
+CUS_02675,Khách hàng 02675,Mới,Đà Nẵng,2024-03-11
+CUS_02676,Khách hàng 02676,Mới,Nha Trang,2023-03-12
+CUS_02677,Khách hàng 02677,Thường xuyên,An Giang,2024-05-04
+CUS_02678,Khách hàng 02678,Thường xuyên,TP.HCM,2024-05-27
+CUS_02679,Khách hàng 02679,Mới,Bình Dương,2023-09-07
+CUS_02680,Khách hàng 02680,Thường xuyên,Bình Dương,2023-07-21
+CUS_02681,Khách hàng 02681,Thường xuyên,Hải Phòng,2023-11-14
+CUS_02682,Khách hàng 02682,Mới,Bình Dương,2024-12-07
+CUS_02683,Khách hàng 02683,VIP,Hà Nội,2023-09-01
+CUS_02684,Khách hàng 02684,Thường xuyên,Cần Thơ,2022-01-11
+CUS_02685,Khách hàng 02685,Mới,Cần Thơ,2022-11-30
+CUS_02686,Khách hàng 02686,Mới,Cần Thơ,2024-04-03
+CUS_02687,Khách hàng 02687,Mới,Hà Nội,2022-09-23
+CUS_02688,Khách hàng 02688,Thường xuyên,Hà Nội,2023-03-13
+CUS_02689,Khách hàng 02689,Mới,Đà Nẵng,2024-04-04
+CUS_02690,Khách hàng 02690,Mới,Hà Nội,2022-02-21
+CUS_02691,Khách hàng 02691,Mới,An Giang,2024-06-17
+CUS_02692,Khách hàng 02692,Thường xuyên,Hà Nội,2023-06-16
+CUS_02693,Khách hàng 02693,Doanh nghiệp,Hải Phòng,2022-10-15
+CUS_02694,Khách hàng 02694,VIP,TP.HCM,2023-05-01
+CUS_02695,Khách hàng 02695,Mới,Nha Trang,2022-03-31
+CUS_02696,Khách hàng 02696,Thường xuyên,Bình Dương,2023-06-15
+CUS_02697,Khách hàng 02697,Mới,Cần Thơ,2022-03-06
+CUS_02698,Khách hàng 02698,Thường xuyên,Cần Thơ,2022-08-01
+CUS_02699,Khách hàng 02699,Mới,Cần Thơ,2024-11-15
+CUS_02700,Khách hàng 02700,Thường xuyên,Hà Nội,2023-10-06
+CUS_02701,Khách hàng 02701,Mới,Hải Phòng,2024-06-09
+CUS_02702,Khách hàng 02702,Mới,Cần Thơ,2024-09-06
+CUS_02703,Khách hàng 02703,Thường xuyên,Bình Dương,2023-10-07
+CUS_02704,Khách hàng 02704,VIP,Bình Dương,2022-04-15
+CUS_02705,Khách hàng 02705,Thường xuyên,Cần Thơ,2022-07-11
+CUS_02706,Khách hàng 02706,Thường xuyên,An Giang,2023-09-21
+CUS_02707,Khách hàng 02707,Mới,Hải Phòng,2023-12-17
+CUS_02708,Khách hàng 02708,VIP,Đà Nẵng,2024-01-15
+CUS_02709,Khách hàng 02709,Mới,Cần Thơ,2023-11-20
+CUS_02710,Khách hàng 02710,Thường xuyên,Đà Nẵng,2022-12-14
+CUS_02711,Khách hàng 02711,Thường xuyên,Hải Phòng,2022-10-21
+CUS_02712,Khách hàng 02712,Mới,Nha Trang,2022-04-04
+CUS_02713,Khách hàng 02713,Thường xuyên,Nha Trang,2024-01-07
+CUS_02714,Khách hàng 02714,Mới,Hà Nội,2022-09-15
+CUS_02715,Khách hàng 02715,Thường xuyên,Bình Dương,2023-05-11
+CUS_02716,Khách hàng 02716,VIP,Hải Phòng,2023-11-29
+CUS_02717,Khách hàng 02717,Thường xuyên,Hải Phòng,2022-11-16
+CUS_02718,Khách hàng 02718,Mới,Hải Phòng,2024-11-29
+CUS_02719,Khách hàng 02719,Thường xuyên,Cần Thơ,2023-11-27
+CUS_02720,Khách hàng 02720,Thường xuyên,Cần Thơ,2024-07-24
+CUS_02721,Khách hàng 02721,Thường xuyên,Cần Thơ,2022-08-28
+CUS_02722,Khách hàng 02722,Mới,Hải Phòng,2024-03-23
+CUS_02723,Khách hàng 02723,Thường xuyên,Nha Trang,2023-08-08
+CUS_02724,Khách hàng 02724,Thường xuyên,An Giang,2024-10-19
+CUS_02725,Khách hàng 02725,Mới,Cần Thơ,2023-09-21
+CUS_02726,Khách hàng 02726,Mới,Bình Dương,2024-05-08
+CUS_02727,Khách hàng 02727,Thường xuyên,Đà Nẵng,2022-10-11
+CUS_02728,Khách hàng 02728,VIP,Hải Phòng,2023-03-07
+CUS_02729,Khách hàng 02729,Mới,Hà Nội,2023-12-27
+CUS_02730,Khách hàng 02730,Mới,Cần Thơ,2022-12-25
+CUS_02731,Khách hàng 02731,Thường xuyên,Hải Phòng,2023-10-25
+CUS_02732,Khách hàng 02732,Mới,TP.HCM,2022-05-11
+CUS_02733,Khách hàng 02733,Mới,Cần Thơ,2022-05-05
+CUS_02734,Khách hàng 02734,VIP,Cần Thơ,2024-02-24
+CUS_02735,Khách hàng 02735,Thường xuyên,An Giang,2022-06-24
+CUS_02736,Khách hàng 02736,Thường xuyên,Bình Dương,2024-12-23
+CUS_02737,Khách hàng 02737,Thường xuyên,Cần Thơ,2022-05-04
+CUS_02738,Khách hàng 02738,Thường xuyên,An Giang,2023-08-30
+CUS_02739,Khách hàng 02739,Mới,Hải Phòng,2023-11-06
+CUS_02740,Khách hàng 02740,Mới,Hải Phòng,2023-12-17
+CUS_02741,Khách hàng 02741,VIP,Hà Nội,2024-06-18
+CUS_02742,Khách hàng 02742,Thường xuyên,Cần Thơ,2023-10-10
+CUS_02743,Khách hàng 02743,Doanh nghiệp,Đà Nẵng,2022-12-06
+CUS_02744,Khách hàng 02744,Doanh nghiệp,Hải Phòng,2024-01-14
+CUS_02745,Khách hàng 02745,Thường xuyên,An Giang,2023-11-18
+CUS_02746,Khách hàng 02746,Mới,Cần Thơ,2023-07-21
+CUS_02747,Khách hàng 02747,Mới,Hải Phòng,2024-10-06
+CUS_02748,Khách hàng 02748,VIP,TP.HCM,2023-03-11
+CUS_02749,Khách hàng 02749,VIP,Hà Nội,2023-08-02
+CUS_02750,Khách hàng 02750,Doanh nghiệp,Nha Trang,2022-10-09
+CUS_02751,Khách hàng 02751,Thường xuyên,An Giang,2022-11-28
+CUS_02752,Khách hàng 02752,Mới,Nha Trang,2024-01-22
+CUS_02753,Khách hàng 02753,Mới,Hải Phòng,2023-01-22
+CUS_02754,Khách hàng 02754,Mới,Đà Nẵng,2023-02-15
+CUS_02755,Khách hàng 02755,Thường xuyên,Đà Nẵng,2024-03-08
+CUS_02756,Khách hàng 02756,Thường xuyên,Hải Phòng,2022-12-13
+CUS_02757,Khách hàng 02757,Mới,TP.HCM,2023-08-30
+CUS_02758,Khách hàng 02758,Thường xuyên,Hà Nội,2023-06-10
+CUS_02759,Khách hàng 02759,Mới,Đà Nẵng,2024-10-11
+CUS_02760,Khách hàng 02760,VIP,Bình Dương,2022-01-17
+CUS_02761,Khách hàng 02761,Mới,Hải Phòng,2022-07-22
+CUS_02762,Khách hàng 02762,Thường xuyên,Nha Trang,2023-01-31
+CUS_02763,Khách hàng 02763,Mới,Cần Thơ,2022-12-19
+CUS_02764,Khách hàng 02764,Thường xuyên,Hải Phòng,2022-12-12
+CUS_02765,Khách hàng 02765,Thường xuyên,Hà Nội,2024-03-22
+CUS_02766,Khách hàng 02766,Doanh nghiệp,Đà Nẵng,2022-03-10
+CUS_02767,Khách hàng 02767,Mới,Hà Nội,2023-04-29
+CUS_02768,Khách hàng 02768,Doanh nghiệp,An Giang,2024-08-09
+CUS_02769,Khách hàng 02769,Thường xuyên,Bình Dương,2024-07-29
+CUS_02770,Khách hàng 02770,Mới,Hải Phòng,2024-12-07
+CUS_02771,Khách hàng 02771,Doanh nghiệp,Bình Dương,2022-04-03
+CUS_02772,Khách hàng 02772,VIP,Hà Nội,2022-05-18
+CUS_02773,Khách hàng 02773,VIP,Hà Nội,2022-01-22
+CUS_02774,Khách hàng 02774,Mới,Bình Dương,2022-03-24
+CUS_02775,Khách hàng 02775,Mới,Đà Nẵng,2024-02-29
+CUS_02776,Khách hàng 02776,Thường xuyên,Hải Phòng,2023-01-14
+CUS_02777,Khách hàng 02777,Mới,Cần Thơ,2023-03-25
+CUS_02778,Khách hàng 02778,Doanh nghiệp,Hà Nội,2023-03-25
+CUS_02779,Khách hàng 02779,Mới,Bình Dương,2023-10-04
+CUS_02780,Khách hàng 02780,Thường xuyên,An Giang,2022-06-15
+CUS_02781,Khách hàng 02781,Thường xuyên,TP.HCM,2024-01-29
+CUS_02782,Khách hàng 02782,VIP,Nha Trang,2022-04-26
+CUS_02783,Khách hàng 02783,Thường xuyên,Bình Dương,2024-02-01
+CUS_02784,Khách hàng 02784,Mới,Cần Thơ,2022-11-24
+CUS_02785,Khách hàng 02785,Thường xuyên,An Giang,2023-07-09
+CUS_02786,Khách hàng 02786,Thường xuyên,Hà Nội,2022-04-30
+CUS_02787,Khách hàng 02787,Mới,Hà Nội,2024-10-05
+CUS_02788,Khách hàng 02788,Doanh nghiệp,Đà Nẵng,2024-12-15
+CUS_02789,Khách hàng 02789,Mới,Cần Thơ,2022-08-24
+CUS_02790,Khách hàng 02790,Thường xuyên,TP.HCM,2023-12-24
+CUS_02791,Khách hàng 02791,VIP,Cần Thơ,2022-03-11
+CUS_02792,Khách hàng 02792,Thường xuyên,An Giang,2023-04-11
+CUS_02793,Khách hàng 02793,Thường xuyên,Cần Thơ,2024-07-24
+CUS_02794,Khách hàng 02794,Mới,Nha Trang,2024-02-26
+CUS_02795,Khách hàng 02795,Mới,An Giang,2023-05-03
+CUS_02796,Khách hàng 02796,Thường xuyên,Nha Trang,2023-11-15
+CUS_02797,Khách hàng 02797,Mới,Bình Dương,2022-01-27
+CUS_02798,Khách hàng 02798,Thường xuyên,Nha Trang,2024-08-03
+CUS_02799,Khách hàng 02799,Thường xuyên,Cần Thơ,2022-05-11
+CUS_02800,Khách hàng 02800,Thường xuyên,Đà Nẵng,2022-06-05
+CUS_02801,Khách hàng 02801,VIP,Hà Nội,2022-05-06
+CUS_02802,Khách hàng 02802,Mới,Cần Thơ,2023-05-03
+CUS_02803,Khách hàng 02803,Thường xuyên,Đà Nẵng,2022-01-18
+CUS_02804,Khách hàng 02804,Mới,Cần Thơ,2022-12-25
+CUS_02805,Khách hàng 02805,Thường xuyên,TP.HCM,2023-10-03
+CUS_02806,Khách hàng 02806,Thường xuyên,Hải Phòng,2022-11-02
+CUS_02807,Khách hàng 02807,Mới,Cần Thơ,2024-11-10
+CUS_02808,Khách hàng 02808,Mới,An Giang,2022-11-19
+CUS_02809,Khách hàng 02809,Mới,Bình Dương,2022-10-17
+CUS_02810,Khách hàng 02810,Doanh nghiệp,Cần Thơ,2024-11-22
+CUS_02811,Khách hàng 02811,Thường xuyên,TP.HCM,2023-08-09
+CUS_02812,Khách hàng 02812,Mới,Hải Phòng,2024-06-13
+CUS_02813,Khách hàng 02813,Thường xuyên,Hải Phòng,2022-07-01
+CUS_02814,Khách hàng 02814,VIP,An Giang,2023-03-29
+CUS_02815,Khách hàng 02815,Thường xuyên,Hà Nội,2023-06-01
+CUS_02816,Khách hàng 02816,Thường xuyên,TP.HCM,2023-01-05
+CUS_02817,Khách hàng 02817,Thường xuyên,Hải Phòng,2024-03-16
+CUS_02818,Khách hàng 02818,VIP,Cần Thơ,2023-11-26
+CUS_02819,Khách hàng 02819,Mới,Hải Phòng,2024-01-25
+CUS_02820,Khách hàng 02820,Thường xuyên,Cần Thơ,2024-03-01
+CUS_02821,Khách hàng 02821,Thường xuyên,Hà Nội,2023-10-27
+CUS_02822,Khách hàng 02822,Doanh nghiệp,Nha Trang,2024-11-07
+CUS_02823,Khách hàng 02823,Mới,Hải Phòng,2024-08-22
+CUS_02824,Khách hàng 02824,Thường xuyên,Cần Thơ,2023-01-29
+CUS_02825,Khách hàng 02825,Thường xuyên,Nha Trang,2022-06-24
+CUS_02826,Khách hàng 02826,Thường xuyên,An Giang,2022-12-03
+CUS_02827,Khách hàng 02827,Mới,Hà Nội,2024-10-05
+CUS_02828,Khách hàng 02828,Thường xuyên,Nha Trang,2024-04-14
+CUS_02829,Khách hàng 02829,Doanh nghiệp,Đà Nẵng,2024-06-11
+CUS_02830,Khách hàng 02830,VIP,Bình Dương,2022-02-06
+CUS_02831,Khách hàng 02831,Thường xuyên,Hải Phòng,2022-01-14
+CUS_02832,Khách hàng 02832,Thường xuyên,Cần Thơ,2023-06-23
+CUS_02833,Khách hàng 02833,Thường xuyên,Hải Phòng,2023-08-05
+CUS_02834,Khách hàng 02834,VIP,Đà Nẵng,2024-10-20
+CUS_02835,Khách hàng 02835,Thường xuyên,Bình Dương,2023-04-28
+CUS_02836,Khách hàng 02836,Thường xuyên,Hà Nội,2024-04-30
+CUS_02837,Khách hàng 02837,Thường xuyên,Bình Dương,2022-10-06
+CUS_02838,Khách hàng 02838,Mới,Nha Trang,2022-10-25
+CUS_02839,Khách hàng 02839,Mới,Hải Phòng,2023-10-08
+CUS_02840,Khách hàng 02840,VIP,TP.HCM,2024-07-14
+CUS_02841,Khách hàng 02841,Doanh nghiệp,Nha Trang,2024-09-25
+CUS_02842,Khách hàng 02842,Doanh nghiệp,Đà Nẵng,2023-10-31
+CUS_02843,Khách hàng 02843,Mới,Hà Nội,2024-07-03
+CUS_02844,Khách hàng 02844,VIP,Bình Dương,2022-06-05
+CUS_02845,Khách hàng 02845,Thường xuyên,Hà Nội,2022-07-16
+CUS_02846,Khách hàng 02846,Mới,Đà Nẵng,2023-09-18
+CUS_02847,Khách hàng 02847,Mới,Đà Nẵng,2024-07-17
+CUS_02848,Khách hàng 02848,VIP,Hà Nội,2023-05-25
+CUS_02849,Khách hàng 02849,Doanh nghiệp,Hải Phòng,2022-02-11
+CUS_02850,Khách hàng 02850,Mới,Nha Trang,2024-05-07
+CUS_02851,Khách hàng 02851,Thường xuyên,Cần Thơ,2024-11-03
+CUS_02852,Khách hàng 02852,Mới,An Giang,2022-05-26
+CUS_02853,Khách hàng 02853,Mới,Hải Phòng,2024-05-14
+CUS_02854,Khách hàng 02854,Thường xuyên,Cần Thơ,2022-11-05
+CUS_02855,Khách hàng 02855,Doanh nghiệp,An Giang,2023-08-26
+CUS_02856,Khách hàng 02856,Mới,TP.HCM,2022-11-19
+CUS_02857,Khách hàng 02857,VIP,An Giang,2022-11-29
+CUS_02858,Khách hàng 02858,Mới,Hà Nội,2022-01-26
+CUS_02859,Khách hàng 02859,Thường xuyên,An Giang,2024-03-29
+CUS_02860,Khách hàng 02860,Doanh nghiệp,Hải Phòng,2023-12-09
+CUS_02861,Khách hàng 02861,Doanh nghiệp,An Giang,2022-09-03
+CUS_02862,Khách hàng 02862,Mới,Cần Thơ,2023-12-11
+CUS_02863,Khách hàng 02863,Thường xuyên,Nha Trang,2024-06-15
+CUS_02864,Khách hàng 02864,VIP,An Giang,2023-02-07
+CUS_02865,Khách hàng 02865,Doanh nghiệp,Bình Dương,2022-10-11
+CUS_02866,Khách hàng 02866,VIP,An Giang,2024-02-06
+CUS_02867,Khách hàng 02867,Thường xuyên,Cần Thơ,2024-02-24
+CUS_02868,Khách hàng 02868,VIP,An Giang,2024-10-20
+CUS_02869,Khách hàng 02869,Mới,TP.HCM,2023-05-27
+CUS_02870,Khách hàng 02870,Thường xuyên,An Giang,2023-03-30
+CUS_02871,Khách hàng 02871,Mới,Hà Nội,2022-08-27
+CUS_02872,Khách hàng 02872,Thường xuyên,An Giang,2023-11-01
+CUS_02873,Khách hàng 02873,Thường xuyên,TP.HCM,2024-07-07
+CUS_02874,Khách hàng 02874,Thường xuyên,Nha Trang,2022-01-03
+CUS_02875,Khách hàng 02875,Mới,An Giang,2023-05-08
+CUS_02876,Khách hàng 02876,Doanh nghiệp,An Giang,2024-01-01
+CUS_02877,Khách hàng 02877,Mới,An Giang,2023-11-11
+CUS_02878,Khách hàng 02878,Doanh nghiệp,Hà Nội,2024-05-11
+CUS_02879,Khách hàng 02879,Mới,Hà Nội,2024-09-07
+CUS_02880,Khách hàng 02880,Mới,Hà Nội,2023-02-14
+CUS_02881,Khách hàng 02881,Mới,Đà Nẵng,2023-06-30
+CUS_02882,Khách hàng 02882,Mới,Hà Nội,2022-05-21
+CUS_02883,Khách hàng 02883,Thường xuyên,Nha Trang,2023-04-11
+CUS_02884,Khách hàng 02884,Thường xuyên,An Giang,2023-07-03
+CUS_02885,Khách hàng 02885,Mới,Bình Dương,2024-06-05
+CUS_02886,Khách hàng 02886,Mới,Hà Nội,2022-10-31
+CUS_02887,Khách hàng 02887,Thường xuyên,Đà Nẵng,2023-03-15
+CUS_02888,Khách hàng 02888,Doanh nghiệp,Nha Trang,2023-04-15
+CUS_02889,Khách hàng 02889,Thường xuyên,An Giang,2023-09-10
+CUS_02890,Khách hàng 02890,Thường xuyên,An Giang,2024-07-11
+CUS_02891,Khách hàng 02891,Thường xuyên,Hà Nội,2024-01-25
+CUS_02892,Khách hàng 02892,Thường xuyên,Nha Trang,2022-03-26
+CUS_02893,Khách hàng 02893,Thường xuyên,Bình Dương,2024-08-17
+CUS_02894,Khách hàng 02894,Mới,Nha Trang,2023-07-15
+CUS_02895,Khách hàng 02895,Doanh nghiệp,Cần Thơ,2023-02-07
+CUS_02896,Khách hàng 02896,Mới,Cần Thơ,2022-03-24
+CUS_02897,Khách hàng 02897,Thường xuyên,Nha Trang,2024-05-19
+CUS_02898,Khách hàng 02898,Thường xuyên,TP.HCM,2024-07-09
+CUS_02899,Khách hàng 02899,Mới,Hà Nội,2023-05-01
+CUS_02900,Khách hàng 02900,VIP,TP.HCM,2024-09-27
+CUS_02901,Khách hàng 02901,VIP,TP.HCM,2024-05-04
+CUS_02902,Khách hàng 02902,Mới,Bình Dương,2024-07-19
+CUS_02903,Khách hàng 02903,Thường xuyên,Hải Phòng,2022-12-19
+CUS_02904,Khách hàng 02904,Mới,An Giang,2023-05-04
+CUS_02905,Khách hàng 02905,Mới,Cần Thơ,2024-07-10
+CUS_02906,Khách hàng 02906,Mới,An Giang,2024-01-20
+CUS_02907,Khách hàng 02907,Mới,Hà Nội,2022-07-26
+CUS_02908,Khách hàng 02908,Thường xuyên,Hải Phòng,2024-09-02
+CUS_02909,Khách hàng 02909,Thường xuyên,Cần Thơ,2024-01-15
+CUS_02910,Khách hàng 02910,VIP,Nha Trang,2022-05-04
+CUS_02911,Khách hàng 02911,Thường xuyên,Cần Thơ,2024-12-20
+CUS_02912,Khách hàng 02912,Doanh nghiệp,Đà Nẵng,2023-05-15
+CUS_02913,Khách hàng 02913,Thường xuyên,Nha Trang,2022-09-13
+CUS_02914,Khách hàng 02914,Mới,Đà Nẵng,2024-01-15
+CUS_02915,Khách hàng 02915,Thường xuyên,TP.HCM,2023-02-12
+CUS_02916,Khách hàng 02916,Thường xuyên,Bình Dương,2024-09-24
+CUS_02917,Khách hàng 02917,Thường xuyên,Hải Phòng,2023-05-24
+CUS_02918,Khách hàng 02918,Mới,An Giang,2023-05-11
+CUS_02919,Khách hàng 02919,Mới,Hải Phòng,2024-07-28
+CUS_02920,Khách hàng 02920,Thường xuyên,Bình Dương,2022-05-06
+CUS_02921,Khách hàng 02921,Thường xuyên,Bình Dương,2023-11-05
+CUS_02922,Khách hàng 02922,Mới,An Giang,2023-07-27
+CUS_02923,Khách hàng 02923,Thường xuyên,Cần Thơ,2022-12-20
+CUS_02924,Khách hàng 02924,Mới,Bình Dương,2022-11-05
+CUS_02925,Khách hàng 02925,Mới,Hà Nội,2022-07-15
+CUS_02926,Khách hàng 02926,Mới,An Giang,2023-10-08
+CUS_02927,Khách hàng 02927,Mới,TP.HCM,2023-03-20
+CUS_02928,Khách hàng 02928,Thường xuyên,Bình Dương,2024-10-21
+CUS_02929,Khách hàng 02929,Thường xuyên,Nha Trang,2023-07-27
+CUS_02930,Khách hàng 02930,Doanh nghiệp,TP.HCM,2024-06-27
+CUS_02931,Khách hàng 02931,Thường xuyên,An Giang,2024-11-07
+CUS_02932,Khách hàng 02932,Thường xuyên,TP.HCM,2023-07-24
+CUS_02933,Khách hàng 02933,Mới,Bình Dương,2023-01-15
+CUS_02934,Khách hàng 02934,Mới,Cần Thơ,2023-07-08
+CUS_02935,Khách hàng 02935,Thường xuyên,Bình Dương,2024-10-18
+CUS_02936,Khách hàng 02936,Mới,Hà Nội,2023-05-21
+CUS_02937,Khách hàng 02937,VIP,Hải Phòng,2023-09-03
+CUS_02938,Khách hàng 02938,Doanh nghiệp,Bình Dương,2022-09-13
+CUS_02939,Khách hàng 02939,Mới,Bình Dương,2023-08-03
+CUS_02940,Khách hàng 02940,Thường xuyên,Hải Phòng,2024-01-20
+CUS_02941,Khách hàng 02941,Mới,TP.HCM,2024-04-09
+CUS_02942,Khách hàng 02942,Mới,Hải Phòng,2022-01-09
+CUS_02943,Khách hàng 02943,Thường xuyên,Bình Dương,2022-05-02
+CUS_02944,Khách hàng 02944,Doanh nghiệp,Hải Phòng,2022-03-15
+CUS_02945,Khách hàng 02945,Mới,Hải Phòng,2022-05-27
+CUS_02946,Khách hàng 02946,VIP,Hà Nội,2022-03-14
+CUS_02947,Khách hàng 02947,Thường xuyên,TP.HCM,2024-06-21
+CUS_02948,Khách hàng 02948,Mới,Đà Nẵng,2023-03-12
+CUS_02949,Khách hàng 02949,Thường xuyên,Đà Nẵng,2022-04-27
+CUS_02950,Khách hàng 02950,Mới,Hà Nội,2024-03-07
+CUS_02951,Khách hàng 02951,Thường xuyên,Đà Nẵng,2023-10-19
+CUS_02952,Khách hàng 02952,Mới,Cần Thơ,2024-01-25
+CUS_02953,Khách hàng 02953,Mới,Hải Phòng,2024-04-04
+CUS_02954,Khách hàng 02954,Mới,Đà Nẵng,2023-09-26
+CUS_02955,Khách hàng 02955,Mới,Đà Nẵng,2022-12-21
+CUS_02956,Khách hàng 02956,Thường xuyên,TP.HCM,2023-04-28
+CUS_02957,Khách hàng 02957,Thường xuyên,Hải Phòng,2024-07-27
+CUS_02958,Khách hàng 02958,Mới,Hải Phòng,2022-04-30
+CUS_02959,Khách hàng 02959,VIP,TP.HCM,2024-06-15
+CUS_02960,Khách hàng 02960,VIP,Bình Dương,2023-03-14
+CUS_02961,Khách hàng 02961,Mới,TP.HCM,2024-10-08
+CUS_02962,Khách hàng 02962,Mới,Bình Dương,2024-01-26
+CUS_02963,Khách hàng 02963,Thường xuyên,Hải Phòng,2023-10-28
+CUS_02964,Khách hàng 02964,Mới,TP.HCM,2022-01-31
+CUS_02965,Khách hàng 02965,Mới,Hải Phòng,2024-01-18
+CUS_02966,Khách hàng 02966,Thường xuyên,Nha Trang,2024-06-22
+CUS_02967,Khách hàng 02967,Mới,Hà Nội,2024-04-16
+CUS_02968,Khách hàng 02968,VIP,Hải Phòng,2024-07-01
+CUS_02969,Khách hàng 02969,Mới,Cần Thơ,2023-12-20
+CUS_02970,Khách hàng 02970,VIP,Hải Phòng,2022-04-14
+CUS_02971,Khách hàng 02971,Thường xuyên,Cần Thơ,2022-04-19
+CUS_02972,Khách hàng 02972,Mới,Cần Thơ,2022-09-16
+CUS_02973,Khách hàng 02973,Doanh nghiệp,Cần Thơ,2024-07-12
+CUS_02974,Khách hàng 02974,Mới,Hải Phòng,2024-03-11
+CUS_02975,Khách hàng 02975,Thường xuyên,TP.HCM,2023-01-11
+CUS_02976,Khách hàng 02976,Doanh nghiệp,TP.HCM,2023-10-14
+CUS_02977,Khách hàng 02977,Mới,Hải Phòng,2022-04-01
+CUS_02978,Khách hàng 02978,Thường xuyên,Hải Phòng,2022-03-29
+CUS_02979,Khách hàng 02979,Mới,Cần Thơ,2022-09-12
+CUS_02980,Khách hàng 02980,Mới,Bình Dương,2022-04-29
+CUS_02981,Khách hàng 02981,Thường xuyên,Hải Phòng,2024-02-03
+CUS_02982,Khách hàng 02982,Thường xuyên,Hải Phòng,2024-04-08
+CUS_02983,Khách hàng 02983,Thường xuyên,Đà Nẵng,2024-09-27
+CUS_02984,Khách hàng 02984,VIP,Hà Nội,2024-02-24
+CUS_02985,Khách hàng 02985,Mới,Bình Dương,2022-03-02
+CUS_02986,Khách hàng 02986,Mới,TP.HCM,2023-07-21
+CUS_02987,Khách hàng 02987,Thường xuyên,Bình Dương,2022-06-23
+CUS_02988,Khách hàng 02988,Mới,Đà Nẵng,2022-09-30
+CUS_02989,Khách hàng 02989,Mới,Cần Thơ,2022-05-18
+CUS_02990,Khách hàng 02990,Thường xuyên,An Giang,2023-08-12
+CUS_02991,Khách hàng 02991,VIP,TP.HCM,2024-11-20
+CUS_02992,Khách hàng 02992,Mới,Bình Dương,2022-08-28
+CUS_02993,Khách hàng 02993,Thường xuyên,An Giang,2023-08-05
+CUS_02994,Khách hàng 02994,Mới,Bình Dương,2022-12-19
+CUS_02995,Khách hàng 02995,Thường xuyên,Hà Nội,2024-05-28
+CUS_02996,Khách hàng 02996,Mới,TP.HCM,2022-02-25
+CUS_02997,Khách hàng 02997,Mới,An Giang,2022-03-09
+CUS_02998,Khách hàng 02998,Thường xuyên,Nha Trang,2022-03-31
+CUS_02999,Khách hàng 02999,Thường xuyên,Đà Nẵng,2023-09-21
+CUS_03000,Khách hàng 03000,Mới,Hà Nội,2024-10-02
+CUS_03001,Khách hàng 03001,Mới,An Giang,2023-10-15
+CUS_03002,Khách hàng 03002,Thường xuyên,Cần Thơ,2022-11-16
+CUS_03003,Khách hàng 03003,VIP,An Giang,2022-12-26
+CUS_03004,Khách hàng 03004,Thường xuyên,Hà Nội,2024-09-30
+CUS_03005,Khách hàng 03005,Mới,TP.HCM,2024-05-21
+CUS_03006,Khách hàng 03006,Mới,An Giang,2023-08-19
+CUS_03007,Khách hàng 03007,Thường xuyên,Nha Trang,2024-08-19
+CUS_03008,Khách hàng 03008,VIP,Bình Dương,2022-12-14
+CUS_03009,Khách hàng 03009,Thường xuyên,Cần Thơ,2022-10-05
+CUS_03010,Khách hàng 03010,Mới,Hải Phòng,2024-11-15
+CUS_03011,Khách hàng 03011,Mới,Hải Phòng,2023-02-09
+CUS_03012,Khách hàng 03012,Thường xuyên,Cần Thơ,2023-08-18
+CUS_03013,Khách hàng 03013,Thường xuyên,TP.HCM,2022-11-05
+CUS_03014,Khách hàng 03014,Thường xuyên,TP.HCM,2024-04-15
+CUS_03015,Khách hàng 03015,Mới,Nha Trang,2022-03-30
+CUS_03016,Khách hàng 03016,Thường xuyên,Bình Dương,2022-08-26
+CUS_03017,Khách hàng 03017,VIP,Bình Dương,2022-12-18
+CUS_03018,Khách hàng 03018,VIP,Đà Nẵng,2023-10-16
+CUS_03019,Khách hàng 03019,VIP,Hải Phòng,2022-10-06
+CUS_03020,Khách hàng 03020,Thường xuyên,Cần Thơ,2022-08-30
+CUS_03021,Khách hàng 03021,Mới,Cần Thơ,2024-06-28
+CUS_03022,Khách hàng 03022,Mới,Đà Nẵng,2024-04-13
+CUS_03023,Khách hàng 03023,VIP,Hà Nội,2024-11-04
+CUS_03024,Khách hàng 03024,Mới,Cần Thơ,2022-06-11
+CUS_03025,Khách hàng 03025,Mới,Hà Nội,2022-09-20
+CUS_03026,Khách hàng 03026,Doanh nghiệp,TP.HCM,2024-08-03
+CUS_03027,Khách hàng 03027,Mới,Hải Phòng,2022-06-07
+CUS_03028,Khách hàng 03028,Mới,Hà Nội,2022-05-01
+CUS_03029,Khách hàng 03029,Thường xuyên,Bình Dương,2024-01-04
+CUS_03030,Khách hàng 03030,Thường xuyên,Bình Dương,2022-08-20
+CUS_03031,Khách hàng 03031,Thường xuyên,Hải Phòng,2024-10-18
+CUS_03032,Khách hàng 03032,Doanh nghiệp,Hải Phòng,2022-02-22
+CUS_03033,Khách hàng 03033,VIP,An Giang,2023-08-19
+CUS_03034,Khách hàng 03034,Mới,TP.HCM,2024-12-19
+CUS_03035,Khách hàng 03035,Mới,An Giang,2022-05-16
+CUS_03036,Khách hàng 03036,Thường xuyên,An Giang,2023-01-16
+CUS_03037,Khách hàng 03037,VIP,An Giang,2022-11-03
+CUS_03038,Khách hàng 03038,Thường xuyên,Nha Trang,2024-07-18
+CUS_03039,Khách hàng 03039,VIP,Hải Phòng,2023-02-28
+CUS_03040,Khách hàng 03040,Mới,Bình Dương,2022-07-31
+CUS_03041,Khách hàng 03041,Mới,TP.HCM,2022-09-15
+CUS_03042,Khách hàng 03042,Thường xuyên,An Giang,2022-02-13
+CUS_03043,Khách hàng 03043,Thường xuyên,Cần Thơ,2024-08-29
+CUS_03044,Khách hàng 03044,Mới,Nha Trang,2024-05-14
+CUS_03045,Khách hàng 03045,Mới,Đà Nẵng,2022-08-13
+CUS_03046,Khách hàng 03046,VIP,An Giang,2023-11-20
+CUS_03047,Khách hàng 03047,Thường xuyên,Đà Nẵng,2023-06-29
+CUS_03048,Khách hàng 03048,Mới,Cần Thơ,2022-04-15
+CUS_03049,Khách hàng 03049,Doanh nghiệp,Đà Nẵng,2024-12-29
+CUS_03050,Khách hàng 03050,Mới,TP.HCM,2024-11-29
+CUS_03051,Khách hàng 03051,VIP,TP.HCM,2024-12-05
+CUS_03052,Khách hàng 03052,Thường xuyên,Hải Phòng,2023-06-27
+CUS_03053,Khách hàng 03053,Thường xuyên,Hà Nội,2024-10-02
+CUS_03054,Khách hàng 03054,Doanh nghiệp,An Giang,2023-01-17
+CUS_03055,Khách hàng 03055,Thường xuyên,Nha Trang,2024-01-20
+CUS_03056,Khách hàng 03056,Mới,Hải Phòng,2022-12-05
+CUS_03057,Khách hàng 03057,Thường xuyên,Nha Trang,2024-05-20
+CUS_03058,Khách hàng 03058,Mới,An Giang,2023-08-07
+CUS_03059,Khách hàng 03059,Thường xuyên,Bình Dương,2022-02-03
+CUS_03060,Khách hàng 03060,Mới,An Giang,2024-09-23
+CUS_03061,Khách hàng 03061,Mới,Đà Nẵng,2023-01-10
+CUS_03062,Khách hàng 03062,Thường xuyên,An Giang,2023-08-05
+CUS_03063,Khách hàng 03063,Mới,Cần Thơ,2024-09-20
+CUS_03064,Khách hàng 03064,Thường xuyên,Hà Nội,2022-09-11
+CUS_03065,Khách hàng 03065,Mới,Nha Trang,2023-11-17
+CUS_03066,Khách hàng 03066,Mới,Cần Thơ,2023-07-11
+CUS_03067,Khách hàng 03067,Doanh nghiệp,Nha Trang,2024-04-29
+CUS_03068,Khách hàng 03068,Mới,Bình Dương,2022-01-20
+CUS_03069,Khách hàng 03069,Thường xuyên,An Giang,2023-01-25
+CUS_03070,Khách hàng 03070,Thường xuyên,An Giang,2024-08-18
+CUS_03071,Khách hàng 03071,VIP,An Giang,2022-08-11
+CUS_03072,Khách hàng 03072,VIP,TP.HCM,2022-04-25
+CUS_03073,Khách hàng 03073,Thường xuyên,An Giang,2024-07-16
+CUS_03074,Khách hàng 03074,Thường xuyên,Nha Trang,2024-10-20
+CUS_03075,Khách hàng 03075,Doanh nghiệp,Hà Nội,2022-03-20
+CUS_03076,Khách hàng 03076,Thường xuyên,Đà Nẵng,2022-12-25
+CUS_03077,Khách hàng 03077,VIP,Cần Thơ,2022-07-13
+CUS_03078,Khách hàng 03078,Thường xuyên,Bình Dương,2023-10-29
+CUS_03079,Khách hàng 03079,Thường xuyên,An Giang,2022-03-09
+CUS_03080,Khách hàng 03080,Mới,Hà Nội,2024-05-26
+CUS_03081,Khách hàng 03081,Mới,An Giang,2024-07-03
+CUS_03082,Khách hàng 03082,Thường xuyên,Hà Nội,2024-02-12
+CUS_03083,Khách hàng 03083,Mới,An Giang,2023-01-14
+CUS_03084,Khách hàng 03084,Thường xuyên,Cần Thơ,2023-03-09
+CUS_03085,Khách hàng 03085,Thường xuyên,Nha Trang,2022-10-10
+CUS_03086,Khách hàng 03086,Thường xuyên,Bình Dương,2023-05-19
+CUS_03087,Khách hàng 03087,Mới,Đà Nẵng,2022-01-19
+CUS_03088,Khách hàng 03088,Mới,Bình Dương,2024-09-05
+CUS_03089,Khách hàng 03089,Thường xuyên,Cần Thơ,2022-07-18
+CUS_03090,Khách hàng 03090,Thường xuyên,Cần Thơ,2023-02-19
+CUS_03091,Khách hàng 03091,Thường xuyên,Hải Phòng,2022-12-06
+CUS_03092,Khách hàng 03092,Mới,Hà Nội,2022-10-06
+CUS_03093,Khách hàng 03093,Thường xuyên,TP.HCM,2022-09-27
+CUS_03094,Khách hàng 03094,VIP,TP.HCM,2023-08-03
+CUS_03095,Khách hàng 03095,Mới,An Giang,2022-08-12
+CUS_03096,Khách hàng 03096,Mới,Bình Dương,2024-06-03
+CUS_03097,Khách hàng 03097,Thường xuyên,Hải Phòng,2023-06-25
+CUS_03098,Khách hàng 03098,Mới,Hải Phòng,2024-11-14
+CUS_03099,Khách hàng 03099,Mới,Nha Trang,2024-07-18
+CUS_03100,Khách hàng 03100,Mới,Hà Nội,2024-01-24
+CUS_03101,Khách hàng 03101,Thường xuyên,Hải Phòng,2024-10-01
+CUS_03102,Khách hàng 03102,VIP,Hải Phòng,2024-05-29
+CUS_03103,Khách hàng 03103,Mới,Cần Thơ,2023-04-11
+CUS_03104,Khách hàng 03104,Mới,Nha Trang,2024-09-26
+CUS_03105,Khách hàng 03105,Mới,Hải Phòng,2023-01-15
+CUS_03106,Khách hàng 03106,Thường xuyên,An Giang,2024-08-01
+CUS_03107,Khách hàng 03107,Mới,Hải Phòng,2023-01-22
+CUS_03108,Khách hàng 03108,Mới,Hà Nội,2023-02-24
+CUS_03109,Khách hàng 03109,Mới,Nha Trang,2023-12-12
+CUS_03110,Khách hàng 03110,Thường xuyên,Hải Phòng,2024-08-29
+CUS_03111,Khách hàng 03111,Thường xuyên,Hải Phòng,2023-09-27
+CUS_03112,Khách hàng 03112,Mới,TP.HCM,2023-07-26
+CUS_03113,Khách hàng 03113,Thường xuyên,Cần Thơ,2023-10-31
+CUS_03114,Khách hàng 03114,Mới,Hải Phòng,2023-09-12
+CUS_03115,Khách hàng 03115,Thường xuyên,Bình Dương,2022-09-12
+CUS_03116,Khách hàng 03116,Mới,Hà Nội,2023-11-24
+CUS_03117,Khách hàng 03117,Doanh nghiệp,Nha Trang,2022-07-03
+CUS_03118,Khách hàng 03118,Mới,TP.HCM,2023-05-30
+CUS_03119,Khách hàng 03119,Mới,Hà Nội,2024-02-25
+CUS_03120,Khách hàng 03120,Thường xuyên,Hà Nội,2023-07-14
+CUS_03121,Khách hàng 03121,Mới,Bình Dương,2023-07-26
+CUS_03122,Khách hàng 03122,Mới,Đà Nẵng,2022-05-11
+CUS_03123,Khách hàng 03123,Mới,Đà Nẵng,2022-09-05
+CUS_03124,Khách hàng 03124,Mới,Hà Nội,2023-09-19
+CUS_03125,Khách hàng 03125,Mới,Hải Phòng,2023-04-04
+CUS_03126,Khách hàng 03126,Mới,Bình Dương,2024-06-25
+CUS_03127,Khách hàng 03127,Thường xuyên,Hải Phòng,2023-04-08
+CUS_03128,Khách hàng 03128,Mới,Hải Phòng,2024-07-06
+CUS_03129,Khách hàng 03129,Thường xuyên,Bình Dương,2023-06-19
+CUS_03130,Khách hàng 03130,Thường xuyên,Đà Nẵng,2024-12-21
+CUS_03131,Khách hàng 03131,Mới,TP.HCM,2024-11-14
+CUS_03132,Khách hàng 03132,Thường xuyên,An Giang,2023-04-25
+CUS_03133,Khách hàng 03133,Thường xuyên,Bình Dương,2022-01-17
+CUS_03134,Khách hàng 03134,Mới,Hà Nội,2022-03-31
+CUS_03135,Khách hàng 03135,Thường xuyên,TP.HCM,2022-03-30
+CUS_03136,Khách hàng 03136,Thường xuyên,TP.HCM,2024-03-25
+CUS_03137,Khách hàng 03137,Mới,Đà Nẵng,2024-07-05
+CUS_03138,Khách hàng 03138,VIP,Bình Dương,2023-07-01
+CUS_03139,Khách hàng 03139,Thường xuyên,Bình Dương,2022-08-01
+CUS_03140,Khách hàng 03140,Doanh nghiệp,Cần Thơ,2024-10-26
+CUS_03141,Khách hàng 03141,Thường xuyên,Nha Trang,2023-07-13
+CUS_03142,Khách hàng 03142,Thường xuyên,TP.HCM,2024-12-04
+CUS_03143,Khách hàng 03143,Mới,Hà Nội,2023-11-07
+CUS_03144,Khách hàng 03144,Doanh nghiệp,Hải Phòng,2024-10-09
+CUS_03145,Khách hàng 03145,Thường xuyên,Bình Dương,2024-08-29
+CUS_03146,Khách hàng 03146,Mới,Đà Nẵng,2022-05-19
+CUS_03147,Khách hàng 03147,Mới,Nha Trang,2023-06-11
+CUS_03148,Khách hàng 03148,Thường xuyên,TP.HCM,2023-05-12
+CUS_03149,Khách hàng 03149,Thường xuyên,Bình Dương,2024-07-15
+CUS_03150,Khách hàng 03150,Thường xuyên,Nha Trang,2023-05-08
+CUS_03151,Khách hàng 03151,Mới,Nha Trang,2024-05-21
+CUS_03152,Khách hàng 03152,VIP,Nha Trang,2022-12-11
+CUS_03153,Khách hàng 03153,VIP,Bình Dương,2022-01-14
+CUS_03154,Khách hàng 03154,Thường xuyên,Hải Phòng,2023-11-06
+CUS_03155,Khách hàng 03155,Thường xuyên,TP.HCM,2022-02-23
+CUS_03156,Khách hàng 03156,Thường xuyên,TP.HCM,2022-04-16
+CUS_03157,Khách hàng 03157,Thường xuyên,Nha Trang,2023-02-18
+CUS_03158,Khách hàng 03158,Thường xuyên,Hải Phòng,2024-06-04
+CUS_03159,Khách hàng 03159,VIP,Bình Dương,2022-03-31
+CUS_03160,Khách hàng 03160,Mới,Bình Dương,2022-04-15
+CUS_03161,Khách hàng 03161,Mới,An Giang,2023-11-09
+CUS_03162,Khách hàng 03162,Thường xuyên,Hà Nội,2023-08-06
+CUS_03163,Khách hàng 03163,Thường xuyên,Đà Nẵng,2024-01-21
+CUS_03164,Khách hàng 03164,Thường xuyên,TP.HCM,2024-07-04
+CUS_03165,Khách hàng 03165,Mới,Bình Dương,2024-09-12
+CUS_03166,Khách hàng 03166,Mới,An Giang,2024-07-12
+CUS_03167,Khách hàng 03167,VIP,Bình Dương,2022-04-25
+CUS_03168,Khách hàng 03168,Mới,Nha Trang,2023-10-02
+CUS_03169,Khách hàng 03169,Thường xuyên,An Giang,2022-06-05
+CUS_03170,Khách hàng 03170,Thường xuyên,Cần Thơ,2024-10-26
+CUS_03171,Khách hàng 03171,Mới,Đà Nẵng,2022-02-18
+CUS_03172,Khách hàng 03172,VIP,Đà Nẵng,2022-08-04
+CUS_03173,Khách hàng 03173,Thường xuyên,Bình Dương,2022-06-24
+CUS_03174,Khách hàng 03174,Thường xuyên,Hà Nội,2023-12-10
+CUS_03175,Khách hàng 03175,VIP,Đà Nẵng,2022-08-11
+CUS_03176,Khách hàng 03176,Mới,Nha Trang,2023-07-28
+CUS_03177,Khách hàng 03177,Thường xuyên,TP.HCM,2024-11-11
+CUS_03178,Khách hàng 03178,Mới,Hà Nội,2023-04-29
+CUS_03179,Khách hàng 03179,Mới,Cần Thơ,2022-05-10
+CUS_03180,Khách hàng 03180,Thường xuyên,An Giang,2022-12-14
+CUS_03181,Khách hàng 03181,Mới,Cần Thơ,2024-04-18
+CUS_03182,Khách hàng 03182,Mới,TP.HCM,2024-01-10
+CUS_03183,Khách hàng 03183,Thường xuyên,Cần Thơ,2024-05-11
+CUS_03184,Khách hàng 03184,Mới,Đà Nẵng,2023-01-01
+CUS_03185,Khách hàng 03185,Thường xuyên,An Giang,2022-03-01
+CUS_03186,Khách hàng 03186,Thường xuyên,Hải Phòng,2023-03-04
+CUS_03187,Khách hàng 03187,Mới,Hà Nội,2024-12-28
+CUS_03188,Khách hàng 03188,VIP,Nha Trang,2023-03-14
+CUS_03189,Khách hàng 03189,VIP,Đà Nẵng,2023-07-29
+CUS_03190,Khách hàng 03190,Mới,Bình Dương,2022-12-13
+CUS_03191,Khách hàng 03191,Thường xuyên,Hà Nội,2023-04-07
+CUS_03192,Khách hàng 03192,VIP,Bình Dương,2023-11-19
+CUS_03193,Khách hàng 03193,Thường xuyên,Hải Phòng,2024-06-10
+CUS_03194,Khách hàng 03194,Mới,Nha Trang,2023-05-23
+CUS_03195,Khách hàng 03195,Mới,Hà Nội,2024-09-16
+CUS_03196,Khách hàng 03196,VIP,Hải Phòng,2022-04-22
+CUS_03197,Khách hàng 03197,Mới,Bình Dương,2023-03-22
+CUS_03198,Khách hàng 03198,Mới,Cần Thơ,2024-11-21
+CUS_03199,Khách hàng 03199,Mới,TP.HCM,2024-06-16
+CUS_03200,Khách hàng 03200,VIP,Hải Phòng,2022-02-23
+CUS_03201,Khách hàng 03201,VIP,Đà Nẵng,2024-07-02
+CUS_03202,Khách hàng 03202,Thường xuyên,Hải Phòng,2022-12-10
+CUS_03203,Khách hàng 03203,VIP,Cần Thơ,2022-05-07
+CUS_03204,Khách hàng 03204,Mới,TP.HCM,2024-01-30
+CUS_03205,Khách hàng 03205,Doanh nghiệp,Hà Nội,2024-05-05
+CUS_03206,Khách hàng 03206,Thường xuyên,Hà Nội,2023-08-15
+CUS_03207,Khách hàng 03207,Thường xuyên,An Giang,2022-07-18
+CUS_03208,Khách hàng 03208,Mới,Hà Nội,2022-09-11
+CUS_03209,Khách hàng 03209,Mới,Hải Phòng,2024-06-29
+CUS_03210,Khách hàng 03210,Doanh nghiệp,Hải Phòng,2023-02-13
+CUS_03211,Khách hàng 03211,Thường xuyên,Hà Nội,2023-01-06
+CUS_03212,Khách hàng 03212,Thường xuyên,Hải Phòng,2022-04-23
+CUS_03213,Khách hàng 03213,Doanh nghiệp,Nha Trang,2022-12-18
+CUS_03214,Khách hàng 03214,Doanh nghiệp,An Giang,2023-08-27
+CUS_03215,Khách hàng 03215,Mới,An Giang,2024-06-08
+CUS_03216,Khách hàng 03216,Thường xuyên,An Giang,2023-12-25
+CUS_03217,Khách hàng 03217,Thường xuyên,Nha Trang,2023-08-29
+CUS_03218,Khách hàng 03218,VIP,An Giang,2024-11-19
+CUS_03219,Khách hàng 03219,Mới,Hà Nội,2022-07-23
+CUS_03220,Khách hàng 03220,Mới,Nha Trang,2023-05-01
+CUS_03221,Khách hàng 03221,VIP,Nha Trang,2022-02-19
+CUS_03222,Khách hàng 03222,Mới,Hải Phòng,2024-12-13
+CUS_03223,Khách hàng 03223,Mới,Cần Thơ,2023-06-25
+CUS_03224,Khách hàng 03224,Thường xuyên,An Giang,2024-02-01
+CUS_03225,Khách hàng 03225,Thường xuyên,Đà Nẵng,2023-03-29
+CUS_03226,Khách hàng 03226,Mới,Nha Trang,2022-05-26
+CUS_03227,Khách hàng 03227,Thường xuyên,Hà Nội,2024-07-17
+CUS_03228,Khách hàng 03228,Thường xuyên,Cần Thơ,2023-06-10
+CUS_03229,Khách hàng 03229,VIP,TP.HCM,2023-07-29
+CUS_03230,Khách hàng 03230,Mới,Hà Nội,2022-03-14
+CUS_03231,Khách hàng 03231,Mới,Bình Dương,2023-01-26
+CUS_03232,Khách hàng 03232,Mới,Nha Trang,2024-05-09
+CUS_03233,Khách hàng 03233,Mới,Đà Nẵng,2024-10-13
+CUS_03234,Khách hàng 03234,Mới,TP.HCM,2022-12-21
+CUS_03235,Khách hàng 03235,Mới,An Giang,2022-01-30
+CUS_03236,Khách hàng 03236,Mới,Hà Nội,2022-07-30
+CUS_03237,Khách hàng 03237,Mới,Hải Phòng,2024-01-01
+CUS_03238,Khách hàng 03238,Thường xuyên,Bình Dương,2024-10-02
+CUS_03239,Khách hàng 03239,Mới,Bình Dương,2023-06-16
+CUS_03240,Khách hàng 03240,Mới,Đà Nẵng,2022-07-11
+CUS_03241,Khách hàng 03241,Thường xuyên,Cần Thơ,2024-05-21
+CUS_03242,Khách hàng 03242,Doanh nghiệp,Hải Phòng,2022-08-07
+CUS_03243,Khách hàng 03243,Thường xuyên,Cần Thơ,2022-01-22
+CUS_03244,Khách hàng 03244,Thường xuyên,Hải Phòng,2023-03-14
+CUS_03245,Khách hàng 03245,Thường xuyên,Bình Dương,2023-09-17
+CUS_03246,Khách hàng 03246,Thường xuyên,An Giang,2023-02-08
+CUS_03247,Khách hàng 03247,Thường xuyên,TP.HCM,2023-03-15
+CUS_03248,Khách hàng 03248,Thường xuyên,Cần Thơ,2023-09-23
+CUS_03249,Khách hàng 03249,VIP,Bình Dương,2023-02-03
+CUS_03250,Khách hàng 03250,VIP,Bình Dương,2024-02-04
+CUS_03251,Khách hàng 03251,Thường xuyên,An Giang,2024-05-08
+CUS_03252,Khách hàng 03252,Mới,TP.HCM,2022-08-12
+CUS_03253,Khách hàng 03253,Thường xuyên,Bình Dương,2023-11-17
+CUS_03254,Khách hàng 03254,Thường xuyên,Cần Thơ,2024-02-09
+CUS_03255,Khách hàng 03255,Thường xuyên,Đà Nẵng,2022-10-17
+CUS_03256,Khách hàng 03256,VIP,Nha Trang,2023-05-08
+CUS_03257,Khách hàng 03257,Thường xuyên,Cần Thơ,2022-12-21
+CUS_03258,Khách hàng 03258,Mới,TP.HCM,2022-10-01
+CUS_03259,Khách hàng 03259,Mới,Đà Nẵng,2024-02-08
+CUS_03260,Khách hàng 03260,Thường xuyên,Nha Trang,2023-11-26
+CUS_03261,Khách hàng 03261,Thường xuyên,Hải Phòng,2022-10-22
+CUS_03262,Khách hàng 03262,Thường xuyên,Bình Dương,2023-11-14
+CUS_03263,Khách hàng 03263,Thường xuyên,TP.HCM,2024-03-28
+CUS_03264,Khách hàng 03264,Thường xuyên,Cần Thơ,2022-05-29
+CUS_03265,Khách hàng 03265,Mới,Đà Nẵng,2023-06-20
+CUS_03266,Khách hàng 03266,Thường xuyên,Hà Nội,2023-11-06
+CUS_03267,Khách hàng 03267,VIP,Đà Nẵng,2022-04-12
+CUS_03268,Khách hàng 03268,Mới,Nha Trang,2024-05-13
+CUS_03269,Khách hàng 03269,Mới,An Giang,2022-08-10
+CUS_03270,Khách hàng 03270,Thường xuyên,Bình Dương,2022-04-25
+CUS_03271,Khách hàng 03271,Mới,Hải Phòng,2024-01-28
+CUS_03272,Khách hàng 03272,Thường xuyên,Hải Phòng,2022-04-26
+CUS_03273,Khách hàng 03273,Mới,Đà Nẵng,2022-11-20
+CUS_03274,Khách hàng 03274,Doanh nghiệp,Cần Thơ,2022-08-16
+CUS_03275,Khách hàng 03275,VIP,An Giang,2023-08-13
+CUS_03276,Khách hàng 03276,Thường xuyên,TP.HCM,2022-03-30
+CUS_03277,Khách hàng 03277,Mới,Hải Phòng,2023-08-02
+CUS_03278,Khách hàng 03278,Thường xuyên,TP.HCM,2023-05-30
+CUS_03279,Khách hàng 03279,Doanh nghiệp,Hà Nội,2022-02-23
+CUS_03280,Khách hàng 03280,Mới,Bình Dương,2023-08-25
+CUS_03281,Khách hàng 03281,Mới,Bình Dương,2023-12-07
+CUS_03282,Khách hàng 03282,Thường xuyên,Cần Thơ,2022-05-20
+CUS_03283,Khách hàng 03283,VIP,Cần Thơ,2022-10-14
+CUS_03284,Khách hàng 03284,Thường xuyên,Hải Phòng,2022-11-21
+CUS_03285,Khách hàng 03285,Mới,Cần Thơ,2024-01-04
+CUS_03286,Khách hàng 03286,Thường xuyên,Nha Trang,2023-05-22
+CUS_03287,Khách hàng 03287,Thường xuyên,Nha Trang,2022-08-03
+CUS_03288,Khách hàng 03288,VIP,Hải Phòng,2023-09-27
+CUS_03289,Khách hàng 03289,Mới,Cần Thơ,2023-06-04
+CUS_03290,Khách hàng 03290,VIP,Bình Dương,2022-08-18
+CUS_03291,Khách hàng 03291,Thường xuyên,Hải Phòng,2022-08-28
+CUS_03292,Khách hàng 03292,Thường xuyên,Bình Dương,2022-09-19
+CUS_03293,Khách hàng 03293,Thường xuyên,Bình Dương,2024-08-27
+CUS_03294,Khách hàng 03294,VIP,Nha Trang,2022-08-14
+CUS_03295,Khách hàng 03295,Thường xuyên,Hà Nội,2024-09-23
+CUS_03296,Khách hàng 03296,Doanh nghiệp,Hải Phòng,2023-08-20
+CUS_03297,Khách hàng 03297,Thường xuyên,Hải Phòng,2024-06-06
+CUS_03298,Khách hàng 03298,Thường xuyên,Hà Nội,2023-01-13
+CUS_03299,Khách hàng 03299,Thường xuyên,Nha Trang,2022-04-08
+CUS_03300,Khách hàng 03300,Mới,TP.HCM,2023-04-01
+CUS_03301,Khách hàng 03301,Thường xuyên,Hải Phòng,2023-01-28
+CUS_03302,Khách hàng 03302,Mới,Đà Nẵng,2023-03-03
+CUS_03303,Khách hàng 03303,Thường xuyên,Cần Thơ,2022-06-04
+CUS_03304,Khách hàng 03304,Thường xuyên,Hải Phòng,2024-04-22
+CUS_03305,Khách hàng 03305,Thường xuyên,An Giang,2024-05-24
+CUS_03306,Khách hàng 03306,Thường xuyên,TP.HCM,2023-10-13
+CUS_03307,Khách hàng 03307,Mới,Đà Nẵng,2024-08-01
+CUS_03308,Khách hàng 03308,Thường xuyên,Cần Thơ,2022-05-24
+CUS_03309,Khách hàng 03309,Thường xuyên,Hà Nội,2024-05-07
+CUS_03310,Khách hàng 03310,Doanh nghiệp,Đà Nẵng,2023-09-19
+CUS_03311,Khách hàng 03311,Mới,Cần Thơ,2024-03-19
+CUS_03312,Khách hàng 03312,Thường xuyên,An Giang,2023-05-09
+CUS_03313,Khách hàng 03313,Thường xuyên,TP.HCM,2024-12-02
+CUS_03314,Khách hàng 03314,Thường xuyên,Bình Dương,2022-05-01
+CUS_03315,Khách hàng 03315,Doanh nghiệp,Hải Phòng,2022-12-24
+CUS_03316,Khách hàng 03316,Mới,Cần Thơ,2022-06-04
+CUS_03317,Khách hàng 03317,Thường xuyên,Nha Trang,2024-03-30
+CUS_03318,Khách hàng 03318,VIP,Đà Nẵng,2023-02-03
+CUS_03319,Khách hàng 03319,Mới,Đà Nẵng,2024-10-17
+CUS_03320,Khách hàng 03320,Thường xuyên,An Giang,2022-08-18
+CUS_03321,Khách hàng 03321,Mới,Hải Phòng,2022-04-25
+CUS_03322,Khách hàng 03322,Thường xuyên,Hà Nội,2023-12-08
+CUS_03323,Khách hàng 03323,Mới,Hà Nội,2024-06-27
+CUS_03324,Khách hàng 03324,VIP,Nha Trang,2023-10-06
+CUS_03325,Khách hàng 03325,Thường xuyên,An Giang,2024-09-10
+CUS_03326,Khách hàng 03326,Mới,Nha Trang,2023-11-23
+CUS_03327,Khách hàng 03327,VIP,Bình Dương,2022-04-17
+CUS_03328,Khách hàng 03328,Doanh nghiệp,Hải Phòng,2023-02-14
+CUS_03329,Khách hàng 03329,Thường xuyên,TP.HCM,2023-08-07
+CUS_03330,Khách hàng 03330,VIP,Bình Dương,2022-08-25
+CUS_03331,Khách hàng 03331,Thường xuyên,TP.HCM,2024-02-13
+CUS_03332,Khách hàng 03332,Mới,TP.HCM,2023-06-29
+CUS_03333,Khách hàng 03333,Thường xuyên,Nha Trang,2023-09-24
+CUS_03334,Khách hàng 03334,VIP,Đà Nẵng,2024-12-30
+CUS_03335,Khách hàng 03335,VIP,TP.HCM,2023-09-28
+CUS_03336,Khách hàng 03336,Mới,Nha Trang,2023-12-24
+CUS_03337,Khách hàng 03337,VIP,Bình Dương,2024-09-06
+CUS_03338,Khách hàng 03338,Mới,An Giang,2024-06-18
+CUS_03339,Khách hàng 03339,Mới,Hà Nội,2023-04-12
+CUS_03340,Khách hàng 03340,Mới,TP.HCM,2023-08-24
+CUS_03341,Khách hàng 03341,Thường xuyên,Nha Trang,2022-12-29
+CUS_03342,Khách hàng 03342,VIP,Bình Dương,2023-10-10
+CUS_03343,Khách hàng 03343,Thường xuyên,Đà Nẵng,2023-08-20
+CUS_03344,Khách hàng 03344,VIP,Bình Dương,2022-02-18
+CUS_03345,Khách hàng 03345,Thường xuyên,Đà Nẵng,2024-10-22
+CUS_03346,Khách hàng 03346,Mới,Bình Dương,2024-04-19
+CUS_03347,Khách hàng 03347,Doanh nghiệp,Bình Dương,2024-09-16
+CUS_03348,Khách hàng 03348,Thường xuyên,Hải Phòng,2024-10-15
+CUS_03349,Khách hàng 03349,VIP,An Giang,2022-05-10
+CUS_03350,Khách hàng 03350,VIP,Đà Nẵng,2023-09-09
+CUS_03351,Khách hàng 03351,Thường xuyên,Hải Phòng,2022-04-22
+CUS_03352,Khách hàng 03352,Mới,Hà Nội,2023-01-12
+CUS_03353,Khách hàng 03353,Mới,Đà Nẵng,2022-03-01
+CUS_03354,Khách hàng 03354,Mới,Hà Nội,2022-11-25
+CUS_03355,Khách hàng 03355,Mới,An Giang,2023-02-13
+CUS_03356,Khách hàng 03356,VIP,Cần Thơ,2024-08-03
+CUS_03357,Khách hàng 03357,Thường xuyên,An Giang,2024-06-29
+CUS_03358,Khách hàng 03358,Mới,Bình Dương,2024-05-18
+CUS_03359,Khách hàng 03359,Mới,TP.HCM,2022-03-22
+CUS_03360,Khách hàng 03360,VIP,Đà Nẵng,2023-07-24
+CUS_03361,Khách hàng 03361,Doanh nghiệp,TP.HCM,2022-06-16
+CUS_03362,Khách hàng 03362,Thường xuyên,Hải Phòng,2023-06-01
+CUS_03363,Khách hàng 03363,VIP,Nha Trang,2022-04-27
+CUS_03364,Khách hàng 03364,Mới,TP.HCM,2024-09-27
+CUS_03365,Khách hàng 03365,Mới,TP.HCM,2024-10-26
+CUS_03366,Khách hàng 03366,Thường xuyên,Nha Trang,2024-04-29
+CUS_03367,Khách hàng 03367,Mới,Đà Nẵng,2022-04-13
+CUS_03368,Khách hàng 03368,Thường xuyên,Cần Thơ,2023-11-13
+CUS_03369,Khách hàng 03369,Thường xuyên,TP.HCM,2024-01-12
+CUS_03370,Khách hàng 03370,VIP,Đà Nẵng,2024-09-06
+CUS_03371,Khách hàng 03371,Doanh nghiệp,Cần Thơ,2024-12-18
+CUS_03372,Khách hàng 03372,Mới,Nha Trang,2022-06-08
+CUS_03373,Khách hàng 03373,Thường xuyên,Hà Nội,2023-09-11
+CUS_03374,Khách hàng 03374,Mới,Hà Nội,2024-06-24
+CUS_03375,Khách hàng 03375,Mới,Nha Trang,2024-06-29
+CUS_03376,Khách hàng 03376,Mới,An Giang,2023-09-08
+CUS_03377,Khách hàng 03377,Mới,Hà Nội,2023-02-08
+CUS_03378,Khách hàng 03378,Doanh nghiệp,Cần Thơ,2022-04-29
+CUS_03379,Khách hàng 03379,Thường xuyên,Nha Trang,2022-12-22
+CUS_03380,Khách hàng 03380,VIP,Cần Thơ,2023-05-29
+CUS_03381,Khách hàng 03381,Thường xuyên,Hà Nội,2024-04-14
+CUS_03382,Khách hàng 03382,Mới,TP.HCM,2023-11-30
+CUS_03383,Khách hàng 03383,Thường xuyên,Hải Phòng,2024-08-29
+CUS_03384,Khách hàng 03384,Mới,Cần Thơ,2024-06-29
+CUS_03385,Khách hàng 03385,Mới,Cần Thơ,2022-02-17
+CUS_03386,Khách hàng 03386,Doanh nghiệp,Đà Nẵng,2023-08-18
+CUS_03387,Khách hàng 03387,Thường xuyên,Hà Nội,2023-01-22
+CUS_03388,Khách hàng 03388,Mới,Đà Nẵng,2022-04-16
+CUS_03389,Khách hàng 03389,Thường xuyên,Đà Nẵng,2022-11-24
+CUS_03390,Khách hàng 03390,Thường xuyên,Hải Phòng,2024-06-10
+CUS_03391,Khách hàng 03391,VIP,Nha Trang,2024-05-23
+CUS_03392,Khách hàng 03392,Mới,Cần Thơ,2022-07-01
+CUS_03393,Khách hàng 03393,Thường xuyên,Đà Nẵng,2023-05-16
+CUS_03394,Khách hàng 03394,Mới,An Giang,2022-10-25
+CUS_03395,Khách hàng 03395,Mới,Cần Thơ,2022-09-16
+CUS_03396,Khách hàng 03396,Doanh nghiệp,An Giang,2024-03-03
+CUS_03397,Khách hàng 03397,Thường xuyên,Bình Dương,2024-03-12
+CUS_03398,Khách hàng 03398,Thường xuyên,Hải Phòng,2022-01-20
+CUS_03399,Khách hàng 03399,Mới,TP.HCM,2022-03-02
+CUS_03400,Khách hàng 03400,Thường xuyên,Hải Phòng,2024-11-28
+CUS_03401,Khách hàng 03401,Mới,Hải Phòng,2023-01-06
+CUS_03402,Khách hàng 03402,Mới,An Giang,2024-06-07
+CUS_03403,Khách hàng 03403,Mới,Nha Trang,2023-12-01
+CUS_03404,Khách hàng 03404,VIP,Nha Trang,2024-10-12
+CUS_03405,Khách hàng 03405,Mới,Bình Dương,2022-09-27
+CUS_03406,Khách hàng 03406,Thường xuyên,Đà Nẵng,2023-11-21
+CUS_03407,Khách hàng 03407,Thường xuyên,Nha Trang,2023-03-20
+CUS_03408,Khách hàng 03408,Thường xuyên,Bình Dương,2023-12-05
+CUS_03409,Khách hàng 03409,Doanh nghiệp,Đà Nẵng,2023-11-12
+CUS_03410,Khách hàng 03410,Thường xuyên,Cần Thơ,2022-08-20
+CUS_03411,Khách hàng 03411,Mới,Hải Phòng,2022-10-19
+CUS_03412,Khách hàng 03412,VIP,Cần Thơ,2024-08-08
+CUS_03413,Khách hàng 03413,Mới,Nha Trang,2024-07-09
+CUS_03414,Khách hàng 03414,Thường xuyên,Hà Nội,2022-04-18
+CUS_03415,Khách hàng 03415,Thường xuyên,Hải Phòng,2022-04-29
+CUS_03416,Khách hàng 03416,Mới,Cần Thơ,2022-09-20
+CUS_03417,Khách hàng 03417,Mới,Cần Thơ,2022-11-24
+CUS_03418,Khách hàng 03418,Thường xuyên,Nha Trang,2024-08-03
+CUS_03419,Khách hàng 03419,Thường xuyên,TP.HCM,2023-07-05
+CUS_03420,Khách hàng 03420,Mới,TP.HCM,2023-01-09
+CUS_03421,Khách hàng 03421,Mới,TP.HCM,2022-06-04
+CUS_03422,Khách hàng 03422,Mới,An Giang,2022-08-18
+CUS_03423,Khách hàng 03423,VIP,An Giang,2022-01-18
+CUS_03424,Khách hàng 03424,Thường xuyên,An Giang,2024-03-06
+CUS_03425,Khách hàng 03425,Mới,An Giang,2023-02-10
+CUS_03426,Khách hàng 03426,VIP,Bình Dương,2023-12-25
+CUS_03427,Khách hàng 03427,Thường xuyên,Nha Trang,2023-09-10
+CUS_03428,Khách hàng 03428,Thường xuyên,An Giang,2022-12-29
+CUS_03429,Khách hàng 03429,Mới,Đà Nẵng,2024-05-08
+CUS_03430,Khách hàng 03430,Doanh nghiệp,Hà Nội,2024-11-09
+CUS_03431,Khách hàng 03431,Thường xuyên,Hải Phòng,2023-08-04
+CUS_03432,Khách hàng 03432,Mới,Hải Phòng,2022-08-19
+CUS_03433,Khách hàng 03433,VIP,TP.HCM,2022-05-29
+CUS_03434,Khách hàng 03434,Thường xuyên,An Giang,2023-06-11
+CUS_03435,Khách hàng 03435,Thường xuyên,Hải Phòng,2022-05-15
+CUS_03436,Khách hàng 03436,Thường xuyên,Nha Trang,2024-03-26
+CUS_03437,Khách hàng 03437,Thường xuyên,TP.HCM,2024-02-28
+CUS_03438,Khách hàng 03438,Thường xuyên,An Giang,2024-07-02
+CUS_03439,Khách hàng 03439,Mới,Đà Nẵng,2024-03-12
+CUS_03440,Khách hàng 03440,Mới,Cần Thơ,2024-06-28
+CUS_03441,Khách hàng 03441,Mới,TP.HCM,2022-11-30
+CUS_03442,Khách hàng 03442,VIP,TP.HCM,2023-01-12
+CUS_03443,Khách hàng 03443,Mới,An Giang,2024-06-26
+CUS_03444,Khách hàng 03444,Mới,TP.HCM,2022-02-22
+CUS_03445,Khách hàng 03445,VIP,TP.HCM,2023-07-25
+CUS_03446,Khách hàng 03446,Mới,Hải Phòng,2024-02-21
+CUS_03447,Khách hàng 03447,Thường xuyên,An Giang,2023-12-08
+CUS_03448,Khách hàng 03448,Thường xuyên,Bình Dương,2022-07-28
+CUS_03449,Khách hàng 03449,Thường xuyên,Hải Phòng,2022-09-17
+CUS_03450,Khách hàng 03450,Thường xuyên,Hải Phòng,2022-04-15
+CUS_03451,Khách hàng 03451,Mới,An Giang,2022-12-23
+CUS_03452,Khách hàng 03452,Mới,Cần Thơ,2023-09-23
+CUS_03453,Khách hàng 03453,Doanh nghiệp,Cần Thơ,2024-02-19
+CUS_03454,Khách hàng 03454,Thường xuyên,TP.HCM,2024-04-05
+CUS_03455,Khách hàng 03455,Mới,TP.HCM,2022-08-22
+CUS_03456,Khách hàng 03456,Thường xuyên,TP.HCM,2024-08-07
+CUS_03457,Khách hàng 03457,Mới,Hải Phòng,2022-07-07
+CUS_03458,Khách hàng 03458,VIP,Hải Phòng,2023-07-01
+CUS_03459,Khách hàng 03459,Thường xuyên,Nha Trang,2022-12-17
+CUS_03460,Khách hàng 03460,Doanh nghiệp,Hà Nội,2023-12-09
+CUS_03461,Khách hàng 03461,VIP,TP.HCM,2022-11-24
+CUS_03462,Khách hàng 03462,Mới,An Giang,2023-05-03
+CUS_03463,Khách hàng 03463,Thường xuyên,Hải Phòng,2023-04-15
+CUS_03464,Khách hàng 03464,VIP,Hải Phòng,2024-03-16
+CUS_03465,Khách hàng 03465,Mới,Cần Thơ,2024-06-11
+CUS_03466,Khách hàng 03466,Mới,Đà Nẵng,2022-12-29
+CUS_03467,Khách hàng 03467,Thường xuyên,Hà Nội,2022-10-12
+CUS_03468,Khách hàng 03468,VIP,Cần Thơ,2024-05-20
+CUS_03469,Khách hàng 03469,Thường xuyên,Hà Nội,2022-01-09
+CUS_03470,Khách hàng 03470,Thường xuyên,Hải Phòng,2024-01-08
+CUS_03471,Khách hàng 03471,Thường xuyên,Hà Nội,2022-04-20
+CUS_03472,Khách hàng 03472,Thường xuyên,TP.HCM,2022-03-07
+CUS_03473,Khách hàng 03473,Thường xuyên,Hải Phòng,2022-12-18
+CUS_03474,Khách hàng 03474,VIP,An Giang,2024-03-03
+CUS_03475,Khách hàng 03475,VIP,Cần Thơ,2023-11-19
+CUS_03476,Khách hàng 03476,Mới,Đà Nẵng,2022-12-14
+CUS_03477,Khách hàng 03477,Mới,Cần Thơ,2022-12-20
+CUS_03478,Khách hàng 03478,Doanh nghiệp,Nha Trang,2023-12-06
+CUS_03479,Khách hàng 03479,Mới,Hà Nội,2023-11-17
+CUS_03480,Khách hàng 03480,Mới,Cần Thơ,2023-05-20
+CUS_03481,Khách hàng 03481,Thường xuyên,TP.HCM,2022-05-24
+CUS_03482,Khách hàng 03482,Mới,Bình Dương,2024-08-23
+CUS_03483,Khách hàng 03483,Mới,TP.HCM,2022-11-12
+CUS_03484,Khách hàng 03484,Thường xuyên,Nha Trang,2023-06-25
+CUS_03485,Khách hàng 03485,Thường xuyên,An Giang,2023-01-29
+CUS_03486,Khách hàng 03486,Thường xuyên,Bình Dương,2022-10-28
+CUS_03487,Khách hàng 03487,Mới,Nha Trang,2022-01-18
+CUS_03488,Khách hàng 03488,Thường xuyên,Bình Dương,2024-11-11
+CUS_03489,Khách hàng 03489,Mới,Bình Dương,2024-07-26
+CUS_03490,Khách hàng 03490,Thường xuyên,Cần Thơ,2024-08-15
+CUS_03491,Khách hàng 03491,Thường xuyên,An Giang,2023-09-10
+CUS_03492,Khách hàng 03492,Thường xuyên,TP.HCM,2023-11-03
+CUS_03493,Khách hàng 03493,Thường xuyên,Hải Phòng,2023-06-23
+CUS_03494,Khách hàng 03494,VIP,Nha Trang,2023-04-28
+CUS_03495,Khách hàng 03495,Thường xuyên,TP.HCM,2024-06-18
+CUS_03496,Khách hàng 03496,Thường xuyên,Nha Trang,2024-07-22
+CUS_03497,Khách hàng 03497,Thường xuyên,Đà Nẵng,2023-09-23
+CUS_03498,Khách hàng 03498,Thường xuyên,Hà Nội,2022-01-15
+CUS_03499,Khách hàng 03499,Thường xuyên,Cần Thơ,2024-10-19
+CUS_03500,Khách hàng 03500,Thường xuyên,Đà Nẵng,2023-12-29

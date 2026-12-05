@@ -1,0 +1,65 @@
+{
+  "completed_revenue_stats": {
+    "count": 41070,
+    "mean": 2633915.9970781594,
+    "median": 1156000.0,
+    "std_sample_ddof1": 4557924.4128620215,
+    "std_pop_ddof0": 4557868.922818705,
+    "min": 67500.0,
+    "max": 194056500.0,
+    "p25": 513000.0,
+    "p75": 2976000.0,
+    "iqr": 2463000.0,
+    "skewness": 11.55771016235249
+  },
+  "correlation": {
+    "n_valid_pairs": 15238,
+    "pearson_r": -0.7338,
+    "spearman_rho": -0.7187,
+    "chosen_method": "Spearman"
+  },
+  "top_outliers": [
+    {
+      "record_id": "ORD_2025_002880",
+      "order_date": "2025-04-19",
+      "region": "Miền Bắc",
+      "channel": "Social",
+      "segment": "Doanh nghiệp",
+      "category": "Điện tử",
+      "quantity": 33,
+      "unit_price_vnd": 6190000.0,
+      "discount_rate": 0.05,
+      "net_revenue_vnd": 194056500.0
+    },
+    {
+      "record_id": "ORD_2025_006400",
+      "order_date": "2025-02-12",
+      "region": "Miền Nam",
+      "channel": "Web",
+      "segment": "Doanh nghiệp",
+      "category": "Điện tử",
+      "quantity": 28,
+      "unit_price_vnd": 6190000.0,
+      "discount_rate": 0.05,
+      "net_revenue_vnd": 164654000.0
+    },
+    {
+      "record_id": "ORD_2025_039362",
+      "order_date": "2025-09-01",
+      "region": "Miền Trung",
+      "channel": "Social",
+      "segment": "Doanh nghiệp",
+      "category": "Điện tử",
+      "quantity": 27,
+      "unit_price_vnd": 6100000.0,
+      "discount_rate": 0.05,
+      "net_revenue_vnd": 156465000.0
+    }
+  ],
+  "charts": [
+    "charts/01_revenue_distribution.png",
+    "charts/02_monthly_trend.png",
+    "charts/03_group_comparison.png",
+    "charts/04_delivery_vs_event_score.png"
+  ]
+}

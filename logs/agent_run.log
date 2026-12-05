@@ -1,0 +1,33 @@
+2026-12-04 09:52:07,280 [INFO] === START DATA ANALYTICS AGENT (CHO VIET SO - DE 04) ===
+2026-12-04 09:52:07,281 [INFO] data_dir=Du_lieu/De_04, out_dir=outputs, extra_batch=None
+2026-12-04 09:52:11,887 [INFO] [Skill 1 - Data Prep] PASS | clean=47400, quarantine=600, dup=480
+2026-12-04 09:52:14,836 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-04 09:52:14,838 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-04 09:52:14,913 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-04 09:52:14,918 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-04 09:52:18,533 [INFO] [Skill 2 - EDA] PASS | completed_n=41070, spearman=-0.7187
+2026-12-04 09:52:20,345 [INFO] [Skill 3 - KPI & Diagnostics] PASS | Q4-Q3 rev=-2,659,940,000, cp3=True
+2026-12-04 09:52:33,070 [INFO] [Skill 4 - QA Testing] PASS | 8/8 tests passed
+2026-12-04 09:52:33,071 [INFO] === AGENT COMPLETED in 25.791s ===
+2026-12-05 14:39:52,674 [INFO] === START DATA ANALYTICS AGENT (CHO VIET SO - DE 04) ===
+2026-12-05 14:39:52,677 [INFO] data_dir=Du_lieu/De_04, out_dir=outputs, extra_batch=None
+2026-12-05 14:39:53,846 [INFO] [Skill 1 - Data Prep] PASS | clean=500, quarantine=0, dup=0
+2026-12-05 14:39:55,488 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-05 14:39:55,490 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-05 14:39:55,517 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-05 14:39:55,518 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-05 14:40:00,542 [INFO] [Skill 2 - EDA] PASS | completed_n=423, spearman=-0.7185
+2026-12-05 14:40:00,943 [INFO] [Skill 3 - KPI & Diagnostics] PASS | Q4-Q3 rev=227,560,500, cp3=True
+2026-12-05 14:40:13,024 [INFO] [Skill 4 - QA Testing] PASS | 4/8 tests passed
+2026-12-05 14:40:13,024 [INFO] === AGENT COMPLETED in 20.351s ===
+2026-12-05 14:42:13,119 [INFO] === START DATA ANALYTICS AGENT (CHO VIET SO - DE 04) ===
+2026-12-05 14:42:13,120 [INFO] data_dir=Du_lieu/De_04, out_dir=outputs, extra_batch=None
+2026-12-05 14:42:20,082 [INFO] [Skill 1 - Data Prep] PASS | clean=47400, quarantine=600, dup=480
+2026-12-05 14:42:23,719 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-05 14:42:23,723 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-05 14:42:23,847 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-05 14:42:23,856 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-05 14:42:31,728 [INFO] [Skill 2 - EDA] PASS | completed_n=41070, spearman=-0.7187
+2026-12-05 14:42:33,701 [INFO] [Skill 3 - KPI & Diagnostics] PASS | Q4-Q3 rev=-2,659,940,000, cp3=True
+2026-12-05 14:42:49,736 [INFO] [Skill 4 - QA Testing] PASS | 8/8 tests passed
+2026-12-05 14:42:49,736 [INFO] === AGENT COMPLETED in 36.618s ===
